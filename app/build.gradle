@@ -1,0 +1,35 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'fr.f5pbg.phonecolibrinanolink'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'fr.f5pbg.phonecolibrinanolink'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.00'
+    }
+    signingConfigs {
+        release {
+            storeFile file('../phonecolibrinanolink.jks')
+            storePassword 'phonecolibrinanolink'
+            keyAlias 'phonecolibrinanolink'
+            keyPassword 'phonecolibrinanolink'
+        }
+    }
+    buildTypes {
+        release {
+            if (file('../phonecolibrinanolink.jks').exists()) signingConfig signingConfigs.release
+            minifyEnabled false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    lint { abortOnError false; checkReleaseBuilds false }
+}
+
+dependencies {
+}
