@@ -1,6 +1,6 @@
 # REPRISE — PhoneColibrinanoLink (@F5PBG 2026) — lire CECI SEULEMENT
 
-**État (2026-12-08 soir)** : 1.00 terminée (étapes 3, 4 et 5 de l'écran déporté de ColibrinanoLink 1.42 + aide), NON PUBLIÉE, pas de dépôt GitHub.
+**État (2026-12-08 soir)** : 1.00 PUBLIÉE 2026-12-08 soir (dépôt public F5pbgLudovic/PhoneColibrinanoLink, tag v1.00, APK en release ; méthode : git push + gh release create comme ColibrinanoLink). Prochaine 1.01 (versionCode 2).
 **Rôle** : affichage « essentiel » de ColibrinanoLink sur smartphone Android (portrait). Serveur = ColibrinanoLink 1.42+ (Options > Serveur distant, port 7830 par défaut, mot de passe). Protocole : `J:\claude\colibrinano\docs\protocole-distant.md` (code serveur `src\remote.inc`).
 **Aspect** : REPRIS DE PHONESDRLINK (demande de l'utilisateur, 2026-12-08) ; Ui.java copié (couleurs, boutons, fenêtres), FreqBar.java repris. Le client PC reste ColibrinanoLink lui-même (source 4), 100 % identique ; seul le smartphone s'adapte.
 **Écran** :
@@ -35,4 +35,4 @@
 - (soir) liaison chiffrée « ColibrinanoLink 1.41, chiffré » ; son ADPCM 22 050 Hz enregistré puis analysé : tons 1800 / 2400 Hz propres ; 5 onglets SET affichés ; « Fréquence seule » renvoyé par le serveur après 4 s ; fenêtre Aide ; mot de passe masqué.
 **PAS essayé** : vrai Wi-Fi, vrai Internet / 4G, vrai poste en émission, micro compressé `J` à l'oreille, écoute écran éteint de longue durée, pincement réel.
 **Aide** : README.md (FR/EN : mise en route, écran, Internet, sécurité) + bouton Aide dans COLIBRI.
-**Reste** : publication sur demande seulement (dépôt GitHub à créer, APK signée dans dist).
+**Reste** : rien ; publier les prochaines versions sur demande seulement.
