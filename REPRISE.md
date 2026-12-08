@@ -1,6 +1,6 @@
 # REPRISE — PhoneColibrinanoLink (@F5PBG 2026) — lire CECI SEULEMENT
 
-**État (2026-12-08 soir)** : 1.00 PUBLIÉE 2026-12-08 soir (dépôt public F5pbgLudovic/PhoneColibrinanoLink, tag v1.00, APK en release ; méthode : git push + gh release create comme ColibrinanoLink). Prochaine 1.01 (versionCode 2).
+**État (2026-12-08 soir)** : 1.00 PUBLIÉE 2026-12-08 soir (dépôt public F5pbgLudovic/PhoneColibrinanoLink, tag v1.00, APK en release ; méthode : git push + gh release create comme ColibrinanoLink). **1.01 PUBLIÉE le même soir (tag v1.01, versionCode 2)** : son réellement joué (la 1.00 jetait tout : contrôle du retard sur la position de lecture, piste en veille au bout d'1 s ; maintenant écriture sans attente dans 0,4 s de mémoire + relance de play) et niveau automatique (le PC envoie le son avant son volume, ≈ -55 dBFS : gain 1 à 60 dB vers -14 dBFS). Validé à l'oreille par l'utilisateur sur sa station réelle (192.168.0.1:7830). Prochaine 1.02 (versionCode 3).
 **Rôle** : affichage « essentiel » de ColibrinanoLink sur smartphone Android (portrait). Serveur = ColibrinanoLink 1.42+ (Options > Serveur distant, port 7830 par défaut, mot de passe). Protocole : `J:\claude\colibrinano\docs\protocole-distant.md` (code serveur `src\remote.inc`).
 **Aspect** : REPRIS DE PHONESDRLINK (demande de l'utilisateur, 2026-12-08) ; Ui.java copié (couleurs, boutons, fenêtres), FreqBar.java repris. Le client PC reste ColibrinanoLink lui-même (source 4), 100 % identique ; seul le smartphone s'adapte.
 **Écran** :
