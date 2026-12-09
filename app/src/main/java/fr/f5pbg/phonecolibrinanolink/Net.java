@@ -249,6 +249,42 @@ public class Net {
 
     private float agcEnv = 0.01f, agcGain = 1f;
 
+    // ---------- 1.02 : réglages du son du téléphone (SET > Téléphone), comme PhoneSDRLink ----------
+    interface Tap { void onPcm(int rate, short[] pcm, int n); }   // son reçu (après niveau auto et limiteur, avant volume)
+    volatile Tap tap;      // traduction
+    volatile Tap decTap;   // décodeurs (FT8, CW, RTTY, FreeDV…)
+    volatile int bufMs;    // SET › Mémoire tampon réception : avance ajoutée au son (ms)
+    volatile boolean monOn;   // SET › Écoute de contrôle : journal des niveaux toutes les 2 s (adb logcat -s PhoneColibrinanoLink)
+    private long monT; private float monIn, monOut; private int monN;
+    void reopenAudio() { trackRate = -1; }
+    volatile boolean hpOn = true, limOn; volatile int limThr = -10, limRel = 200;
+    volatile float duck = 1f;   // < 1 pendant que la voix de la traduction parle
+    private double hpX1, hpX2, hpY1, hpY2; private int hpRate; private double hb0, hb1, hb2, ha1, ha2;
+    private float limEnv;
+
+    /** Passe-haut 50 Hz (Butterworth ordre 2) puis limiteur de crêtes (attaque immédiate, retour réglable). */
+    private void fx(int rate, short[] pcm, int n) {
+        if (hpOn) {
+            if (hpRate != rate) {
+                hpRate = rate; double w = Math.tan(Math.PI * 50.0 / rate), q = Math.sqrt(2), nrm = 1 / (1 + w * q + w * w);
+                hb0 = nrm; hb1 = -2 * nrm; hb2 = nrm; ha1 = 2 * (w * w - 1) * nrm; ha2 = (1 - w * q + w * w) * nrm; hpX1 = hpX2 = hpY1 = hpY2 = 0;
+            }
+            for (int i = 0; i < n; i++) {
+                double x = pcm[i], y = hb0 * x + hb1 * hpX1 + hb2 * hpX2 - ha1 * hpY1 - ha2 * hpY2;
+                hpX2 = hpX1; hpX1 = x; hpY2 = hpY1; hpY1 = y;
+                pcm[i] = (short) Math.max(-32768, Math.min(32767, Math.round(y)));
+            }
+        }
+        if (limOn) {
+            float thr = (float) (32767 * Math.pow(10, limThr / 20.0)), rel = (float) Math.exp(-1.0 / (rate * Math.max(10, limRel) / 1000.0));
+            for (int i = 0; i < n; i++) {
+                float a = Math.abs(pcm[i]);
+                limEnv = a > limEnv ? a : limEnv * rel + a * (1 - rel);
+                if (limEnv > thr) pcm[i] = (short) Math.round(pcm[i] * thr / limEnv);
+            }
+        }
+    }
+
     private void play(int rate, short[] pcm, int n) {
         if (rate < 4000 || rate > 96000) return;
         if (track == null || trackRate != rate) openAudio(rate);
@@ -256,6 +292,7 @@ public class Net {
         // niveau automatique (1.01) : le PC envoie le son avant son volume, souvent très bas (-50 dBFS) ; on le ramène vers -14 dBFS
         // (gain 1 à 60 dB, montée lente ~3 s, baisse immédiate sur les crêtes), comme le volume x4 du PC mais sans réglage
         float up = 1f / (rate * 3f), dn = 1f / (rate * 0.6f);
+        if (monOn) for (int i = 0; i < n; i++) monIn = Math.max(monIn, Math.abs(pcm[i]));
         for (int i = 0; i < n; i++) {
             float a = Math.abs(pcm[i]) / 32768f;
             agcEnv = a > agcEnv ? a : agcEnv + dn * (a - agcEnv);
@@ -265,12 +302,25 @@ public class Net {
             if (Math.abs(y) > 29000f) { agcGain = 29000f / Math.max(1f, Math.abs(pcm[i])); y = Math.signum(y) * 29000f; }
             pcm[i] = (short) Math.round(y);
         }
+        fx(rate, pcm, n);
         if (wav != null) { ByteBuffer rb = ByteBuffer.allocate(n * 2).order(ByteOrder.LITTLE_ENDIAN); rb.asShortBuffer().put(pcm, 0, n); recWrite(rb.array(), 0, n * 2, rate); }
-        float g = mute ? 0f : volume * volume * 1.6f;
+        Tap t = tap; if (t != null) { try { t.onPcm(rate, pcm, n); } catch (Exception e) { } }
+        Tap dt = decTap; if (dt != null) { try { dt.onPcm(rate, pcm, n); } catch (Exception e) { } }
+        float g = mute ? 0f : volume * volume * 1.6f * duck;
         for (int i = 0; i < n; i++) { int x = Math.round(pcm[i] * g); pcm[i] = (short) Math.max(-32768, Math.min(32767, x)); }
         // 1.01 : écriture sans attente dans une mémoire de 0,4 s ; si elle est pleine (rafale réseau), le surplus est jeté.
         // (la 1.00 comptait le retard sur la position de lecture : quand la piste se mettait en veille, plus rien n'était écrit = aucun son)
         int w = track.write(pcm, 0, n, AudioTrack.WRITE_NON_BLOCKING); if (w > 0) written += w;
+        if (monOn) {
+            for (int i = 0; i < n; i++) monOut = Math.max(monOut, Math.abs(pcm[i]));
+            if (w < n) monN += n - Math.max(0, w);
+            long now = System.currentTimeMillis();
+            if (now - monT >= 2000) {
+                if (monT != 0) DiagLog.add(String.format(java.util.Locale.ROOT, "Ecoute de controle : entree %.1f dBFS, gain auto %.1f dB, sortie %.1f dBFS, %d Hz, echantillons jetes %d, mute %b",
+                    20 * Math.log10(Math.max(1, monIn) / 32768.0), 20 * Math.log10(Math.max(1e-6, agcGain)), 20 * Math.log10(Math.max(1, monOut) / 32768.0), rate, monN, mute));
+                monT = now; monIn = monOut = 0; monN = 0;
+            }
+        }
         if (track.getPlayState() != AudioTrack.PLAYSTATE_PLAYING) { try { track.play(); } catch (Exception e) { } }
     }
 
@@ -281,8 +331,8 @@ public class Net {
             track = new AudioTrack.Builder()
                 .setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_SPEECH).build())
                 .setAudioFormat(new AudioFormat.Builder().setSampleRate(rate).setEncoding(AudioFormat.ENCODING_PCM_16BIT).setChannelMask(AudioFormat.CHANNEL_OUT_MONO).build())
-                .setBufferSizeInBytes(Math.max(min * 2, (int) (rate * 0.4) * 2)).setTransferMode(AudioTrack.MODE_STREAM).build();
-            short[] pre = new short[rate / 10]; track.write(pre, 0, pre.length, AudioTrack.WRITE_NON_BLOCKING); written = pre.length;   // 100 ms d'avance contre les à-coups du Wi-Fi
+                .setBufferSizeInBytes(Math.max(min * 2, (int) (rate * (0.4 + bufMs / 1000.0)) * 2)).setTransferMode(AudioTrack.MODE_STREAM).build();
+            short[] pre = new short[rate / 10 + rate * bufMs / 1000]; track.write(pre, 0, pre.length, AudioTrack.WRITE_NON_BLOCKING); written = pre.length;   // 100 ms d'avance contre les à-coups du Wi-Fi
             track.play(); trackRate = rate;
         } catch (Exception e) { track = null; msg("Son impossible : " + e.getMessage()); }
     }

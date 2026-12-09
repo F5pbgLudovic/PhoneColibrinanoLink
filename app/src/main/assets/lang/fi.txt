@@ -1,0 +1,897 @@
+sound card not found	äänikorttia ei löydy
+sound card unplugged or disabled	äänikortti irrotettu tai poistettu käytöstä
+output not found	lähtöä ei löydy
+output already used in exclusive mode by another program	toinen ohjelma käyttää lähtöä jo yksinoikeustilassa
+cannot open, error 	ei voi avata, virhe 
+Name:	Nimi:
+Address:	Osoite:
+Cancel	Peruuta
+List:	Luettelo:
+Please enter a name and an address.	Anna nimi ja osoite.
+Save to list:	Tallenna luetteloon:
+Rename list	Nimeä luettelo uudelleen
+Favorite manager	Suosikkien hallinta
+Add favorite…	Lisää suosikki…
+Import…	Tuo…
+Export…	Vie…
+Selected / checked items	Valitut / merkityt kohteet
+Remove…	Poista…
+Rename…	Nimeä uudelleen…
+Move up	Siirrä ylös
+Move down	Siirrä alas
+Check	Tarkistus
+Check favorites	Tarkista suosikit
+Check all	Merkitse kaikki
+Uncheck all	Poista merkinnät
+Move to ▸	Siirrä ▸
+New list	Uusi luettelo
+Delete list…	Poista luettelo…
+(right-click the list to rename it)	(nimeä luettelo uudelleen napsauttamalla sitä hiiren kakkospainikkeella)
+Name	Nimi
+Address	Osoite
+Status	Tila
+List	Luettelo
+Listen to selection	Kuuntele valittua
+Open	Avaa
+Close	Sulje
+All lists	Kaikki luettelot
+Please select a favorite in the list first.	Valitse ensin suosikki luettelosta.
+Add favorite	Lisää suosikki
+checking…	tarkistetaan…
+OK	OK
+invalid address	virheellinen osoite
+answers	vastaa
+not found	ei löydy
+answers (certificate)	vastaa (varmenne)
+no answer	ei vastaa
+unknown host	tuntematon isäntä
+connection refused	yhteys hylätty
+unreachable	ei tavoitettavissa
+Import favorites	Tuo suosikit
+Favorites (*.csv;*.txt;*.html;*.htm)|*.csv;*.txt;*.html;*.htm|All files (*.*)|*.*	Suosikit (*.csv;*.txt;*.html;*.htm)|*.csv;*.txt;*.html;*.htm|Kaikki tiedostot (*.*)|*.*
+Export favorites	Vie suosikit
+Firefox / browser bookmarks (*.html)|*.html|CSV, Excel-readable (*.csv)|*.csv|Text (*.txt)|*.txt	Firefox / Selaimen kirjanmerkit (*.html)|*.html|CSV, Excel-yhteensopiva (*.csv)|*.csv|Teksti (*.txt)|*.txt
+This WebSDR is already in "{0}".	Tämä WebSDR on jo luettelossa ”{0}”.
+List {0}	Luettelo {0}
+Rename "{0}"…	Nimeä ”{0}” uudelleen…
+List "{0}" added ({1}/{2}).	Luettelo ”{0}” lisätty ({1}/{2}).
+Delete the list "{0}" (empty)?	Poistetaanko luettelo ”{0}” (tyhjä)?
+Delete the list "{0}" and its {1} favorite(s)?	Poistetaanko luettelo ”{0}” ja sen {1} suosikkia?
+List "{0}" deleted.	Luettelo ”{0}” poistettu.
+{0} favorite(s) moved to "{1}".	{0} suosikki(a) siirretty luetteloon ”{1}”.
+{0} favorite(s) shown, {1} checked	{0} suosikki(a) näkyvissä, {1} merkitty
+Remove favorite "{0}"?	Poistetaanko suosikki ”{0}”?
+Remove the {0} checked favorites?	Poistetaanko {0} merkittyä suosikkia?
+Checking {0} address(es)…	Tarkistetaan {0} osoite(tta)…
+Checking… {0} left	Tarkistetaan… {0} jäljellä
+Check done: {1} duplicate(s) removed, {0} dead link(s) checked. Click "Remove…" to delete them.	Tarkistus valmis: {1} kaksoiskappale(tta) poistettu, {0} kuollut(ta) linkki(ä) merkitty. Poista ne valitsemalla ”Poista…”.
+{0} favorite(s) imported, {1} already present.	{0} suosikki(a) tuotu, {1} oli jo olemassa.
+{0} favorite(s) exported.	{0} suosikki(a) viety.
+rigctld connection closed	rigctld-yhteys suljettu
+stopped	pysäytetty
+No rigctld at {0}:{1} (start rigctld, or tick "Start rigctld").	rigctld ei vastaa osoitteessa {0}:{1} (käynnistä rigctld tai valitse ”Käynnistä rigctld”).
+Invalid HRD answer	Virheellinen HRD-vastaus
+HRD connection closed	HRD-yhteys suljettu
+No HRD server at {0}:{1} (enable the IP server in HRD Rig Control).	HRD-palvelinta ei löydy osoitteesta {0}:{1} (ota IP-palvelin käyttöön HRD Rig Control -ohjelmassa).
+Import settings	Tuo asetukset
+What should be imported from this file?	Mitä tästä tiedostosta tuodaan?
+Configuration (rig, interface, display, colours, language…)	Kokoonpano (radio, liitäntä, näkymä, värit, kieli…)
+WebSDR (favorites and favorite lists)	WebSDR (suosikit ja suosikkiluettelot)
+Frequency memories	Taajuusmuistit
+Scan (setting, skipped ranges and scan profiles)	Pyyhkäisy (asetus, ohitettavat alueet ja pyyhkäisyprofiilit)
+ — not in the file	 — ei tiedostossa
+Favorites, memories and scan profiles already in SDRLink:	Suosikit, muistit ja pyyhkäisyprofiilit, jotka ovat jo SDRLinkissä:
+keep them and add those of the file (no duplicates)	säilytä ne ja lisää tiedoston omat (ilman kaksoiskappaleita)
+delete them and replace them with those of the file	poista ne ja korvaa tiedoston omilla
+SDRLink will then restart. The current settings are kept in settings.avant-import.ini.	SDRLink käynnistyy sitten uudelleen. Nykyiset asetukset säilytetään tiedostossa settings.avant-import.ini.
+Import	Tuo
+Cannot open the log: 	Lokia ei voi avata: 
+Export all settings…	Vie kaikki asetukset…
+Import settings…	Tuo asetukset…
+Reset the program…	Palauta ohjelman alkutila…
+Export or import all settings, for the same configuration on another computer (right-click: reset the program, button colour)	Vie tai tuo kaikki asetukset, samaa kokoonpanoa varten toisella tietokoneella (hiiren oikea painike: palauta ohjelman alkutila, painikkeen väri)
+Name or callsign given automatically to WebSDRs that ask for one before the audio (KiwiSDR, websdr.org). Click: change it (right-click: button colour)	Nimi tai kutsu, joka annetaan automaattisesti WebSDR-vastaanottimille, jotka kysyvät sitä ennen ääntä (KiwiSDR, websdr.org). Napsautus: vaihda (hiiren oikea: painikkeen väri)
+Right-click: receivers muted while transmitting	Hiiren oikea painike: lähetyksen ajaksi mykistettävät vastaanottimet
+Save: no known frequency (rig or WebSDR)	Tallenna: taajuutta ei tiedetä (radio tai WebSDR)
+Store the current frequency…	Tallenna nykyinen taajuus…
+Switch the audio to the next receiver (right-click: receiver to keep muted)	Siirrä ääni seuraavaan vastaanottimeen (hiiren oikea painike: vastaanotin, joka pysyy mykistettynä)
+Colour when connected	Väri yhdistettynä
+Colour when disconnected	Väri ilman yhteyttä
+Colour when on	Väri päällä
+Colour when off	Väri pois päältä
+Colour when the scan is stopped	Väri skannauksen ollessa pysäytetty
+Colour while scanning	Väri skannauksen aikana
+Colour when receiving	Väri vastaanotossa
+Colour when transmitting (PTT on)	Väri lähetyksessä (PTT päällä)
+Background colour	Taustaväri
+Text colour	Tekstin väri
+Colour of the selected mode	Valitun lähetelajin väri
+Colour of the other modes	Muiden lähetelajien väri
+Colour when muted	Väri äänen ollessa mykistetty
+Colour when the sound is on	Väri äänen ollessa päällä
+Export all SDRLink settings	Vie kaikki SDRLink-asetukset
+SDRLink settings (*.ini)|*.ini	SDRLink-asetukset (*.ini)|*.ini
+Cannot export the settings: 	Asetuksia ei voi viedä: 
+Import SDRLink settings	Tuo SDRLink-asetukset
+Cannot import the settings: 	Asetuksia ei voi tuoda: 
+Import: this file does not contain SDRLink settings	Tuonti: tiedosto ei sisällä SDRLink-asetuksia
+Full reset: all settings, favorites, memories, scans and colours will be lost.	Täydellinen palautus: kaikki asetukset, suosikit, muistit, pyyhkäisyt ja värit menetetään.
+The checked items will be set back as at first installation.	Valitut kohteet palautetaan ensiasennuksen mukaisiksi.
+SDRLink will restart. Continue?	SDRLink käynnistyy uudelleen. Jatketaanko?
+Reset the program	Palauta ohjelman alkutila
+Cannot reset: 	Palautus ei onnistu: 
+Button colour	Painikkeen väri
+RIG	RADIO
+Disconnected	Ei yhteyttä
+Connect	Yhdistä
+Disconnect	Katkaise
+Location of rigctld.exe (Hamlib)	rigctld.exe-tiedoston sijainti (Hamlib)
+Programs (*.exe)|*.exe	Ohjelmat (*.exe)|*.exe
+Please choose a rig model.	Valitse radion malli.
+Invalid CI-V address (e.g. 70 for the IC-7000).	Virheellinen CI-V-osoite (esim. 70, kun radio on IC-7000).
+rigctld.exe (Hamlib) was not found. Set its location with the "…" button, or install Hamlib (free).\n\nOpen the Hamlib download page?	Tiedostoa rigctld.exe (Hamlib) ei löytynyt. Määritä sen sijainti ”…”-painikkeella tai asenna Hamlib (ilmainen).\n\nAvataanko Hamlibin lataussivu?
+Please choose the rig's COM port.	Valitse radion COM-portti.
+Cannot start rigctld: 	rigctld-ohjelmaa ei voi käynnistää: 
+TX safety timeout (PTT button)	TX-turva-aikakatkaisu (PTT-painike)
+Off	Pois
+PTT: connect the rig first	PTT: yhdistä ensin radio
+transmitting	lähetys
+Receivers muted while transmitting:	Lähetyksen ajaksi mykistettävät vastaanottimet:
+Rig (Mute TRX)	Radio (Mykistä TRX)
+Invalid frequency: type a value in kHz, e.g. 7074 or 14074.5	Virheellinen taajuus: anna arvo kHz:nä, esim. 7074 tai 14074.5
+Remove this value (pick it in the list first)	Poista tämä arvo (valitse se ensin luettelosta)
+RIG 	RADIO 
+Cannot start WebView2 (Edge):\n	WebView2:ta (Edge) ei voi käynnistää:\n
+Name or callsign given to WebSDRs that ask for one (KiwiSDR, websdr.org):	Nimi tai kutsu WebSDR-vastaanottimille, jotka kysyvät sitä (KiwiSDR, websdr.org):
+The callsign cannot be empty.	Nimi ei voi olla tyhjä.
+A name already typed on a site is kept. To give no name: a non-breaking space (Alt+255).	Sivustolle jo kirjoitettu nimi säilyy. Jos et halua antaa nimeä: sitova välilyönti (Alt+255).
+Invalid address: 	Virheellinen osoite: 
+SDRLINK cable: no virtual audio cable found. Install VB-CABLE (free): "SDRLINK cable" button.	SDRLINK-kaapeli: virtuaalista äänikaapelia ei löytynyt. Asenna VB-CABLE (ilmainen): ”SDRLINK-kaapeli”-painike.
+Output receiving the WebSDR audio:	WebSDR-äänen vastaanottava lähtö:
+Name the other end of the cable "SDRLINK" (pick a virtual cable first)	Nimeä kaapelin toinen pää ”SDRLINK” (valitse ensin virtuaalikaapeli)
+Download VB-CABLE (free, vb-audio.com)…	Lataa VB-CABLE (ilmainen, vb-audio.com)…
+permission denied	käyttö estetty
+error	virhe
+SDRLINK cable	SDRLINK-kaapeli
+ (off) ▾	 (pois) ▾
+Mute TRX: connect the rig first	Mykistä TRX: yhdistä ensin radio
+Rig volume not available with this rig or interface (OmniRig, HRD, FT-817/818…)	Radion äänenvoimakkuutta ei voi säätää tällä radiolla tai liitännällä (OmniRig, HRD, FT-817/818…)
+Mutes ignored by ⇄ (stay muted, two at most):	Mykistykset, jotka ⇄ ohittaa (pysyvät mykistettyinä, enintään kaksi):
+None	Ei mitään
+HDSDR does not play through Windows sound (reception stopped, or audio through ASIO): SDRLink cannot mute it.	HDSDR ei soita Windowsin äänen kautta (vastaanotto pysäytetty tai ääni ASIO:n kautta): SDRLink ei voi mykistää sitä.
+ExpertSDR TCI port	ExpertSDR:n TCI-portti
+TCI server port (ExpertSDR, Options > TCI):	TCI-palvelimen portti (ExpertSDR, Options > TCI):
+Add memory	Lisää muisti
+Resume the scan	Jatka pyyhkäisyä
+Current "Scan setup" setting	Nykyinen asetus ikkunassa "Pyyhkäisyn asetukset"
+No scan while transmitting	Ei pyyhkäisyä lähetyksen aikana
+Scan: set the start and end frequencies in "Scan setup"	Pyyhkäisy: anna alku- ja lopputaajuus kohdassa ”Pyyhkäisyn asetukset”
+Scan: all frequencies are in skipped ranges ("Scan setup")	Pyyhkäisy: kaikki taajuudet ovat ohitettavilla alueilla ("Pyyhkäisyn asetukset")
+Scan: check memories in "Scan setup"	Pyyhkäisy: valitse muistit kohdassa ”Pyyhkäisyn asetukset”
+frequencies not set	taajuuksia ei asetettu
+all frequencies are in skipped ranges	kaikki taajuudet ovat ohitettavilla alueilla
+no memory checked	ei valittuja muisteja
+Scan stopped	Pyyhkäisy pysäytetty
+■ Stop scan	■ Pysäytä pyyhkäisy
+Rig sound card, recorded when Mute WebSDR, Mute ExpertSDR and Mute HDSDR are on:	Radion äänikortti, tallennetaan kun Mute WebSDR, Mute ExpertSDR ja Mute HDSDR ovat päällä:
+None (always the speakers)	Ei mitään (aina kaiuttimet)
+REC button width	REC-painikkeen leveys
+Narrow	Kapea
+Wide	Leveä
+REC button colour	REC-painikkeen väri
+Navy blue (default)	Laivastonsininen (oletus)
+Navy blue	Laivastonsininen
+Blue	Sininen
+Sky blue	Taivaansininen
+Teal	Sinivihreä
+Green	Vihreä
+Red	Punainen
+Burgundy	Viininpunainen
+Purple	Violetti
+Pink	Vaaleanpunainen
+Brown	Ruskea
+Grey	Harmaa
+Black	Musta
+Yellow	Keltainen
+Orange	Oranssi
+White	Valkoinen
+Default	Oletus
+Other colour…	Muu väri…
+REC: recording the speakers	REC: tallennetaan kaiuttimet
+Empty recording: nothing to save	Tyhjä tallenne: ei mitään tallennettavaa
+Recording deleted	Tallenne poistettu
+The file could not be written: 	Tiedostoa ei voitu kirjoittaa: 
+Stop recording and save the sound	Lopeta tallennus ja tallenna ääni
+Record the sound heard in the speakers (right-click: rig sound card, colour)	Tallenna kaiuttimista kuuluva ääni (hiiren oikea: radion äänikortti, väri)
+(no memory used yet)	(muistia ei ole vielä käytetty)
+Memories…	Muistit…
+Clear this list	Tyhjennä tämä luettelo
+Text size	Tekstin koko
+Window text size (100% = original size):	Ikkunan tekstin koko (100 % = alkuperäinen koko):
+(no message)	(ei viestejä)
+SDRLink: update available	SDRLink: päivitys saatavilla
+SDRLink: updates	SDRLink: päivitykset
+Could not reach GitHub to check for updates.	GitHubiin ei saatu yhteyttä päivitysten tarkistamiseksi.
+You are using the latest version of SDRLink.	Käytät SDRLinkin uusinta versiota.
+Latest published version: unknown	Viimeisin julkaistu versio: tuntematon
+All versions (the latest one is marked “Latest”):	Kaikki versiot (uusin on merkitty ”Latest”):
+To stop these notices, untick “Check for updates”.	Jos et halua näitä ilmoituksia, poista valinta ”Tarkista päivitykset”.
+Later	Myöhemmin
+Open the update page	Avaa päivityksen sivu
+Last {0} memories used	Viimeiset {0} käytettyä muistia
+ExpertSDR TCI port: {0}…	ExpertSDR:n TCI-portti: {0}…
+⚠ Update V{0} available: click to download it	⚠ Päivitys V{0} saatavilla: lataa napsauttamalla
+Settings exported to "{0}"	Asetukset viety kohteeseen ”{0}”
+Transmission stopped automatically after {0} (safety timeout, right-click PTT to change it)	Lähetys pysäytettiin automaattisesti, kesto {0} (turva-aikakatkaisu, muuta napsauttamalla PTT:tä hiiren kakkospainikkeella)
+Remove "{0}" from the list	Poista ”{0}” luettelosta
+Remove all ({0} values)	Poista kaikki ({0} arvoa)
+Remove all {0} frequencies from the list?	Poistetaanko kaikki {0} taajuutta luettelosta?
+"{0}" does not look like a virtual cable: the WebSDR audio will be played there all the time (and transmitted, if it is a radio's transmit sound card).\n\nUse this output anyway?	”{0}” ei näytä virtuaalikaapelilta: WebSDR-ääni soi siinä koko ajan (ja lähetetään, jos se on radion lähetysäänikortti).\n\nKäytetäänkö tätä lähtöä silti?
+Name the other end of the cable "SDRLINK" ("{0}")…	Nimeä kaapelin toinen pää ”SDRLINK” (”{0}”)…
+This cable was already renamed "{0}": it may already be used by other software (VoiceMeeter…). Renaming it "{1}" means selecting it again in that software.\n\nContinue?	Tämä kaapeli on jo nimetty uudelleen (”{0}”): jokin muu ohjelma (VoiceMeeter…) voi jo käyttää sitä. Jos nimeät sen uudelleen (”{1}”), se on valittava uudelleen siinä ohjelmassa.\n\nJatketaanko?
+The recording device "{0}" will be renamed "{1}".\n\nIt will show under this name in the audio inputs of WSJT-X, JTDX, fldigi… (restart them). Windows may ask for administrator permission.\n\nContinue?	Tallennuslaitteen ”{0}” uusi nimi on ”{1}”.\n\nSe näkyy tällä nimellä WSJT-X:n, JTDX:n, fldigin… äänituloissa (käynnistä ne uudelleen). Windows voi pyytää järjestelmänvalvojan lupaa.\n\nJatketaanko?
+Done: the audio input is now called "{0}". Restart WSJT-X to see it.	Valmis: äänitulon nimi on nyt ”{0}”. Käynnistä WSJT-X uudelleen, niin se näkyy.
+Renaming failed ({0}).\n\nBy hand: Sound control panel › Recording tab › "{1}" › Properties › name.	Uudelleennimeäminen epäonnistui ({0}).\n\nKäsin: Ääni-ohjauspaneeli › Tallennus-välilehti › ”{1}” › Ominaisuudet › nimi.
+SDRLINK cable: WebSDR audio sent to "{0}"	SDRLINK-kaapeli: WebSDR-ääni ohjataan laitteeseen ”{0}”
+SDRLINK cable: "{0}": {1}	SDRLINK-kaapeli: ”{0}”: {1}
+ExpertSDR is running but does not answer on TCI port {0}: right-click "WebSDR volume" to change the port.	ExpertSDR on käynnissä, mutta ei vastaa TCI-portissa {0}: vaihda portti napsauttamalla hiiren oikealla kohtaa ”WebSDR:n äänenvoimakkuus”.
+SDRLink cannot mute ExpertSDR: ExpertSDR does not play through Windows sound (audio comes out of the radio or through ASIO), and its TCI server does not answer on port {0}.\n\nIn ExpertSDR, enable the TCI server (Options > TCI). If its port is not {0}, right-click Mute ExpertSDR to set it.	SDRLink ei voi mykistää ExpertSDR:ää: ExpertSDR ei toista ääntä Windowsin kautta (ääni tulee radiosta tai ASIOn kautta), eikä sen TCI-palvelin vastaa portissa {0}.\n\nOta ExpertSDR:ssä TCI-palvelin käyttöön (Options > TCI). Jos sen portti ei ole {0}, aseta se napsauttamalla hiiren kakkospainikkeella ”Mykistä ExpertSDR”.
+"{0}" added to "{1}".	”{0}” lisätty luetteloon ”{1}”.
+This page is not in "{0}".	Tämä sivu ei ole luettelossa ”{0}”.
+Remove "{0}" from "{1}"?	Poistetaanko ”{0}” luettelosta ”{1}”?
+Unexpected error, written to the log: {0}	Odottamaton virhe, kirjattu lokiin: {0}
+Memory "{0}" added to "{1}".	Muisti ”{0}” lisätty luetteloon ”{1}”.
+Memory "{0}": {1} kHz	Muisti ”{0}”: {1} kHz
+at {0} kHz	taajuudelta {0} kHz
+from the start ({0} kHz): current frequency out of range	alusta ({0} kHz): nykyinen taajuus alueen ulkopuolella
+at memory {0}	muistista {0}
+from the start ({0}): current frequency not in the memories	alusta ({0}): nykyinen taajuus ei ole muisteissa
+click in the page, stopped on {0} kHz	napsautus sivulla, pysäytetty taajuudelle {0} kHz
+Scan stopped: {0}	Pyyhkäisy pysäytetty: {0}
+Scan: {0}	Pyyhkäisy: {0}
+Cannot record: {0}	Tallennus ei onnistu: {0}
+Rig sound card "{0}" not available ({1}): recording the speakers	Radion äänikortti ”{0}” ei ole käytettävissä ({1}): tallennetaan kaiuttimet
+Recording the sound of "{0}" (click REC to stop)	Tallennetaan laitteen ”{0}” ääntä (lopeta napsauttamalla REC)
+{0} (not connected)	{0} (ei kytketty)
+REC: "{0}" will be recorded when only the rig is heard	REC: ”{0}” tallennetaan, kun kuunnellaan vain radiota
+Writing "{0}": {1}%	Kirjoitetaan ”{0}”: {1} %
+Recording saved: "{0}"	Tallenne tallennettu: ”{0}”
+Last {0} messages (click: hide or show this kind of message again, ✓ = hidden)	Viimeiset {0} viestiä (napsautus: piilota tai näytä tämäntyyppiset viestit uudelleen, ✓ = piilotettu)
+Show all hidden messages again ({0})	Näytä kaikki piilotetut viestit uudelleen ({0})
+A new version of SDRLink is available: V{0}	SDRLinkin uusi versio on saatavilla: V{0}
+Version in use: V{0}	Käytössä oleva versio: V{0}
+Latest published version: V{0}	Viimeisin julkaistu versio: V{0}
+Version {0} page (download, what's new):	Version {0} sivu (lataus, uudet ominaisuudet):
+Interface:	Liitäntä:
+Brand:	Merkki:
+Model:	Malli:
+Port:	Portti:
+Baud rate:	Nopeus:
+Stop bits:	Stop-bitit:
+CI-V address (hex):	CI-V-osoite (hex):
+OmniRig rig:	OmniRig-radio:
+Host:	Isäntä:
+TX detection (HRD):	TX-tunnistus (HRD):
+Hamlib model no.:	Hamlib-mallinro:
+Language:	Kieli:
+Sync:	Synkr.:
+WebSDR offset (Hz):	WebSDR-siirtymä (Hz):
+restore after (ms):	palautusviive (ms):
+kHz:	kHz:
+Step:	Askel:
+WebSDR:	WebSDR:
+WebSDR volume:	WebSDR:n äänenvoimakkuus:
+TRX volume:	TRX-voimakkuus:
+ExpertSDR volume:	ExpertSDR:n äänenvoimakkuus:
+HDSDR volume:	HDSDR:n äänenvoimakkuus:
+Open log	Avaa loki
+Text size…	Tekstin koko…
+Import/Export ▾	Tuonti/Vienti ▾
+…	…
+Download Hamlib…	Lataa Hamlib…
+SDRLINK cable ▾	SDRLINK-kaapeli ▾
+Scan setup	Pyyhkäisyn asetukset
+▶ Scan	▶ Pyyhkäisy
+QSY	QSY
+Save	Tallenna
+Memories	Muistit
+▾	▾
+Go	Siirry
+◀ Back	◀ Takaisin
+Reload	Lataa uudelleen
+★ Add to favorites	★ Lisää suosikkeihin
+Remove from favorites	Poista suosikeista
+Manage favorites…	Hallitse suosikkeja…
+Find WebSDRs…	Etsi WebSDR-vastaanottimia…
+Mute WebSDR	Mykistä WebSDR
+Mute TRX	Mykistä TRX
+⇄	⇄
+Mute ExpertSDR	Mykistä ExpertSDR
+Mute HDSDR	Mykistä HDSDR
+Auto-connect at startup	Yhdistä automaattisesti käynnistettäessä
+Dark mode	Tumma tila
+Check for updates	Tarkista päivitykset
+RTS	RTS
+DTR	DTR
+Start rigctld:	Käynnistä rigctld:
+Sync mode	Synkronoi lähetelaji
+Mute WebSDR while transmitting	Mykistä WebSDR lähetyksen ajaksi
+Auto notch (DNF)	Auto-notch (DNF)
+Reduced view	Pienennetty näkymä
+Mini view	Mininäkymä
+Always on top	Aina päällimmäisenä
+PTT view	PTT-näkymä
+COM port (direct CAT)	COM-portti (suora CAT)
+OmniRig	OmniRig
+TCI	TCI
+Ham Radio Deluxe	Ham Radio Deluxe
+Hamlib (rigctld)	Hamlib (rigctld)
+MOX/TX/PTT buttons	MOX/TX/PTT-painikkeet
+MOX/VOX/TX/PTT buttons	MOX/VOX/TX/PTT-painikkeet
+Both ways	Molempiin suuntiin
+Rig → WebSDR	Radio → WebSDR
+WebSDR → Rig	WebSDR → Radio
+100 Hz	100 Hz
+250 Hz	250 Hz
+500 Hz	500 Hz
+1 kHz	1 kHz
+2.5 kHz	2,5 kHz
+5 kHz	5 kHz
+10 kHz	10 kHz
+Frequency (kHz):	Taajuus (kHz):
+Mode:	Lähetelaji:
+(mode unchanged)	(lähetelaji ennallaan)
+Edit…	Muokkaa…
+Frequency (kHz)	Taajuus (kHz)
+Mode	Lähetelaji
+Select a memory first.	Valitse ensin muisti.
+Edit memory	Muokkaa muistia
+{0} memory(ies). Click a memory to go there.	{0} muistia. Siirry muistiin napsauttamalla sitä.
+Tuned to "{0}" ({1} kHz).	Viritetty: ”{0}” ({1} kHz).
+Remove the memory "{0}"?	Poistetaanko muisti ”{0}”?
+Delete the list "{0}" and its {1} memory(ies)?	Poistetaanko luettelo ”{0}” ja sen {1} muistia?
+OmniRig is not installed (OmniRig.OmniRigX not found).	OmniRigiä ei ole asennettu (OmniRig.OmniRigX ei löytynyt).
+Dark mode colour	Tumman tilan väri
+Light mode colour	Vaalean tilan väri
+SDRLink needs Microsoft .NET Framework 4.6.2 or later (4.8 recommended).\nIt is not installed on this PC.\n\nDownload and install .NET Framework 4.8 now?\n(a restart may be required, then start SDRLink again)	SDRLink tarvitsee Microsoft .NET Framework 4.6.2:n tai uudemman (suositus 4.8).\nSitä ei ole asennettu tähän tietokoneeseen.\n\nLadataanko ja asennetaanko .NET Framework 4.8 nyt?\n(uudelleenkäynnistys voi olla tarpeen, käynnistä sitten SDRLink uudelleen)
+SDRLink - missing component	SDRLink - puuttuva komponentti
+SDRLink needs the Microsoft Edge WebView2 Runtime to display WebSDRs.\nIt is not installed on this PC.\n\nDownload and install WebView2 now? (free, about 2 MB)	SDRLink tarvitsee Microsoft Edge WebView2 Runtimen WebSDR-sivujen näyttämiseen.\nSitä ei ole asennettu tähän tietokoneeseen.\n\nLadataanko ja asennetaanko WebView2 nyt? (ilmainen, noin 2 Mt)
+Download or installation failed:\n	Lataus tai asennus epäonnistui:\n
+\n\nThe official download page will open:\n	\n\nVirallinen lataussivu avautuu:\n
+the audio output does not answer	äänilähtö ei vastaa
+recording too long for the WAV format (4 GB at most)	tallenne on liian pitkä WAV-muodolle (enintään 4 Gt)
+Save the recording	Tallenna tallenne
+Folder:	Kansio:
+Format:	Muoto:
+Browse…	Selaa…
+Save file	Tallenna
+Delete	Poista
+Delete this recording without saving it?	Poistetaanko tämä tallenne tallentamatta?
+compressed, plays everywhere	pakattu, toistuu kaikkialla
+lossless, large file	häviötön, suuri tiedosto
+lossless, compressed	häviötön, pakattu
+Folder where the recording is saved	Kansio, johon tallenne tallennetaan
+Enter a name for the file.	Anna tiedostolle nimi.
+Cannot create the folder: 	Kansiota ei voi luoda: 
+unsupported audio format ({0} bits, {1} Hz)	äänimuotoa ei tueta ({0} bittiä, {1} Hz)
+Windows MP3 encoder not available (0x{0:X8}): choose WAV or FLAC	Windowsin MP3-kooderi ei ole käytettävissä (0x{0:X8}): valitse WAV tai FLAC
+Recording length: {0}	Tallenteen pituus: {0}
+"{0}" already exists. Replace it?	”{0}” on jo olemassa. Korvataanko?
+Full reset (all settings, memories and colours are lost)	Täydellinen palautus (kaikki asetukset, muistit ja värit menetetään)
+SDRLink goes back to how it was when first installed: starting WebSDR favorites, no memory, no scan, original colours, browser data deleted.	SDRLink palaa ensiasennuksen tilaan: alkuperäiset WebSDR-suosikit, ei muisteja, ei pyyhkäisyä, alkuperäiset värit, selaimen tiedot poistettu.
+Partial reset:	Osittainen palautus:
+Colours (buttons, REC, palette)	Värit (painikkeet, REC, paletti)
+WebSDR (favorites and favorite lists, back to the starting ones)	WebSDR (suosikit ja suosikkiluettelot, palautettu alkuperäisiksi)
+Configuration (rig, interface, sync, audio, display, language, name…)	Kokoonpano (radio, liitäntä, synkronointi, ääni, näkymä, kieli, nimi…)
+Built-in browser data (cache, cookies, settings kept by the WebSDR sites)	Sisäänrakennetun selaimen tiedot (välimuisti, evästeet, WebSDR-sivustojen tallentamat asetukset)
+Worth trying if the WebSDR pages no longer show (empty window, as if there were no Internet).	Kokeile, jos WebSDR-sivut eivät enää näy (tyhjä ikkuna, kuin ilman internetiä).
+Reset	Palauta
+SDRLink will then restart. The current settings are kept in {0} (Import/Export can load them back). SDRLink updates never reset anything.	SDRLink käynnistyy sen jälkeen uudelleen. Nykyiset asetukset säilytetään tiedostossa {0} (Tuonti/vienti voi ladata ne takaisin). SDRLinkin päivitykset eivät koskaan palauta mitään.
+Connecting...	Yhdistetään...
+Connected, waiting for the rig...	Yhdistetty, odotetaan radiota...
+Rig online	Radio yhteydessä
+The rig does not answer (check port, baud rate, CI-V address, CAT menu)	Radio ei vastaa (tarkista portti, nopeus, CI-V-osoite, CAT-valikko)
+Error: 	Virhe: 
+Profile:	Profiili:
+Rename	Nimeä uudelleen
+Scan type:	Pyyhkäisyn tyyppi:
+Frequencies	Taajuudet
+Start (kHz):	Alku (kHz):
+End (kHz):	Loppu (kHz):
+Time on each frequency:	Aika kullakin taajuudella:
+Skipped ranges (from … to … kHz):	Ohitettavat alueet (… – … kHz):
++ Skipped range	+ Ohitettava alue
+Memories to scan:	Pyyhkäistävät muistit:
+Time on each memory:	Aika kussakin muistissa:
+(no memory: Memories button)	(ei muisteja: Muistit-painike)
+Start scan	Aloita pyyhkäisy
+from	alkaen
+to	asti
+First type a profile name in the "Profile" box.	Kirjoita ensin profiilin nimi "Profiili"-kenttään.
+First choose a profile in the list, then type its new name in the box and click Rename.	Valitse ensin profiili luettelosta, kirjoita sitten sen uusi nimi kenttään ja napsauta Nimeä uudelleen.
+Choose in the list the profile to delete.	Valitse luettelosta poistettava profiili.
+Enter different start and end frequencies, in kHz (e.g. 7000 and 7200).	Anna eri alku- ja lopputaajuus kHz:inä (esim. 7000 ja 7200).
+All frequencies from start to end are in skipped ranges.	Kaikki taajuudet alusta loppuun ovat ohitettavilla alueilla.
+Check at least one memory to scan.	Valitse vähintään yksi pyyhkäistävä muisti.
+memories: {0}, {1}	muistit: {0}, {1}
+skipped ranges: {0}	ohitettavat alueet: {0}
+{0} s	{0} s
+{0} min	{0} min
+Replace the profile "{0}" with the settings shown?	Korvataanko profiili "{0}" näytetyillä asetuksilla?
+{0} profiles at most: delete one first.	Enintään {0} profiilia: poista ensin yksi.
+The profile "{0}" already exists.	Profiili "{0}" on jo olemassa.
+Delete the profile "{0}"?	Poistetaanko profiili "{0}"?
+Skipped range no. {0}: enter two frequencies in kHz (e.g. 7097 and 7103).	Ohitettava alue nro {0}: anna kaksi taajuutta kHz:inä (esim. 7097 ja 7103).
+No TCI server at 	TCI-palvelinta ei löydy osoitteesta 
+TCI connection lost	TCI-yhteys katkesi
+unavailable	ei käytettävissä
+unexpected format	odottamaton muoto
+Find WebSDRs (France and neighbouring countries)	Etsi WebSDR-vastaanottimia (Ranska ja naapurimaat)
+All	Kaikki
+Max distance from the centre of France (km):	Enimmäisetäisyys Ranskan keskipisteestä (km):
+Filter:	Suodatin:
+Type:	Tyyppi:
+Location	Sijainti
+Country	Maa
+Users	Käytt.
+Add checked to favorites	Lisää merkityt suosikkeihin
+Refresh	Päivitä
+Searching directories (websdr.org, KiwiSDR, ReceiverBook)…	Haetaan hakemistoista (websdr.org, KiwiSDR, ReceiverBook)…
+Please select a receiver in the list first.	Valitse ensin vastaanotin luettelosta.
+Please check the receivers to add first.	Merkitse ensin lisättävät vastaanottimet.
+Add to favorites	Lisää suosikkeihin
+{0} receiver(s) shown, {1} checked, {2} already in favorites hidden   —   sources: 	{0} vastaanotin(ta) näkyvissä, {1} merkitty, {2} jo suosikeissa piilotettu   —   lähteet: 
+{0} favorite(s) added to "{1}". You can rename them in "Manage favorites…".	{0} suosikki(a) lisätty luetteloon ”{1}”. Voit nimetä ne uudelleen kohdassa ”Hallitse suosikkeja…”.
+Profile name	Profiilin nimi
+Noise reducer (DNR)	Kohinanvaimennus (DNR)
+Check at startup	Tarkista käynnistettäessä
+Name or callsign for WebSDRs	WebSDR-vastaanottimille annettava nimi tai kutsumerkki
+Import: this file does not contain SDRLink or PhoneSDRLink settings	Tuonti: tiedosto ei sisällä SDRLinkin tai PhoneSDRLinkin asetuksia
+Configuration (display, language, name…)	Kokoonpano (näyttö, kieli, nimi…)
+Favorites, memories and scan profiles already in the app:	Sovelluksessa jo olevat suosikit, muistit ja skannausprofiilit:
+Full reset (all settings, favorites and memories are lost)	Täysi nollaus (kaikki asetukset, suosikit ja muistit menetetään)
+Full reset: all settings, favorites, memories and scans will be lost.	Täysi nollaus: kaikki asetukset, suosikit, muistit ja skannaukset menetetään.
+⚠ Warning	⚠ Varoitus
+Continue?	Jatketaanko?
+WebSDR address	WebSDR-osoite
+Check a single favorite.	Valitse vain yksi suosikki.
+Tick to add to favorites; long-press a receiver to listen to it.	Rastita lisätäksesi suosikkeihin; paina vastaanotinta pitkään kuunnellaksesi sitä.
+◀ swipe: − frequency | + frequency ▶	◀ pyyhkäise: − taajuus | + taajuus ▶
+🔇 Muted	🔇 Mykistetty
+The page crashed: reloading	Sivu kaatui: ladataan uudelleen
+Phone call: WebSDR sound muted	Puhelu: WebSDR:n ääni mykistetty
+PhoneSDRLink: updates	PhoneSDRLink: päivitykset
+You are using the latest version.	Käytät uusinta versiota.
+Sort by:	Lajittelu:
+🔒 Locked: press Lock to change	🔒 Lukittu: muuta painamalla Lukko
+Mute	Mykistä
+INIT: restarting the WebSDR	INIT: WebSDR käynnistetään uudelleen
+Lock	Lukko
+This page cannot be displayed in this app	Tätä sivua ei voi näyttää tässä sovelluksessa
+Keep the screen on	Älä sammuta näyttöä
+Spectrum zoom (1 kHz per mm)	Spektrin zoomaus (1 kHz / mm)
+Cannot record: no audio	Tallennus ei onnistu: ei ääntä
+Cannot record: 	Tallennus ei onnistu:
+The recordings are in Music/PhoneSDRLink	Tallenteet ovat kansiossa Musiikki/PhoneSDRLink
+Listening to "{0}"	Kuuntelet kohdetta "{0}"
+{0} minutes	{0} minuuttia
+Cancel the timer	Peruuta ajastin
+Other duration (minutes)…	Muu kesto (minuuttia)…
+Cut the sound and close the application in:	Mykistä ääni ja sulje sovellus:
+Duration in minutes	Kesto minuutteina
+Invalid duration (1 to 1440 minutes).	Virheellinen kesto (1–1440 minuuttia).
+At the same time as the sound ({0} min)	Samaan aikaan äänen kanssa ({0} min)
+{0} min (after the sound is cut)	{0} min (äänen mykistyksen jälkeen)
+The recording in progress stops in:	Käynnissä oleva tallennus pysähtyy:
+Stop the recording in (minutes)	Pysäytä tallennus (minuuttia)
+The sound will be cut and the application closed in {0} min	Ääni mykistetään ja sovellus suljetaan {0} min kuluttua
+(recording stopped in {0} min)	(tallennus pysähtyy {0} min kuluttua)
+Timer cancelled	Ajastin peruttu
+Sound cut; the application will close when the recording ends	Ääni mykistetty; sovellus suljetaan tallennuksen päätyttyä
+Cannot set the bandwidth: no active WebSDR	Kaistanleveyttä ei voi asettaa: ei aktiivista WebSDR:ää
+WebSDR default filter	WebSDR:n oletussuodatin
+Other value (kHz)…	Muu arvo (kHz)…
+Signal bandwidth:	Signaalin kaistanleveys:
+Bandwidth in kHz (0.3 to 12)	Kaistanleveys kHz:nä (0,3–12)
+Invalid value (0.3 to 12 kHz).	Virheellinen arvo (0,3–12 kHz).
+Bandwidth: WebSDR default filter	Kaistanleveys: WebSDR:n oletussuodatin
+Bandwidth: {0}	Kaistanleveys: {0}
+The recording continues on the new WebSDR	Tallennus jatkuu uudella WebSDR:llä
+Check for updates at startup	Tarkista päivitykset käynnistyksen yhteydessä
+PhoneSDRLink V{0} is available (you are using V{1}).	PhoneSDRLink V{0} on saatavilla (käytössä V{1}).
+Update available	Päivitys saatavilla
+Download and install now? Android will ask for confirmation.	Ladataanko ja asennetaanko nyt? Android pyytää vahvistuksen.
+Install	Asenna
+Open the download page?	Avataanko lataussivu?
+Downloading the update…	Ladataan päivitystä…
+Update failed: opening the download page	Päivitys epäonnistui: avataan lataussivu
+Update installation cancelled or failed	Päivityksen asennus peruttiin tai epäonnistui
+Search the list…	Hae luettelosta…
+Bandwidth in kHz (0.1 to 15)	Kaistanleveys kHz (0,1–15)
+Invalid value (0.1 to 15 kHz).	Virheellinen arvo (0,1–15 kHz).
+Automatic WebSDR reset	WebSDR:n automaattinen nollaus
+Reloads the WebSDR if the sound has been lost for 30 s (unless volume is zero or muted).	Lataa WebSDR:n uudelleen, jos ääni on poissa 30 s (paitsi jos äänenvoimakkuus on nolla tai mykistetty).
+No sound for 30 s: the WebSDR is reloaded.	Ei ääntä 30 s: WebSDR ladataan uudelleen.
+Main screen colours:	Pääruudun värit:
+Button background	Painikkeiden tausta
+Button text	Painikkeiden teksti
+Frequency text	Taajuuden teksti
+Frequency background	Taajuuden tausta
+Tuning bar foreground	Virityspalkin etuala
+Tuning bar background	Virityspalkin tausta
+Default colours	Oletusvärit
+Choose a colour	Valitse väri
+Same colour as its counterpart (text would vanish): pick another one	Sama väri kuin vastineella (teksti katoaisi): valitse toinen
+Colours	Värit
+Colours…	Värit…
+General background	Yleinen tausta
+Custom colour (RGB)	Oma väri (RGB)
+G	G
+Headset button: stop the scan	Kuulokkeiden painike: pysäytä skannaus
+Pressing the earphone or headset button stops the scan; pressing again resumes it.	Kuulokkeiden painikkeen painallus pysäyttää skannauksen; uusi painallus jatkaa sitä.
+headset button	kuulokkeiden painike
+Back one step: {0}	Yksi askel taaksepäin: {0}
+Headset buttons (stop / start the scan)	Kuulokkeiden painikkeet (skannauksen pysäytys / käynnistys)
+Earphone or headset button: stops the scan, then starts it again; a double press while it is stopped goes back one step. Unticked: the headset buttons are ignored.	Kuulokkeiden painike: pysäyttää skannauksen ja käynnistää sen uudelleen; kaksoispainallus pysäytettynä siirtyy yhden askeleen taaksepäin. Ei valittu: kuulokkeiden painikkeita ei huomioida.
+Quit the app	Sulje sovellus
+Quit PhoneSDRLink? The sound and the scan stop.	Suljetaanko PhoneSDRLink? Ääni ja skannaus pysähtyvät.
+Quit	Sulje
+FT8 / FreeDV decoder…	FT8- / FreeDV-dekooderi…
+Decoder	Dekooderi
+Analyses the WebSDR sound continuously, even when muted. FT8: USB or DATA mode, on an FT8 frequency (7.074, 14.074 MHz…); the phone clock must be accurate. FreeDV RADE: USB mode, on a RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	WebSDR:n ääntä analysoidaan jatkuvasti, vaikka se olisi mykistetty. FT8: USB- tai DATA-tila, FT8-taajuudella (7.074, 14.074 MHz…); puhelimen kellon on oltava oikein. FreeDV RADE: USB-tila, RADE-signaalilla (14.236 MHz…); dekoodattu puhe korvaa WebSDR:n äänen.
+UTC time · DT (s) · audio frequency (Hz) · message	UTC-aika · DT (s) · äänitaajuus (Hz) · viesti
+Starting…	Käynnistetään…
+FT8: listening	FT8: kuuntelee
+Decoder not available on this phone	Dekooderi ei ole käytettävissä tässä puhelimessa
+Decoder stopped	Dekooderi pysäytetty
+No sound to decode in this page	Tällä sivulla ei ole dekoodattavaa ääntä
+FreeDV RADE needs a 64-bit phone	FreeDV RADE vaatii 64-bittisen puhelimen
+in sync (SNR {0} dB)	synkronoitu (SNR {0} dB)
+signal lost	signaali menetetty
+in sync	synkronoitu
+offset	poikkeama
+searching for the signal…	etsitään signaalia…
+FT8: {0} slots, {1} messages, delay {2} s	FT8: {0} jaksoa, {1} viestiä, viive {2} s
+Stop	Pysäytä
+FT8 / FT4 / CW / RTTY / FreeDV decoder…	FT8- / FT4- / CW- / RTTY- / FreeDV-dekooderi…
+Decoder colours (the two FT8 / FT4 periods):	Dekooderin värit (kaksi FT8- / FT4-jaksoa):
+Decoder: period 1	Dekooderi: jakso 1
+Decoder: period 2	Dekooderi: jakso 2
+The WebSDR sound is analysed continuously, even when muted. FT8 / FT4: USB or DATA mode, on an FT8 or FT4 frequency (7.074 / 7.0475, 14.074 / 14.080 MHz…); the phone clock must be accurate. CW: CW or USB mode, on a CW signal. RTTY: USB or LSB mode (at least 500 Hz bandwidth), on an RTTY signal (14.080 to 14.099 MHz…). FreeDV RADE: USB mode, on a RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	WebSDR:n ääntä analysoidaan jatkuvasti, vaikka se olisi mykistetty. FT8 / FT4: USB- tai DATA-tila, FT8- tai FT4-taajuudella (7.074 / 7.0475, 14.074 / 14.080 MHz…); puhelimen kellon on oltava oikein. CW: CW- tai USB-tila, CW-signaalilla. RTTY: USB- tai LSB-tila (vähintään 500 Hz kaista), RTTY-signaalilla (14.080–14.099 MHz…). FreeDV RADE: USB-tila, RADE-signaalilla (14.236 MHz…); dekoodattu puhe korvaa WebSDR:n äänen.
+UTC time · DT (s) · audio frequency (Hz) · message (FT8, FT4); UTC time · text (CW, RTTY)	UTC-aika · DT (s) · äänitaajuus (Hz) · viesti (FT8, FT4); UTC-aika · teksti (CW, RTTY)
+Show the latest messages on the main screen	Näytä viimeisimmät viestit pääruudulla
+{3}: {0} slots, {1} messages, delay {2} s	{3}: {0} jaksoa, {1} viestiä, viive {2} s
+listening	kuuntelee
+reversed	käänteinen
+Settings (SET)…	Asetukset (SET)…
+CW settings (applied immediately):	CW-asetukset (otetaan heti käyttöön):
+Automatic tone	Automaattinen äänenkorkeus
+Automatic speed	Automaattinen nopeus
+Tone: {0} Hz	Äänenkorkeus: {0} Hz
+Filter: {0} Hz	Suodatin: {0} Hz
+Speed: {0} WPM	Nopeus: {0} WPM
+Detection threshold: {0} %	Tunnistuskynnys: {0} %
+Squelch (signal / noise): ×{0}	Squelch (signaali / kohina): ×{0}
+Letter gap: {0} dots	Kirjainväli: {0} pistettä
+Word gap: {0} dots	Sanaväli: {0} pistettä
+Default values	Oletusarvot
+Filter follows the speed	Suodatin seuraa nopeutta
+Drift tracking (AFC)	Ajelehtimisen seuranta (AFC)
+AGC (fading): {0}	AGC (häipyminen): {0}
+slow	hidas
+medium	keskinopea
+fast	nopea
+RTTY settings (applied immediately):	RTTY-asetukset (otetaan heti käyttöön):
+Speed (baud rate)	Nopeus (baudia)
+Shift between the two tones	Äänten välinen siirtymä
+Polarity	Napaisuus
+Automatic	Automaattinen
+Normal (mark = low tone)	Normaali (mark = matala ääni)
+Reversed	Käänteinen
+Automatic frequency	Automaattinen taajuus
+Low tone: {0} Hz	Matala ääni: {0} Hz
+A space returns to letters (UOS)	Väli palauttaa kirjaimiin (UOS)
+Normal listening all the time; as soon as FreeDV RADE frames are decoded, the sound switches to the decoded speech. Suspended while another decoder is active, resumed as soon as it stops.	Normaali kuuntelu koko ajan; heti kun FreeDV RADE -kehyksiä dekoodataan, ääni vaihtuu dekoodattuun puheeseen. Keskeytyy, kun toinen dekooderi on käynnissä, ja jatkuu sen pysähtyessä.
+Audio frequency: {0} Hz	Äänitaajuus: {0} Hz
+Automatic frequency (strongest signal)	Automaattinen taajuus (voimakkain signaali)
+Bottom of the screen	Näytön alareuna
+Cut the sound in:	Mykistä ääni:
+FT8 / FT4 / CW / RTTY / PSK31 / SSTV / FreeDV decoder…	FT8 / FT4 / CW / RTTY / PSK31 / SSTV / FreeDV-dekooderi…
+Folder: Android/data/fr.f5pbg.phonesdrlink/files/Pictures/SSTV	Kansio: Android/data/fr.f5pbg.phonesdrlink/files/Pictures/SSTV
+No application can open the folder: look in Pictures › PhoneSDRLink	Mikään sovellus ei voi avata kansiota: katso Pictures › PhoneSDRLink
+Open the folder of saved pictures	Avaa tallennettujen kuvien kansio
+PSK31 settings (applied immediately):	PSK31-asetukset (otetaan käyttöön heti):
+SSTV image saved: 	SSTV-kuva tallennettu:
+Save the pictures automatically (Pictures › PhoneSDRLink)	Tallenna kuvat automaattisesti (Pictures › PhoneSDRLink)
+Speed	Nopeus
+Squelch (phase coherence): {0} %	Kohinasalpa (vaiheen koherenssi): {0} %
+The recording in progress stops and the application closes in:	Käynnissä oleva tallennus pysähtyy ja sovellus sulkeutuu:
+The sound will be cut in {0} min; the recording will stop and the application close in {1} min	Ääni mykistyy {0} min kuluttua; tallennus pysähtyy ja sovellus sulkeutuu {1} min kuluttua
+Top of the screen	Näytön yläreuna
+Tuning bar	Viritinpalkki
+UTC time · DT (s) · audio frequency (Hz) · message (FT8, FT4); UTC time · text (CW, RTTY, PSK31); UTC time · picture mode (SSTV)	UTC-aika · DT (s) · äänitaajuus (Hz) · viesti (FT8, FT4); UTC-aika · teksti (CW, RTTY, PSK31); UTC-aika · kuvatila (SSTV)
+could not save	tallennus epäonnistui
+image complete	kuva valmis
+image saved: 	kuva tallennettu:
+listening at %.0f Hz	kuunnellaan taajuudella %.0f Hz
+searching for a signal…	etsitään signaalia…
+signal at %.0f Hz	signaali taajuudella %.0f Hz
+too short, not saved	liian lyhyt, ei tallennettu
+unsupported mode (VIS %d)	tilaa ei tueta (VIS %d)
+The WebSDR sound is analysed continuously, even when muted. FT8 / FT4: USB or DATA mode, on an FT8 or FT4 frequency (7.074 / 7.0475, 14.074 / 14.080 MHz…); the phone clock must be accurate. CW: CW or USB mode, on a CW signal. RTTY: USB or LSB mode (at least 500 Hz bandwidth), on an RTTY signal (14.080 to 14.099 MHz…). PSK31: USB mode, on a PSK31 signal (14.070, 7.035, 3.580 MHz…), the audio frequency is found automatically. SSTV: USB mode (at least 2.4 kHz bandwidth), on an SSTV frequency (14.230, 7.033, 3.730 MHz…); the mode is recognised automatically, the picture is shown and saved when it ends. FreeDV RADE: USB mode, on a RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	WebSDR-ääntä analysoidaan jatkuvasti, myös mykistettynä. FT8 / FT4: USB- tai DATA-tila, FT8- tai FT4-taajuudella (7,074 / 7,0475, 14,074 / 14,080 MHz…); puhelimen kellon on oltava tarkka. CW: CW- tai USB-tila, CW-signaalilla. RTTY: USB- tai LSB-tila (kaistanleveys vähintään 500 Hz), RTTY-signaalilla (14,080–14,099 MHz…). PSK31: USB-tila, PSK31-signaalilla (14,070, 7,035, 3,580 MHz…), äänitaajuus löytyy automaattisesti. SSTV: USB-tila (kaistanleveys vähintään 2,4 kHz), SSTV-taajuudella (14,230, 7,033, 3,730 MHz…); tila tunnistetaan automaattisesti, kuva näytetään ja tallennetaan lopuksi. FreeDV RADE: USB-tila, RADE-signaalilla (14,236 MHz…); dekoodattu puhe korvaa WebSDR-äänen.
+CW or USB mode, on a CW signal. Settings (tone, filter, speed, thresholds…) under the text.	CW- tai USB-tila, CW-signaalilla. Asetukset (sävy, suodatin, nopeus, kynnykset…) tekstin alla.
+Received text (reception frame): it will appear here.	Vastaanotettu teksti (vastaanottokehys): se näkyy tässä.
+The WebSDR sound is analysed continuously, even when muted.	WebSDR-ääntä analysoidaan jatkuvasti, vaikka se olisi mykistetty.
+USB mode (at least 2.4 kHz bandwidth), on an SSTV frequency (14.230, 7.033, 3.730 MHz…); the picture mode is recognised automatically, the picture builds up line by line and is saved when it ends.	USB-tila (kaistanleveys vähintään 2,4 kHz), SSTV-taajuudella (14.230, 7.033, 3.730 MHz…); kuvatila tunnistetaan automaattisesti, kuva muodostuu rivi riviltä ja tallennetaan lopuksi.
+USB mode, on a FreeDV RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	USB-tila, FreeDV RADE -signaalilla (14.236 MHz…); dekoodattu puhe korvaa WebSDR-äänen.
+USB mode, on a JT9 frequency (14.078, 7.078, 3.578 MHz…). 1-minute slots; the phone clock must be accurate.	USB-tila, JT9-taajuudella (14.078, 7.078, 3.578 MHz…). 1 minuutin aikavälit; puhelimen kellon on oltava tarkka.
+USB mode, on a PSK31 signal (14.070, 7.035, 3.580 MHz…); the audio frequency is found automatically (or set by hand). PSK63 possible.	USB-tila, PSK31-signaalilla (14.070, 7.035, 3.580 MHz…); äänitaajuus löydetään automaattisesti (tai asetetaan käsin). PSK63 mahdollinen.
+USB mode, on a WSPR frequency (14.0956, 7.0386, 10.1387 MHz…: carrier frequency + 1500 Hz). 2-minute slots; the phone clock must be accurate; first results at the end of the first slot.	USB-tila, WSPR-taajuudella (14.0956, 7.0386, 10.1387 MHz…: kantoaaltotaajuus + 1500 Hz). 2 minuutin aikavälit; puhelimen kellon on oltava tarkka; ensimmäiset tulokset ensimmäisen aikavälin lopussa.
+USB or DATA mode, on an FT8 (7.074, 14.074 MHz…) or FT4 (7.0475, 14.080 MHz…) frequency. The phone clock must be accurate.	USB- tai DATA-tila, FT8- (7.074, 14.074 MHz…) tai FT4-taajuudella (7.0475, 14.080 MHz…). Puhelimen kellon on oltava tarkka.
+USB or LSB mode (at least 500 Hz bandwidth), on an RTTY signal (14.080 to 14.099 MHz…). Settings under the text.	USB- tai LSB-tila (kaistanleveys vähintään 500 Hz), RTTY-signaalilla (14.080–14.099 MHz…). Asetukset tekstin alla.
+UTC time · DT (s) · audio frequency (Hz) · message. The two periods (even and odd) are shown in two colours.	UTC-aika · DT (s) · äänitaajuus (Hz) · viesti. Kaksi jaksoa (parillinen ja pariton) näytetään kahdella värillä.
+UTC time · SNR (dB) · DT (s) · audio frequency (Hz) · callsign, locator, power (dBm).	UTC-aika · SNR (dB) · DT (s) · äänitaajuus (Hz) · kutsumerkki, lokaattori, teho (dBm).
+UTC time · SNR (dB) · DT (s) · audio frequency (Hz) · message.	UTC-aika · SNR (dB) · DT (s) · äänitaajuus (Hz) · viesti.
+UTC time · picture mode.	UTC-aika · kuvatila.
+UTC time · text.	UTC-aika · teksti.
+FT8 / FT4 / WSPR / JT9 / CW / RTTY / PSK31 / SSTV / FreeDV decoder…	FT8 / FT4 / WSPR / JT9 / CW / RTTY / PSK31 / SSTV / FreeDV-dekooderi…
+(original position)	(alkuperäinen paikka)
+Asks the WebSDR for a larger audio output buffer: more latency, in the hope of removing small dropouts. The WebSDR is reloaded when the value is changed.	Pyytää WebSDR:ltä suurempaa äänen ulostulopuskuria: enemmän viivettä, toivoen että pienet äänen katkot poistuvat. WebSDR ladataan uudelleen, kun arvoa muutetaan.
+Audio buffer: {0} ms; reloading the WebSDR	Äänipuskuri: {0} ms; ladataan WebSDR uudelleen
+Bottom left	Alhaalla vasemmalla
+Bottom right	Alhaalla oikealla
+Copy "{0}" to ▸	Kopioi "{0}" kohteeseen ▸
+Digital modes	Digitaaliset lähetystavat
+Extra audio buffer (test)	Lisäpuskuri äänelle (testi)
+IARU Region 1 (Europe, Africa)	IARU-alue 1 (Eurooppa, Afrikka)
+IARU Region 2 (Americas)	IARU-alue 2 (Amerikka)
+IARU Region 3 (Asia-Pacific)	IARU-alue 3 (Aasia ja Tyynenmeri)
+INIT + − buttons	INIT + − -painikkeet
+None (original setting)	Ei mitään (alkuperäinen asetus)
+Top left	Ylhäällä vasemmalla
+Top right	Ylhäällä oikealla
+Usual {0} frequencies, {1}: they follow the decoder mode. Click to go there (long press: copy to a list).	Yleiset {0}-taajuudet, {1}: ne seuraavat dekooderin tilaa. Napsauta siirtyäksesi sinne (pitkä painallus: kopioi luetteloon).
+horizontal	vaakasuora
+vertical	pystysuora
+Active digital mode (frequency box)	Aktiivinen digitaalitila (taajuuskenttä)
+Detection threshold (applied immediately):	Tunnistuskynnys (otetaan käyttöön heti):
+normal (original)	normaali (alkuperäinen)
+slightly more sensitive	hieman herkempi
+sensitive	herkkä
+very sensitive	erittäin herkkä
+maximum (risk of false detections)	enimmäis (väärien tunnistusten riski)
+Weak-signal sensitivity: {0}	Herkkyys heikoille signaaleille: {0}
+The higher the value, the more the start code, the sync pulses and the lines are accepted with little signal.	Mitä suurempi arvo, sitä helpommin aloituskoodi, tahdistuspulssit ja rivit hyväksytään heikolla signaalilla.
+— signal found again, line	— signaali löytyi uudelleen, rivi
+— start missing, picked up in progress	— alku puuttuu, poimittu kesken kaiken
+Sensitivity	Herkkyys
+Data loss	Tietohäviö
+Sensitivity (1 to 10): the higher the number, the weaker the signals the decoder accepts (start code, sync pulses, lines), at the risk of a few false detections. Data loss (1 to 10): how long the decoder keeps going with a picture when the signal disappears (3 s at 1, 12 s at 4, 120 s at 10); if the signal comes back in that time, the picture resumes at the right line and the lost lines stay grey; after that time the picture is saved as it is and the decoder listens again (it then finds the mode by itself).	Herkkyys (1–10): mitä suurempi luku, sitä heikompia signaaleja dekooderi hyväksyy (aloituskoodi, tahdistuspulssit, rivit), muutaman väärän havainnon riskillä. Tietohäviö (1–10): kuinka kauan dekooderi jatkaa kuvaa, kun signaali katoaa (3 s arvolla 1, 12 s arvolla 4, 120 s arvolla 10); jos signaali palaa tänä aikana, kuva jatkuu oikealta riviltä ja kadonneet rivit jäävät harmaiksi; tämän ajan jälkeen kuva tallennetaan sellaisenaan ja dekooderi kuuntelee uudelleen (se löytää tällöin tilan itse).
+Sensitivity (1 to 10): the higher the number, the weaker the signals the decoder accepts (start code, sync pulses, lines), at the risk of a few false detections.	Herkkyys (1–10): mitä suurempi luku, sitä heikompia signaaleja dekooderi hyväksyy (aloituskoodi, tahdistuspulssit, rivit), mikä voi aiheuttaa muutaman virheellisen tunnistuksen.
+Data loss (1 to 10): how long the decoder keeps going with a picture when the signal disappears (3 s at 1, 12 s at 4, 120 s at 10). If the signal comes back in that time, the picture resumes at the right line and the lost lines stay grey. After that time the picture is saved as it is and the decoder listens again (it then finds the mode by itself).	Tiedonmenetys (1–10): kuinka kauan dekooderi jatkaa kuvaa, kun signaali katoaa (3 s arvolla 1, 12 s arvolla 4, 120 s arvolla 10). Jos signaali palaa sinä aikana, kuva jatkuu oikealta riviltä ja menetetyt rivit jäävät harmaiksi. Sen ajan jälkeen kuva tallennetaan sellaisenaan ja dekooderi kuuntelee uudelleen (se löytää sitten tilan itse).
+USB mode, on a FreeDV RADE V2 signal (FreeDV 3.0). Warning: V2 is still in development (waveform and neural networks may change, not compatible with FreeDV 2.x's V1): this version uses a snapshot of the sources of 6 November 2026 and may not decode future V2 signals. The decoded speech replaces the WebSDR sound.	USB-tila, FreeDV RADE V2 -signaalille (FreeDV 3.0). Varoitus: V2 on vielä kehitteillä (aaltomuoto ja neuroverkot voivat muuttua, ei ole yhteensopiva FreeDV 2.x:n V1:n kanssa): tämä versio käyttää lähdekoodin tilannekuvaa 6. marraskuuta 2026, eikä se välttämättä pura tulevia V2-signaaleja. Puretty puhe korvaa WebSDR-äänen.
+Slow (30 s)	Hidas (30 s)
+Normal (15 s)	Normaali (15 s)
+Fast (10 s)	Nopea (10 s)
+USB mode, on a JS8Call frequency (14.078, 7.078, 3.578 MHz…). Receive only: heartbeat frames, directed messages, free text. Choose the transmitter's speed (the Speed list under the text): Slow (30 s slots), Normal (15 s), Fast (10 s), Turbo (6 s), Ultra (4 s); it must be the same as the station you listen to. The phone clock must be accurate.	USB-tila, JS8Call-taajuudella (14.078, 7.078, 3.578 MHz…). Vain vastaanotto: heartbeat-kehykset, suunnatut viestit, vapaa teksti. Valitse lähettimen nopeus (tekstin alla oleva Nopeus-luettelo): Hidas (30 s:n aikavälit), Normaali (15 s), Nopea (10 s), Turbo (6 s), Ultra (4 s); sen on oltava sama kuin kuuntelemallasi asemalla. Puhelimen kellon on oltava tarkka.
+UTC time · SNR (dB) · DT (s) · audio frequency (Hz) · frame (sender callsign: addressee or command, text). The two periods (even and odd) are shown in two colours.	UTC-aika · SNR (dB) · DT (s) · äänitaajuus (Hz) · kehys (lähettäjän kutsumerkki: vastaanottaja tai komento, teksti). Kaksi jaksoa (parillinen ja pariton) näytetään kahdella värillä.
+Highlight	Korostus
+USB or DATA mode, on an FT2 frequency (3.578, 7.052, 14.084 MHz…). FT2 is FT4 at double speed: 3.75 s slots, 2.5 s messages, 170 Hz wide. The phone clock must be accurate. Reception only; weak signals decode less well than in FT4 (shorter symbols).	USB- tai DATA-tila, FT2-taajuudella (3.578, 7.052, 14.084 MHz…). FT2 on kaksinkertaisella nopeudella toimiva FT4: 3.75 s aikaikkunat, 2.5 s viestit, 170 Hz leveys. Puhelimen kellon on oltava tarkka. Vain vastaanotto; heikot signaalit dekoodautuvat huonommin kuin FT4:ssä (lyhyemmät symbolit).
+Validate	Vahvista
+Back	Takaisin
+Highlight: callsigns or texts to spot, separated by commas	Korostus: kutsutunnukset tai tekstit, jotka halutaan huomata, pilkuilla erotettuina
+Finger ring: delay between two wheel strokes to accelerate	Sormus: viive kahden rullaliikkeen välillä kiihdyttämiseksi
+Two wheel strokes in the same direction closer together than this delay start the fast scroll; otherwise each stroke is a single step.	Kaksi rullaliikettä samaan suuntaan tätä viivettä lyhyemmällä välillä käynnistää nopean vierityksen; muuten jokainen liike on yksi askel.
+Headset / Wheel	Kuulokkeet / Rulla
+Finger ring: speed of the fast scroll (100 % = original speed)	Sormus: nopean vierityksen nopeus (100 % = alkuperäinen nopeus)
+Speed reached when several wheel strokes follow each other: from almost zero (10 %) to 150 %; 100 % is the original speed.	Nopeus, joka saavutetaan, kun useita rullaliikkeitä seuraa peräkkäin: lähes nollasta (10 %) 150 %:iin; 100 % on alkuperäinen nopeus.
+Reception buffer	Vastaanottopuskuri
+Auto frequency change for digital modes	Digitaalilajien taajuuden automaattinen vaihto
+When a decoder is started, tunes to the nearest frequency (and mode) of that decoder's "Digital modes" list.	Kun dekooderi käynnistetään, viritetään lähimmälle taajuudelle (ja lajille) dekooderin „Digitaaliset lajit“ -luettelosta.
+USB mode, on an Olivia signal (calling 8/250: 14.0729, 7.0729, 3.5729 MHz…; 16/500 and 32/1000 a little higher, around 14.075 and 14.106 MHz). Set the transmitter's number of tones and bandwidth (lists under the text): they must be the same as its own; common formats: 8/250, 16/500, 32/1000. The signal's centre is found automatically in the spectrum (or fixed by hand). The text appears in blocks, a few seconds after synchronisation; the signal can even be well below the noise. Receive only.	USB-tila, Olivia-signaalille (kutsutaajuudet 8/250: 14.0729, 7.0729, 3.5729 MHz…; 16/500 ja 32/1000 hieman ylempänä, noin 14.075 ja 14.106 MHz). Aseta lähettimen äänten määrä ja kaistanleveys (luettelot tekstin alla): niiden on oltava samat kuin lähettimellä; yleiset muodot: 8/250, 16/500, 32/1000. Signaalin keskitaajuus löytyy automaattisesti spektristä (tai se asetetaan käsin). Teksti ilmestyy lohkoina muutaman sekunnin kuluttua synkronoinnista; signaali voi olla jopa selvästi kohinan alapuolella. Vain vastaanotto.
+UTC time · text. Above the text, the status line shows the synchronisation, the signal-to-noise ratio and the frequency offset.	UTC-aika · teksti. Tekstin yläpuolella tilarivi näyttää synkronoinnin, signaali-kohinasuhteen ja taajuuspoikkeaman.
+USB mode, on a Contestia signal (an Olivia variant with 6-bit characters: 3.5825, 7.0425, 14.0725 MHz…). Set the transmitter's number of tones and bandwidth (lists under the text): common formats 8/250, 16/500, 32/1000. The signal's centre is found automatically in the spectrum (or fixed by hand). Receive only.	USB-tila, Contestia-signaalille (Olivian muunnelma 6-bittisillä merkeillä: 3.5825, 7.0425, 14.0725 MHz…). Aseta lähettimen äänten määrä ja kaistanleveys (luettelot tekstin alla): yleiset muodot 8/250, 16/500, 32/1000. Signaalin keskitaajuus löytyy automaattisesti spektristä (tai se asetetaan käsin). Vain vastaanotto.
+USB mode, on a Hellschreiber signal (Feld Hell: 14.063, 7.046, 3.592 MHz…; FM Hell 105: 3.585, 7.0695, 10.1425 MHz…). Choose the transmitter's variant in the list under the picture: Feld Hell, Slow Hell, Hell X5, Hell X9, FM Hell 105, FM Hell 245 or Hell 80. The text is not decoded into letters: it is written as a picture that you read by eye, like on the original machine (14-dot lines scrolling up). The frequency is found automatically in the spectrum; the dot rows line up by themselves. Receive only.	USB-tila, Hellschreiber-signaalille (Feld Hell: 14.063, 7.046, 3.592 MHz…; FM Hell 105: 3.585, 7.0695, 10.1425 MHz…). Valitse lähettimen muunnelma kuvan alla olevasta luettelosta: Feld Hell, Slow Hell, Hell X5, Hell X9, FM Hell 105, FM Hell 245 tai Hell 80. Tekstiä ei pureta kirjaimiksi: se kirjoitetaan kuvana, jonka luet silmällä kuten alkuperäisessä koneessa (14 pisteen rivit vierivät ylös). Taajuus löytyy automaattisesti spektristä; pistekuviot asettuvat kohdalleen itsestään. Vain vastaanotto.
+Picture: the letters are written from left to right and the line wraps at its end. If the text looks slanted, the two stations' clocks differ slightly: tracking catches up by itself.	Kuva: kirjaimet kirjoitetaan vasemmalta oikealle ja rivi vaihtuu sen lopussa. Jos teksti näyttää vinolta, asemien kellot poikkeavat hieman toisistaan: seuranta korjaa sen itse.
+{0} settings (applied immediately):	{0}-asetukset (otetaan käyttöön heti):
+Speed: about {0} characters per second ({1} tones over {2} Hz)	Nopeus: noin {0} merkkiä sekunnissa ({1} ääntä {2} Hz:n alueella)
+Number of tones	Äänten määrä
+Signal bandwidth	Signaalin kaistanleveys
+Automatic signal centre	Automaattinen signaalin keskitaajuus
+Signal centre: {0} Hz	Signaalin keskitaajuus: {0} Hz
+Reversed signal (opposite sideband)	Käännetty signaali (vastakkainen sivukaista)
+Frequency search margin: ± {0} tones	Taajuushaun marginaali: ± {0} ääntä
+Synchronisation integration: {0}	Synkronoinnin integrointi: {0}
+Synchronisation threshold (signal / noise): ×{0}	Synkronoinnin kynnys (signaali / kohina): ×{0}
+Hell settings (applied immediately):	Hell-asetukset (otetaan käyttöön heti):
+Transmitter variant	Lähettimen muunnelma
+Squelch: {0}	Squelch: {0}
+none	ei mitään
+Swap the tones (FM Hell 105 / 245, Hell 80)	Vaihda äänet keskenään (FM Hell 105 / 245, Hell 80)
+Clear the screen	Tyhjennä näyttö
+Save the picture	Tallenna kuva
+Nothing to save	Ei mitään tallennettavaa
+Could not save	Tallennus epäonnistui
+Picture saved: 	Kuva tallennettu: 
+Olivia: settings refused	Olivia: asetukset hylätty
+listening at %d Hz	kuuntelee taajuudella %d Hz
+in sync, S/N %.0f dB, offset %+.0f Hz, centre %d Hz	synkronissa, S/N %.0f dB, poikkeama %+.0f Hz, keskitaajuus %d Hz
+searching for a signal… (centre %d Hz)	etsitään signaalia… (keskitaajuus %d Hz)
+receiving at %.0f Hz (S/N %.0f dB)	vastaanotto taajuudella %.0f Hz (S/N %.0f dB)
+searching for a signal… (%.0f Hz)	etsitään signaalia… (%.0f Hz)
+Stored: 	Tallennettu: 
+Delete from the "Mem" list?	Poistetaanko "Mem"-luettelosta?
+Empty list: "Store" or the automatic storing fills it.	Tyhjä luettelo: "Store" tai automaattinen tallennus täyttää sen.
+Long press a line to delete it.	Pitkä painallus riville: poista se.
+Decoder button (SET)	Dekooderin painike (SET)
+Store in "Memories" ▸	Tallenna kohtaan "Memories" ▸
+Delete from the "Mem" list	Poista "Mem"-luettelosta
+Long press a line: store it in "Memories" or delete it.	Pitkä painallus riville: tallenna kohtaan "Memories" tai poista.
+waiting for a signal…	odotetaan signaalia…
+looking for the phasing…	etsitään vaiheistusta…
+picture: %d lines (%d:%02d)	kuva: %d riviä (%d:%02d)
+phasing: %d lines	vaiheistus: %d riviä
+USB mode, on a weather-fax station (carrier frequency − 1.9 kHz; the "Digital modes" list gives the right value). Choose the lines per minute (120 for most stations). The decoder waits for the phasing, then locks the line start and corrects the slant by itself; the picture is saved when it ends (stop tone or signal lost). Arriving in the middle of a picture: "Start the picture now". Receive only.	USB-tila, säämaksiaseman (sääfaksi) lähetykseen (kantoaallon taajuus − 1,9 kHz; "Digital modes" -luettelo antaa oikean arvon). Valitse rivit minuutissa (120 useimmilla asemilla). Dekooderi odottaa vaiheistusta, lukitsee rivin alun itse ja korjaa vinouden; kuva tallennetaan lopuksi (lopetusääni tai signaalin katoaminen). Jos tulet mukaan kuvan keskellä: "Aloita kuva nyt". Vain vastaanotto.
+UTC time · picture events. The picture stays visible under the status line.	UTC-aika · kuvatapahtumat. Kuva pysyy näkyvissä tilarivin alla.
+Lines per minute	Riviä minuutissa
+Reverse (LSB reception, or negative fax)	Käännä (LSB-vastaanotto tai negatiivinen faksi)
+Start the picture now	Aloita kuva nyt
+End the picture	Lopeta kuva
+Tolerant phasing detection	Salliva vaiheistuksen tunnistus
+A little	Vähän
+A lot	Paljon
+Trigger on the 300 Hz start tone	Käynnistys 300 Hz:n aloitusäänestä
+Re-align a picture joined midway	Kohdista kesken alkanut kuva uudelleen
+Black frame	Musta kehys
+White margin	Valkoinen marginaali
+start tone heard: looking for the phasing…	aloitusääni kuultu: etsitään vaiheistusta…
+Settings…	Parametrit…
+Settings	Parametrit
+Share the frequency	Jaa taajuus
+No WebSDR to share	Ei jaettavaa WebSDR:ää
+Invalid share link	Virheellinen jakolinkki
+Shared frequency	Jaettu taajuus
+Open {0} on {1}?	Avataanko {0}: {1}?
+{0} on {1}	{0} – {1}
+Update now	Päivitä nyt
+The update downloads and installs by itself; Android may ask for a final confirmation.	Päivitys latautuu ja asentuu itsestään; Android voi pyytää vielä viimeisen vahvistuksen.
+Downloading… {0}%	Ladataan… {0} %
+Downloading…	Ladataan…
+Installing… confirm in the Android window if it appears.	Asennetaan… vahvista Androidin ikkunassa, jos se tulee näkyviin.
+Update failed. Check the connection and try again.	Päivitys epäonnistui. Tarkista yhteys ja yritä uudelleen.
+Installation cancelled or failed. You can try again.	Asennus peruttiin tai se epäonnistui. Voit yrittää uudelleen.
+Max distance from the current position (km):	Enimmäisetäisyys nykyisestä sijainnista (km):
+Find WebSDRs	Etsi WebSDR-vastaanottimia
+Power saving mode	Virransäästötila
+Limits the WebSDR spectrum and waterfall animation to about 20 frames per second instead of 60: the processor and graphics chip work less, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected. Useful on 4G, on battery or when the phone gets hot; the spectrum is slightly less smooth.	Rajoittaa WebSDR:n spektrin ja vesiputouksen animaation noin 20 kuvaan sekunnissa 60:n sijaan: prosessori ja grafiikkapiiri kuormittuvat vähemmän, puhelin lämpenee vähemmän ja akku kestää pidempään. Ääni ja dekooderit eivät muutu. Hyödyllinen 4G:ssä, akulla tai kun puhelin kuumenee; spektri on hieman vähemmän sulava.
+Detects steady whistles (carriers) in the sound and attenuates them automatically. The level, from 1 (original setting) to 10, increases the number of whistles handled and the strength of the action. Not applied in CW or in digital modes (DATA, decoders).	Tunnistaa äänestä pysyvät vihellykset (kantoaallot) ja vaimentaa ne automaattisesti. Taso 1:stä (alkuperäinen asetus) 10:een lisää käsiteltävien vihellysten määrää ja vaikutuksen voimaa. Ei käytössä CW:ssä eikä digitaalisissa tiloissa (DATA, dekooderit).
+Attenuates the background hiss when there is no useful signal. The level, from 1 (light) to 10 (strong), sets the strength of the reduction; a high level can make voices sound slightly metallic. Not applied while a digital decoder is running.	Vaimentaa taustasuhinaa, kun hyödyllistä signaalia ei ole. Taso 1:stä (kevyt) 10:een (voimakas) määrää vaimennuksen voimakkuuden; korkea taso voi saada äänen kuulostamaan hieman metalliselta. Ei käytössä, kun digitaalinen dekooderi on käynnissä.
+Time without sound before the reload	Äänetön aika ennen uudelleenlatausta
+Reloads the WebSDR when the sound has been lost for the chosen time (10 to 60 s), for example after a server drop or a WebSDR time-out. Three attempts in a row at most.	Lataa WebSDR:n uudelleen, kun ääni on ollut poissa valitun ajan (10–60 s), esimerkiksi palvelimen katkoksen tai WebSDR:n aikakatkaisun jälkeen. Enintään kolme yritystä peräkkäin.
+No sound for {0} s: the WebSDR is reloaded.	Ei ääntä {0} s: WebSDR ladataan uudelleen.
+Setting button colours:	Asetuspainikkeiden värit:
+Active button (function on)	Aktiivinen painike (toiminto päällä)
+Busy button (scan, REC, search…)	Käynnissä oleva painike (skannaus, REC, haku…)
+CPU / RAM resources	Suorittimen / RAM-muistin resurssit
+Live measurements, only while this window is open.	Reaaliaikaiset mittaukset vain, kun tämä ikkuna on auki.
+The WebSDR page process (WebView) is separate: the application cannot measure it.	WebSDR-sivun prosessi (WebView) on erillinen: sovellus ei voi mitata sitä.
+⚠ Warning: permanent FreeDV decoding noticeably raises the processor load (about 10 to 25 % of one core on a OnePlus Nord smartphone) and can make the phone hot and drain the battery.	⚠ Huomio: jatkuva FreeDV-dekoodaus lisää suorittimen kuormaa selvästi (OnePlus Nord -älypuhelimella noin 10–25 % yhdestä ytimestä) ja voi kuumentaa puhelinta ja tyhjentää akkua.
+To check the load: SET › CPU / RAM resources.	Kuorman voi tarkistaa kohdasta SET › Suorittimen / RAM-muistin resurssit.
+Volume per WebSDR	Äänenvoimakkuus WebSDR-kohtaisesti
+The volume set with the phone keys is remembered for the displayed WebSDR, if it is in your favorites. When you come back to this WebSDR, the phone volume is set back to that level automatically; a WebSDR without a remembered level keeps the current volume. The level is saved with the favorites: it is exported and imported with them.	Puhelimen painikkeilla säädetty äänenvoimakkuus muistetaan näytettävälle WebSDR:lle, jos se on suosikeissa. Kun palaat tälle WebSDR:lle, puhelimen äänenvoimakkuus palautuu itsestään tälle tasolle; WebSDR, jolla ei ole muistettua tasoa, säilyttää nykyisen äänenvoimakkuuden. Taso tallennetaan suosikkien mukana: se viedään ja tuodaan niiden mukana.
+phone button	puhelimen painike
+Voice command of the scan	Skannauksen äänikomento
+During a scan, the microphone listens for four words: "stop" pauses the scan, "start" resumes it, "plus un" moves one step of the tuning bar forward and "moins un" one step back. Recognition runs inside the phone, without Internet. The microphone is open only during a scan (and for 5 minutes after it is paused), with the application on screen. It also hears the loudspeaker: with a headset, reliability is much better. Listening raises the processor and memory load.	Skannauksen aikana mikrofoni kuuntelee neljää sanaa: ”stop” keskeyttää skannauksen, ”start” jatkaa sitä, ”plus un” siirtyy yhden askeleen eteenpäin asteikolla ja ”moins un” yhden askeleen taaksepäin. Tunnistus tapahtuu puhelimessa ilman internetiä. Mikrofoni on auki vain skannauksen aikana (ja 5 minuuttia sen keskeytyksen jälkeen), kun sovellus on näytöllä. Se kuulee myös kaiuttimen: kuulokkeilla luotettavuus on paljon parempi. Kuuntelu lisää suorittimen ja muistin kuormaa.
+Voice model: installed.	Äänimalli: asennettu.
+Voice model: not downloaded.	Äänimalli: ei ladattu.
+Delete the voice model	Poista äänimalli
+Download the voice model (40 MB)	Lataa äänimalli (40 MB)
+Download the voice model first.	Lataa ensin äänimalli.
+Microphone access refused.	Mikrofonin käyttö evättiin.
+Voice model downloaded.	Äänimalli ladattu.
+Download failed. Check the connection and try again.	Lataus epäonnistui. Tarkista yhteys ja yritä uudelleen.
+voice command	äänikomento
+Voice command: "{0}"	Äänikomento: ”{0}”
+Reset the voice model	Nollaa äänimalli
+The voice model follows the application language, with the orders in that language (in French: stop, start, plus un, moins un). Languages without a voice model use English (stop, start, plus one, minus one). If you change the language, use "Reset the voice model".	Äänimalli seuraa sovelluksen kieltä, ja komennot ovat tällä kielellä (ranskaksi: stop, start, plus un, moins un). Kielet ilman äänimallia käyttävät englantia (stop, start, plus one, minus one). Jos vaihdat kieltä, käytä ”Nollaa äänimalli”.
+Noise reducer type	Kohinanvaimentimen tyyppi
+Light (phone)	Kevyt (puhelin)
+Classic	Klassinen
+Improved (MMSE-LSA)	Parannettu (MMSE-LSA)
+AI (RNNoise)	tekoäly (RNNoise)
+Types: light (browser filters, easiest on the phone), classic (spectral filter), improved (MMSE-LSA, less distorted voice) and AI (RNNoise neural network, the noise can almost vanish between words, uses more processor). Each type keeps its own level.	Tyypit: kevyt (selaimen suodattimet, säästää puhelinta eniten), klassinen (spektrisuodatin), parannettu (MMSE-LSA, vähemmän vääristynyt ääni) ja tekoäly (RNNoise-neuroverkko, kohina voi lähes kadota sanojen välillä, käyttää enemmän suoritinta). Kukin tyyppi muistaa oman tasonsa.
+Notch type	Notch-tyyppi
+Adaptive (LMS)	Mukautuva (LMS)
+Spectral (FFT)	Spektri (FFT)
+Types: classic (browser notch filters that follow the detected whistles), adaptive (a filter learns and continuously subtracts steady whistles; it follows drifting ones), spectral (FFT analysis: steady lines are brought down to the level of their neighbours). Each type keeps its own level; the higher it is, the faster and stronger the DNF acts, with a risk of touching the voice.	Tyypit: klassinen (selaimen notch-suodattimet, jotka seuraavat havaittuja vinkunoita), mukautuva (suodatin oppii ja vähentää jatkuvasti vakaat vinkunat; se seuraa myös ajelehtivia), spektri (FFT-analyysi: vakaat viivat lasketaan naapurien tasolle). Kukin tyyppi muistaa oman tasonsa; mitä korkeampi, sitä nopeammin ja voimakkaammin DNF toimii, ja se voi vaikuttaa ääneen.
+Scan of the {0} m band	{0} m:n kaistan skannaus
+No sound after the screen woke up: the WebSDR is reloaded.	Ei ääntä näytön heräämisen jälkeen: WebSDR ladataan uudelleen.
++ Range	+ Alue
+Skipped ranges (kHz):	Ohitettavat alueet (kHz):
+Pause on signal	Tauko signaalin kohdalla
+pause on signal {0}	tauko signaalin kohdalla {0}
+Scan paused on {0}: signal {1} dB, resumes in {2}	Skannaus tauolla taajuudella {0}: signaali {1} dB, jatkuu {2} kuluttua
+Signal threshold (S/N):	Signaalin kynnys (S/N):
+Steps back:	Askelta taakse:
+Scan of the extended 27 MHz band	Laajennetun 27 MHz:n kaistan skannaus
+Flat	Tasainen
+Clear voice (presence)	Selkeä ääni (läsnäolo)
+Bass cut	Bassoleikkaus
+Warm	Lämmin
+Softened treble	Pehmennetyt diskantit
+DX (boosted midrange)	DX (korostetut keskitaajuudet)
+Equalizer on	Taajuuskorjain päällä
+Preset…	Esiasetus…
+10-band equalizer — PhoneSDRLink	10-kaistainen taajuuskorjain — PhoneSDRLink
+(-10 slow, 0 normal, 10 fast)	(-10 hidas, 0 normaali, 10 nopea)
+(the other one takes over if needed)	(toinen ottaa tarvittaessa vallan)
+1. Create a free key (Google account): open the page below, "Create API key", then copy the key.	1. Luo ilmainen avain (Google-tili): avaa alla oleva sivu, ”Create API key”, ja kopioi avain.
+2. Paste the key here:	2. Liitä avain tähän:
+Automatic (translation language)	Automaattinen (käännöksen kieli)
+Clear	Tyhjennä
+Gemini model:	Gemini-malli:
+key accepted ✓	avain hyväksytty ✓
+key refused by Google	Google hylkäsi avaimen
+listening…	kuunnellaan…
+model "{0}" unknown to Google	Google ei tunne mallia ”{0}”
+Mute received audio while reading	Mykistä vastaanotettu ääni lukemisen ajaksi
+no answer from Google (Internet connection?)	ei vastausta Googlelta (Internet-yhteys?)
+paste the key first	liitä ensin avain
+Read the translation aloud	Lue käännös ääneen
+Show	Näytä
+Speed:	Nopeus:
+Test the key	Kokeile avainta
+testing…	kokeillaan…
+Translate into:	Käännä kielelle:
+translating…	käännetään…
+Translation	Käännös
+Translation off	Käännös pois
+Translation on	Käännös päällä
+Translation on (into: {0})	Käännös päällä (kieleen: {0})
+Translation: {0}	Käännös: {0}
+Translation: Google answered {0}	Käännös: Google vastasi {0}
+Translation: Google daily quota reached, nothing more is sent; resumes around {0}	Käännös: Googlen päiväkiintiö täynnä, mitään ei enää lähetetä; jatkuu noin klo {0}
+Translation: Google free quota reached, new try in 1 minute	Käännös: Googlen ilmainen kiintiö täynnä, uusi yritys 1 minuutin kuluttua
+Translation: Google servers overloaded (not a quota problem), new try in a few seconds	Käännös: Googlen palvelimet ruuhkautuneet (ei kiintiöongelma), uusi yritys muutaman sekunnin kuluttua
+Translation: no answer from Google (Internet connection?)	Käännös: ei vastausta Googlelta (Internet-yhteys?)
+Voice:	Ääni:
+No sound to translate in this page	Tällä sivulla ei ole käännettävää ääntä
+Paste	Liitä
+Paste the free Google key first.	Liitä ensin ilmainen Google-avain.
+The speech received from the WebSDR is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	WebSDR:ltä vastaanotettu puhe litteroidaan ja käännetään Google Geminillä, ilmaiseksi henkilökohtaisella avaimella (päiväkiintiö). Vastaanotettu ääni lähetetään Googlelle käännöksen ajan. SET-painikkeen pitkä painallus käynnistää tai pysäyttää käännöksen. Hyvä tulos vahvalla ja puhtaalla signaalilla; heikolla signaalilla tunnistus erehtyy.
+Translation: Google key refused (SET > Translation)	Käännös: Google-avain hylättiin (SET > Käännös)
+Translation: no "{0}" voice in the phone (Settings > Language > Text-to-speech)	Käännös: puhelimessa ei ole ääntä ”{0}” (Asetukset > Kieli > Tekstistä puheeksi)
+Translation: phone speech synthesis unavailable	Käännös: puhelimen puhesynteesi ei ole käytettävissä
+FM squelch…	FM-squelch…
+FM squelch	FM-squelch
+In FM the sound is muted while the signal is too weak (hiss only). Set the slider just above the level measured when nobody is transmitting. 0 = no squelch. Only works in FM.	FM:ssä ääni mykistetään, kun signaali on liian heikko (vain kohinaa). Aseta liukusäädin hieman sen tason yläpuolelle, joka mitataan, kun kukaan ei lähetä. 0 = ei squelchia. Toimii vain FM:ssä.
+off	pois
+Received signal: {0}	Vastaanotettu signaali: {0}
+Received signal: no sound measured	Vastaanotettu signaali: ääntä ei mitattu
+The current mode is not FM: the squelch only works in FM.	Nykyinen tila ei ole FM: squelch toimii vain FM:ssä.
+Level limiter	Tasonrajoitin
+Threshold: {0} dB	Kynnys: {0} dB
+Release time	Palautumisaika
+Brings sound peaks below the threshold without changing the level of weak signals. Useful when a strong signal cuts or chops the sound on a Bluetooth headset. The lower the threshold (-20 dB), the stronger the limiting; -10 dB is a good start. A long release sounds smoother, a short one follows speech better.	Pitää äänen huiput kynnyksen alla muuttamatta heikkojen signaalien tasoa. Hyödyllinen, kun voimakas signaali katkoo tai pätkii ääntä Bluetooth-kuulokkeissa. Mitä matalampi kynnys (-20 dB), sitä voimakkaampi rajoitus; -10 dB on hyvä alku. Pitkä palautuminen kuulostaa pehmeämmältä, lyhyt seuraa puhetta paremmin.
+Open Sony Headphones Connect	Avaa Sony Headphones Connect
+Phone Bluetooth settings	Puhelimen Bluetooth-asetukset
+Phone sound effects	Puhelimen äänitehosteet
+Sony Headphones Connect is not installed	Sony Headphones Connect ei ole asennettu
+These settings cannot be changed from PhoneSDRLink (the headset only accepts Sony's app): the buttons above open them directly. If the sound cuts on strong signals, try in Headphones Connect: System › Connection quality = "Prioritize stable connection"; Sound › DSEE Extreme = Off; Multipoint connection = Off if a PC or another device is paired; Adaptive Sound Control and Speak-to-Chat = Off. On the phone: Sound effects (Dolby / Dirac) = Off. The level limiter in SET can also help.	Näitä asetuksia ei voi muuttaa PhoneSDRLinkistä (kuulokkeet hyväksyvät vain Sonyn sovelluksen): yllä olevat painikkeet avaavat ne suoraan. Jos ääni katkeaa voimakkailla signaaleilla, kokeile Headphones Connectissa: Järjestelmä › Yhteyden laatu = vakaa yhteys; Ääni › DSEE Extreme = Pois; Multipoint = Pois, jos tietokone tai muu laite on pariliitetty; Adaptive Sound Control ja Speak-to-Chat = Pois. Puhelimessa: äänitehosteet (Dolby / Dirac) = Pois. Myös SETin tasonrajoitin voi auttaa.
+Cut below 50 Hz (high-pass filter)	Leikkaa alle 50 Hz (ylipäästösuodin)
+Control listening (diagnostic)	Valvontakuuntelu (diagnostiikka)
+DNF/DNR on an http page: processed on the page's main thread, the sound may degrade (echo, dropouts). Turn the DNF/DNR off in SET if needed.	DNF/DNR http-sivulla: käsittely tapahtuu sivun pääsäikeessä, ääni voi huonontua (kaiku, katkot). Sammuta DNF/DNR tarvittaessa SETissä.
+Recent apps (stop)	Viimeisimmät sovellukset (pysäytä)
+Free memory: {0} MB of {1} MB	Vapaa muisti: {0} MB / {1} MB
+Android does not let an app see all running apps: the list shows the apps used in the last 12 hours. A tap stops their background processes; a long press opens their info page, where "Force stop" is possible. An app with a foreground service (music, call, tracking) is not stopped by a tap.	Android ei salli sovelluksen nähdä kaikkia käynnissä olevia sovelluksia: luettelo näyttää viimeisen 12 tunnin aikana käytetyt. Napautus pysäyttää niiden taustaprosessit; pitkä painallus avaa tietosivun, jossa „Pakota pysäytys“ on mahdollinen. Etualan palvelua käyttävää sovellusta (musiikki, puhelu, seuranta) ei pysäytetä napautuksella.
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneSDRLink in the list and allow it, then come back here.	Viimeisimpien sovellusten luetteloon Android vaatii luvan „Käyttötietojen käyttö“: paina painiketta, valitse PhoneSDRLink, salli se ja palaa tänne.
+Allow access (Settings)	Salli käyttö (Asetukset)
+Also show system apps	Näytä myös järjestelmäsovellukset
+No recent app	Ei viimeaikaisia sovelluksia
+{0} ago	{0} sitten
+Stop requested: {0}	Pysäytys pyydetty: {0}
+Hide	Piilota
+Show	Näytä
+Translator	Kääntäjä
+Equalizer	Taajuuskorjain
+stop requested at {0}	pysäytys pyydetty klo {0}

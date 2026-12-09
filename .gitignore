@@ -5,3 +5,4 @@ local.properties
 *.jks
 _hors-github/
 dist/
+app/.cxx/

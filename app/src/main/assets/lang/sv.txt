@@ -1,0 +1,897 @@
+sound card not found	ljudkortet hittades inte
+sound card unplugged or disabled	ljudkortet frånkopplat eller inaktiverat
+output not found	utgången hittades inte
+output already used in exclusive mode by another program	utgången används redan i exklusivt läge av ett annat program
+cannot open, error 	kan inte öppnas, fel 
+Name:	Namn:
+Address:	Adress:
+Cancel	Avbryt
+List:	Lista:
+Please enter a name and an address.	Ange ett namn och en adress.
+Save to list:	Spara i lista:
+Rename list	Byt namn på listan
+Favorite manager	Favorithanterare
+Add favorite…	Lägg till favorit…
+Import…	Importera…
+Export…	Exportera…
+Selected / checked items	Markerade / bockade objekt
+Remove…	Ta bort…
+Rename…	Byt namn…
+Move up	Flytta upp
+Move down	Flytta ned
+Check	Kontroll
+Check favorites	Kontrollera favoriter
+Check all	Bocka alla
+Uncheck all	Avbocka alla
+Move to ▸	Flytta till ▸
+New list	Ny lista
+Delete list…	Ta bort listan…
+(right-click the list to rename it)	(högerklicka på listan för att byta namn)
+Name	Namn
+Address	Adress
+Status	Status
+List	Lista
+Listen to selection	Lyssna på markerad
+Open	Öppna
+Close	Stäng
+All lists	Alla listor
+Please select a favorite in the list first.	Välj först en favorit i listan.
+Add favorite	Lägg till favorit
+checking…	kontrollerar…
+OK	OK
+invalid address	ogiltig adress
+answers	svarar
+not found	hittades inte
+answers (certificate)	svarar (certifikat)
+no answer	inget svar
+unknown host	okänd värd
+connection refused	anslutning nekad
+unreachable	kan inte nås
+Import favorites	Importera favoriter
+Favorites (*.csv;*.txt;*.html;*.htm)|*.csv;*.txt;*.html;*.htm|All files (*.*)|*.*	Favoriter (*.csv;*.txt;*.html;*.htm)|*.csv;*.txt;*.html;*.htm|Alla filer (*.*)|*.*
+Export favorites	Exportera favoriter
+Firefox / browser bookmarks (*.html)|*.html|CSV, Excel-readable (*.csv)|*.csv|Text (*.txt)|*.txt	Firefox / Webbläsarbokmärken (*.html)|*.html|CSV, läsbar i Excel (*.csv)|*.csv|Text (*.txt)|*.txt
+This WebSDR is already in "{0}".	Denna WebSDR finns redan i ”{0}”.
+List {0}	Lista {0}
+Rename "{0}"…	Byt namn på ”{0}”…
+List "{0}" added ({1}/{2}).	Listan ”{0}” har lagts till ({1}/{2}).
+Delete the list "{0}" (empty)?	Ta bort listan ”{0}” (tom)?
+Delete the list "{0}" and its {1} favorite(s)?	Ta bort listan ”{0}” och dess {1} favorit(er)?
+List "{0}" deleted.	Listan ”{0}” har tagits bort.
+{0} favorite(s) moved to "{1}".	{0} favorit(er) flyttade till ”{1}”.
+{0} favorite(s) shown, {1} checked	{0} favorit(er) visas, {1} bockade
+Remove favorite "{0}"?	Ta bort favoriten ”{0}”?
+Remove the {0} checked favorites?	Ta bort de {0} bockade favoriterna?
+Checking {0} address(es)…	Kontrollerar {0} adress(er)…
+Checking… {0} left	Kontrollerar… {0} kvar
+Check done: {1} duplicate(s) removed, {0} dead link(s) checked. Click "Remove…" to delete them.	Kontroll klar: {1} dubblett(er) borttagna, {0} död(a) länk(ar) bockade. Klicka på ”Ta bort…” för att radera dem.
+{0} favorite(s) imported, {1} already present.	{0} favorit(er) importerade, {1} fanns redan.
+{0} favorite(s) exported.	{0} favorit(er) exporterade.
+rigctld connection closed	rigctld-anslutningen stängd
+stopped	stoppad
+No rigctld at {0}:{1} (start rigctld, or tick "Start rigctld").	Ingen rigctld på {0}:{1} (starta rigctld eller bocka för ”Starta rigctld”).
+Invalid HRD answer	Ogiltigt HRD-svar
+HRD connection closed	HRD-anslutningen stängd
+No HRD server at {0}:{1} (enable the IP server in HRD Rig Control).	Ingen HRD-server på {0}:{1} (aktivera IP-servern i HRD Rig Control).
+Import settings	Importera inställningar
+What should be imported from this file?	Vad ska importeras från den här filen?
+Configuration (rig, interface, display, colours, language…)	Konfiguration (radio, gränssnitt, visning, färger, språk…)
+WebSDR (favorites and favorite lists)	WebSDR (favoriter och favoritlistor)
+Frequency memories	Frekvensminnen
+Scan (setting, skipped ranges and scan profiles)	Avsökning (inställning, överhoppade områden och avsökningsprofiler)
+ — not in the file	 — finns inte i filen
+Favorites, memories and scan profiles already in SDRLink:	Favoriter, minnen och avsökningsprofiler som redan finns i SDRLink:
+keep them and add those of the file (no duplicates)	behålla dem och lägga till filens (utan dubbletter)
+delete them and replace them with those of the file	ta bort dem och ersätta dem med filens
+SDRLink will then restart. The current settings are kept in settings.avant-import.ini.	SDRLink startas sedan om. De nuvarande inställningarna sparas i settings.avant-import.ini.
+Import	Importera
+Cannot open the log: 	Kan inte öppna loggen: 
+Export all settings…	Exportera alla inställningar…
+Import settings…	Importera inställningar…
+Reset the program…	Återställ programmet…
+Export or import all settings, for the same configuration on another computer (right-click: reset the program, button colour)	Exportera eller importera alla inställningar, för samma konfiguration på en annan dator (högerklick: återställ programmet, knappens färg)
+Name or callsign given automatically to WebSDRs that ask for one before the audio (KiwiSDR, websdr.org). Click: change it (right-click: button colour)	Namn eller anropssignal som automatiskt ges till WebSDR:er som ber om det före ljudet (KiwiSDR, websdr.org). Klick: ändra det (högerklick: knappens färg)
+Right-click: receivers muted while transmitting	Högerklick: mottagare som tystas vid sändning
+Save: no known frequency (rig or WebSDR)	Save: ingen känd frekvens (rigg eller WebSDR)
+Store the current frequency…	Spara aktuell frekvens…
+Switch the audio to the next receiver (right-click: receiver to keep muted)	Växla ljudet till nästa mottagare (högerklick: mottagare som förblir avstängd)
+Colour when connected	Färg när ansluten
+Colour when disconnected	Färg när frånkopplad
+Colour when on	Färg när på
+Colour when off	Färg när av
+Colour when the scan is stopped	Färg när skanningen är stoppad
+Colour while scanning	Färg under skanning
+Colour when receiving	Färg vid mottagning
+Colour when transmitting (PTT on)	Färg vid sändning (PTT på)
+Background colour	Bakgrundsfärg
+Text colour	Textfärg
+Colour of the selected mode	Färg för valt trafiksätt
+Colour of the other modes	Färg för övriga trafiksätt
+Colour when muted	Färg när ljudet är avstängt
+Colour when the sound is on	Färg när ljudet är på
+Export all SDRLink settings	Exportera alla SDRLink-inställningar
+SDRLink settings (*.ini)|*.ini	SDRLink-inställningar (*.ini)|*.ini
+Cannot export the settings: 	Det gick inte att exportera inställningarna: 
+Import SDRLink settings	Importera SDRLink-inställningar
+Cannot import the settings: 	Det gick inte att importera inställningarna: 
+Import: this file does not contain SDRLink settings	Import: filen innehåller inga SDRLink-inställningar
+Full reset: all settings, favorites, memories, scans and colours will be lost.	Fullständig återställning: alla inställningar, favoriter, minnen, avsökningar och färger går förlorade.
+The checked items will be set back as at first installation.	De markerade delarna återställs som vid första installationen.
+SDRLink will restart. Continue?	SDRLink startar om. Fortsätta?
+Reset the program	Återställ programmet
+Cannot reset: 	Återställning inte möjlig: 
+Button colour	Knappfärg
+RIG	RIGG
+Disconnected	Frånkopplad
+Connect	Anslut
+Disconnect	Koppla från
+Location of rigctld.exe (Hamlib)	Plats för rigctld.exe (Hamlib)
+Programs (*.exe)|*.exe	Program (*.exe)|*.exe
+Please choose a rig model.	Välj en riggmodell.
+Invalid CI-V address (e.g. 70 for the IC-7000).	Ogiltig CI-V-adress (t.ex. 70 för IC-7000).
+rigctld.exe (Hamlib) was not found. Set its location with the "…" button, or install Hamlib (free).\n\nOpen the Hamlib download page?	rigctld.exe (Hamlib) hittades inte. Ange platsen med knappen ”…” eller installera Hamlib (gratis).\n\nÖppna nedladdningssidan för Hamlib?
+Please choose the rig's COM port.	Välj riggens COM-port.
+Cannot start rigctld: 	Kan inte starta rigctld: 
+TX safety timeout (PTT button)	TX-säkerhetstid (PTT-knapp)
+Off	Av
+PTT: connect the rig first	PTT: anslut riggen först
+transmitting	sändning
+Receivers muted while transmitting:	Mottagare som tystas vid sändning:
+Rig (Mute TRX)	Rigg (Tysta rigg)
+Invalid frequency: type a value in kHz, e.g. 7074 or 14074.5	Ogiltig frekvens: ange ett värde i kHz, t.ex. 7074 eller 14074.5
+Remove this value (pick it in the list first)	Ta bort detta värde (välj det i listan först)
+RIG 	RIGG 
+Cannot start WebView2 (Edge):\n	Kan inte starta WebView2 (Edge):\n
+Name or callsign given to WebSDRs that ask for one (KiwiSDR, websdr.org):	Namn eller anropssignal till WebSDR:er som ber om det (KiwiSDR, websdr.org):
+The callsign cannot be empty.	Namnet får inte vara tomt.
+A name already typed on a site is kept. To give no name: a non-breaking space (Alt+255).	Ett namn som redan skrivits på en webbplats behålls. För att inte ge något namn: ett hårt blanksteg (Alt+255).
+Invalid address: 	Ogiltig adress: 
+SDRLINK cable: no virtual audio cable found. Install VB-CABLE (free): "SDRLINK cable" button.	SDRLINK-kabel: ingen virtuell ljudkabel hittades. Installera VB-CABLE (gratis): knappen ”SDRLINK-kabel”.
+Output receiving the WebSDR audio:	Utgång som tar emot WebSDR-ljudet:
+Name the other end of the cable "SDRLINK" (pick a virtual cable first)	Döp kabelns andra ände till ”SDRLINK” (välj först en virtuell kabel)
+Download VB-CABLE (free, vb-audio.com)…	Ladda ned VB-CABLE (gratis, vb-audio.com)…
+permission denied	åtkomst nekad
+error	fel
+SDRLINK cable	SDRLINK-kabel
+ (off) ▾	 (av) ▾
+Mute TRX: connect the rig first	Tysta rigg: anslut riggen först
+Rig volume not available with this rig or interface (OmniRig, HRD, FT-817/818…)	Riggvolym är inte tillgänglig med denna rigg eller detta gränssnitt (OmniRig, HRD, FT-817/818…)
+Mutes ignored by ⇄ (stay muted, two at most):	Ljudavstängningar som ⇄ ignorerar (förblir avstängda, högst två):
+None	Ingen
+HDSDR does not play through Windows sound (reception stopped, or audio through ASIO): SDRLink cannot mute it.	HDSDR spelar inte via Windows-ljudet (mottagning stoppad eller ljud via ASIO): SDRLink kan inte stänga av ljudet.
+ExpertSDR TCI port	TCI-port för ExpertSDR
+TCI server port (ExpertSDR, Options > TCI):	TCI-serverns port (ExpertSDR, Options > TCI):
+Add memory	Lägg till minne
+Resume the scan	Återuppta avsökningen
+Current "Scan setup" setting	Aktuell inställning i ”Avsökningsinställningar”
+No scan while transmitting	Ingen avsökning under sändning
+Scan: set the start and end frequencies in "Scan setup"	Avsökning: ange start- och slutfrekvens i ”Avsökningsinställningar”
+Scan: all frequencies are in skipped ranges ("Scan setup")	Avsökning: alla frekvenser ligger i överhoppade områden (”Avsökningsinställningar”)
+Scan: check memories in "Scan setup"	Avsökning: markera minnen i ”Avsökningsinställningar”
+frequencies not set	frekvenser inte inställda
+all frequencies are in skipped ranges	alla frekvenser ligger i överhoppade områden
+no memory checked	inga minnen markerade
+Scan stopped	Avsökning stoppad
+■ Stop scan	■ Stoppa avsökning
+Rig sound card, recorded when Mute WebSDR, Mute ExpertSDR and Mute HDSDR are on:	Radions ljudkort, spelas in när Mute WebSDR, Mute ExpertSDR och Mute HDSDR är på:
+None (always the speakers)	Inget (alltid högtalarna)
+REC button width	Bredd på REC-knappen
+Narrow	Smal
+Wide	Bred
+REC button colour	Färg på REC-knappen
+Navy blue (default)	Marinblå (standard)
+Navy blue	Marinblå
+Blue	Blå
+Sky blue	Himmelsblå
+Teal	Petrolblå
+Green	Grön
+Red	Röd
+Burgundy	Vinröd
+Purple	Lila
+Pink	Rosa
+Brown	Brun
+Grey	Grå
+Black	Svart
+Yellow	Gul
+Orange	Orange
+White	Vit
+Default	Standard
+Other colour…	Annan färg…
+REC: recording the speakers	REC: spelar in högtalarna
+Empty recording: nothing to save	Tom inspelning: inget att spara
+Recording deleted	Inspelningen raderad
+The file could not be written: 	Filen kunde inte skrivas: 
+Stop recording and save the sound	Stoppa inspelningen och spara ljudet
+Record the sound heard in the speakers (right-click: rig sound card, colour)	Spela in ljudet som hörs i högtalarna (högerklick: radions ljudkort, färg)
+(no memory used yet)	(inget minne använt ännu)
+Memories…	Minnen…
+Clear this list	Töm den här listan
+Text size	Textstorlek
+Window text size (100% = original size):	Fönstrets textstorlek (100 % = ursprunglig storlek):
+(no message)	(inga meddelanden)
+SDRLink: update available	SDRLink: uppdatering tillgänglig
+SDRLink: updates	SDRLink: uppdateringar
+Could not reach GitHub to check for updates.	Kunde inte nå GitHub för att söka efter uppdateringar.
+You are using the latest version of SDRLink.	Du använder den senaste versionen av SDRLink.
+Latest published version: unknown	Senast publicerade version: okänd
+All versions (the latest one is marked “Latest”):	Alla versioner (den senaste är märkt ”Latest”):
+To stop these notices, untick “Check for updates”.	Avmarkera ”Sök efter uppdateringar” för att slippa dessa meddelanden.
+Later	Senare
+Open the update page	Öppna uppdateringssidan
+Last {0} memories used	Senaste {0} använda minnen
+ExpertSDR TCI port: {0}…	TCI-port för ExpertSDR: {0}…
+⚠ Update V{0} available: click to download it	⚠ Uppdatering V{0} tillgänglig: klicka för att ladda ner den
+Settings exported to "{0}"	Inställningarna exporterades till ”{0}”
+Transmission stopped automatically after {0} (safety timeout, right-click PTT to change it)	Sändningen stoppades automatiskt efter {0} (säkerhetstid, högerklicka på PTT för att ändra)
+Remove "{0}" from the list	Ta bort ”{0}” från listan
+Remove all ({0} values)	Ta bort alla ({0} värden)
+Remove all {0} frequencies from the list?	Ta bort alla {0} frekvenser från listan?
+"{0}" does not look like a virtual cable: the WebSDR audio will be played there all the time (and transmitted, if it is a radio's transmit sound card).\n\nUse this output anyway?	”{0}” verkar inte vara en virtuell kabel: WebSDR-ljudet kommer att spelas upp där hela tiden (och sändas, om det är en riggs ljudkort för sändning).\n\nAnvända denna utgång ändå?
+Name the other end of the cable "SDRLINK" ("{0}")…	Döp kabelns andra ände till ”SDRLINK” (”{0}”)…
+This cable was already renamed "{0}": it may already be used by other software (VoiceMeeter…). Renaming it "{1}" means selecting it again in that software.\n\nContinue?	Denna kabel har redan döpts om till ”{0}”: den kan redan användas av annan programvara (VoiceMeeter…). Om du döper om den till ”{1}” måste du välja den igen i den programvaran.\n\nFortsätta?
+The recording device "{0}" will be renamed "{1}".\n\nIt will show under this name in the audio inputs of WSJT-X, JTDX, fldigi… (restart them). Windows may ask for administrator permission.\n\nContinue?	Inspelningsenheten ”{0}” döps om till ”{1}”.\n\nDen visas under detta namn bland ljudingångarna i WSJT-X, JTDX, fldigi… (starta om dem). Windows kan be om administratörsbehörighet.\n\nFortsätta?
+Done: the audio input is now called "{0}". Restart WSJT-X to see it.	Klart: ljudingången heter nu ”{0}”. Starta om WSJT-X för att se den.
+Renaming failed ({0}).\n\nBy hand: Sound control panel › Recording tab › "{1}" › Properties › name.	Namnbytet misslyckades ({0}).\n\nManuellt: Kontrollpanelen Ljud › fliken Inspelning › ”{1}” › Egenskaper › namn.
+SDRLINK cable: WebSDR audio sent to "{0}"	SDRLINK-kabel: WebSDR-ljud skickas till ”{0}”
+SDRLINK cable: "{0}": {1}	SDRLINK-kabel: ”{0}”: {1}
+ExpertSDR is running but does not answer on TCI port {0}: right-click "WebSDR volume" to change the port.	ExpertSDR körs men svarar inte på TCI-port {0}: högerklicka på "WebSDR-volym" för att ändra porten.
+SDRLink cannot mute ExpertSDR: ExpertSDR does not play through Windows sound (audio comes out of the radio or through ASIO), and its TCI server does not answer on port {0}.\n\nIn ExpertSDR, enable the TCI server (Options > TCI). If its port is not {0}, right-click Mute ExpertSDR to set it.	SDRLink kan inte tysta ExpertSDR: ExpertSDR spelar inte upp ljudet via Windows (ljudet kommer från radion eller via ASIO), och dess TCI-server svarar inte på port {0}.\n\nAktivera TCI-servern i ExpertSDR (Options > TCI). Om dess port inte är {0}, högerklicka på ”Tysta ExpertSDR” för att ange den.
+"{0}" added to "{1}".	”{0}” har lagts till i ”{1}”.
+This page is not in "{0}".	Denna sida finns inte i ”{0}”.
+Remove "{0}" from "{1}"?	Ta bort ”{0}” från ”{1}”?
+Unexpected error, written to the log: {0}	Oväntat fel, skrivet i loggen: {0}
+Memory "{0}" added to "{1}".	Minnet ”{0}” har lagts till i ”{1}”.
+Memory "{0}": {1} kHz	Minne ”{0}”: {1} kHz
+at {0} kHz	från {0} kHz
+from the start ({0} kHz): current frequency out of range	från början ({0} kHz): aktuell frekvens utanför området
+at memory {0}	från minne {0}
+from the start ({0}): current frequency not in the memories	från början ({0}): aktuell frekvens finns inte i minnena
+click in the page, stopped on {0} kHz	klick på sidan, stoppad på {0} kHz
+Scan stopped: {0}	Avsökning stoppad: {0}
+Scan: {0}	Avsökning: {0}
+Cannot record: {0}	Kan inte spela in: {0}
+Rig sound card "{0}" not available ({1}): recording the speakers	Radions ljudkort "{0}" är inte tillgängligt ({1}): spelar in högtalarna
+Recording the sound of "{0}" (click REC to stop)	Spelar in ljudet från "{0}" (klicka på REC för att stoppa)
+{0} (not connected)	{0} (inte anslutet)
+REC: "{0}" will be recorded when only the rig is heard	REC: "{0}" spelas in när bara radion avlyssnas
+Writing "{0}": {1}%	Skriver "{0}": {1} %
+Recording saved: "{0}"	Inspelningen sparad: "{0}"
+Last {0} messages (click: hide or show this kind of message again, ✓ = hidden)	Senaste {0} meddelanden (klick: dölj eller visa denna typ av meddelande igen, ✓ = dold)
+Show all hidden messages again ({0})	Visa alla dolda meddelanden igen ({0})
+A new version of SDRLink is available: V{0}	En ny version av SDRLink finns: V{0}
+Version in use: V{0}	Version som används: V{0}
+Latest published version: V{0}	Senast publicerade version: V{0}
+Version {0} page (download, what's new):	Sida för version {0} (nedladdning, nyheter):
+Interface:	Gränssnitt:
+Brand:	Märke:
+Model:	Modell:
+Port:	Port:
+Baud rate:	Baudhastighet:
+Stop bits:	Stoppbitar:
+CI-V address (hex):	CI-V-adress (hex):
+OmniRig rig:	OmniRig-rigg:
+Host:	Värd:
+TX detection (HRD):	TX-detektering (HRD):
+Hamlib model no.:	Hamlib-modellnr:
+Language:	Språk:
+Sync:	Synk:
+WebSDR offset (Hz):	WebSDR-offset (Hz):
+restore after (ms):	återställ efter (ms):
+kHz:	kHz:
+Step:	Steg:
+WebSDR:	WebSDR:
+WebSDR volume:	WebSDR-volym:
+TRX volume:	Riggvolym:
+ExpertSDR volume:	ExpertSDR-volym:
+HDSDR volume:	HDSDR-volym:
+Open log	Öppna logg
+Text size…	Textstorlek…
+Import/Export ▾	Import/Export ▾
+…	…
+Download Hamlib…	Ladda ned Hamlib…
+SDRLINK cable ▾	SDRLINK-kabel ▾
+Scan setup	Avsökningsinställningar
+▶ Scan	▶ Avsök
+QSY	QSY
+Save	Save
+Memories	Minnen
+▾	▾
+Go	Gå
+◀ Back	◀ Bakåt
+Reload	Uppdatera
+★ Add to favorites	★ Lägg till favorit
+Remove from favorites	Ta bort från favoriter
+Manage favorites…	Hantera favoriter…
+Find WebSDRs…	Sök WebSDR…
+Mute WebSDR	Tysta WebSDR
+Mute TRX	Tysta rigg
+⇄	⇄
+Mute ExpertSDR	Tysta ExpertSDR
+Mute HDSDR	Tysta HDSDR
+Auto-connect at startup	Anslut automatiskt vid start
+Dark mode	Mörkt läge
+Check for updates	Sök efter uppdateringar
+RTS	RTS
+DTR	DTR
+Start rigctld:	Starta rigctld:
+Sync mode	Synka mode
+Mute WebSDR while transmitting	Tysta WebSDR vid sändning
+Auto notch (DNF)	Auto-notch (DNF)
+Reduced view	Reducerad vy
+Mini view	Minivy
+Always on top	Alltid överst
+PTT view	PTT-vy
+COM port (direct CAT)	COM-port (direkt CAT)
+OmniRig	OmniRig
+TCI	TCI
+Ham Radio Deluxe	Ham Radio Deluxe
+Hamlib (rigctld)	Hamlib (rigctld)
+MOX/TX/PTT buttons	MOX/TX/PTT-knappar
+MOX/VOX/TX/PTT buttons	MOX/VOX/TX/PTT-knappar
+Both ways	Båda hållen
+Rig → WebSDR	Rigg → WebSDR
+WebSDR → Rig	WebSDR → Rigg
+100 Hz	100 Hz
+250 Hz	250 Hz
+500 Hz	500 Hz
+1 kHz	1 kHz
+2.5 kHz	2,5 kHz
+5 kHz	5 kHz
+10 kHz	10 kHz
+Frequency (kHz):	Frekvens (kHz):
+Mode:	Trafiksätt:
+(mode unchanged)	(trafiksätt oförändrat)
+Edit…	Redigera…
+Frequency (kHz)	Frekvens (kHz)
+Mode	Trafiksätt
+Select a memory first.	Välj först ett minne.
+Edit memory	Redigera minne
+{0} memory(ies). Click a memory to go there.	{0} minne/minnen. Klicka på ett minne för att gå dit.
+Tuned to "{0}" ({1} kHz).	Inställd på ”{0}” ({1} kHz).
+Remove the memory "{0}"?	Ta bort minnet ”{0}”?
+Delete the list "{0}" and its {1} memory(ies)?	Ta bort listan ”{0}” och dess {1} minne/minnen?
+OmniRig is not installed (OmniRig.OmniRigX not found).	OmniRig är inte installerat (OmniRig.OmniRigX hittades inte).
+Dark mode colour	Färg för mörkt läge
+Light mode colour	Färg för ljust läge
+SDRLink needs Microsoft .NET Framework 4.6.2 or later (4.8 recommended).\nIt is not installed on this PC.\n\nDownload and install .NET Framework 4.8 now?\n(a restart may be required, then start SDRLink again)	SDRLink kräver Microsoft .NET Framework 4.6.2 eller senare (4.8 rekommenderas).\nDet är inte installerat på denna dator.\n\nLadda ned och installera .NET Framework 4.8 nu?\n(en omstart kan krävas, starta sedan SDRLink igen)
+SDRLink - missing component	SDRLink - komponent saknas
+SDRLink needs the Microsoft Edge WebView2 Runtime to display WebSDRs.\nIt is not installed on this PC.\n\nDownload and install WebView2 now? (free, about 2 MB)	SDRLink kräver Microsoft Edge WebView2 Runtime för att visa WebSDR.\nDen är inte installerad på denna dator.\n\nLadda ned och installera WebView2 nu? (gratis, cirka 2 MB)
+Download or installation failed:\n	Nedladdningen eller installationen misslyckades:\n
+\n\nThe official download page will open:\n	\n\nDen officiella nedladdningssidan öppnas:\n
+the audio output does not answer	ljudutgången svarar inte
+recording too long for the WAV format (4 GB at most)	inspelningen är för lång för WAV-formatet (högst 4 GB)
+Save the recording	Spara inspelningen
+Folder:	Mapp:
+Format:	Format:
+Browse…	Bläddra…
+Save file	Spara
+Delete	Radera
+Delete this recording without saving it?	Radera inspelningen utan att spara den?
+compressed, plays everywhere	komprimerat, kan spelas upp överallt
+lossless, large file	förlustfritt, stor fil
+lossless, compressed	förlustfritt, komprimerat
+Folder where the recording is saved	Mapp där inspelningen sparas
+Enter a name for the file.	Ange ett namn på filen.
+Cannot create the folder: 	Mappen kan inte skapas: 
+unsupported audio format ({0} bits, {1} Hz)	ljudformatet stöds inte ({0} bitar, {1} Hz)
+Windows MP3 encoder not available (0x{0:X8}): choose WAV or FLAC	Windows MP3-kodare är inte tillgänglig (0x{0:X8}): välj WAV eller FLAC
+Recording length: {0}	Inspelningens längd: {0}
+"{0}" already exists. Replace it?	"{0}" finns redan. Ersätta den?
+Full reset (all settings, memories and colours are lost)	Fullständig återställning (alla inställningar, minnen och färger går förlorade)
+SDRLink goes back to how it was when first installed: starting WebSDR favorites, no memory, no scan, original colours, browser data deleted.	SDRLink blir som vid första installationen: start-favoriter för WebSDR, inga minnen, ingen avsökning, ursprungliga färger, webbläsardata raderade.
+Partial reset:	Delvis återställning:
+Colours (buttons, REC, palette)	Färger (knappar, REC, palett)
+WebSDR (favorites and favorite lists, back to the starting ones)	WebSDR (favoriter och favoritlistor, tillbaka till start)
+Configuration (rig, interface, sync, audio, display, language, name…)	Konfiguration (radio, gränssnitt, synkronisering, ljud, visning, språk, namn…)
+Built-in browser data (cache, cookies, settings kept by the WebSDR sites)	Data i den inbyggda webbläsaren (cache, cookies, inställningar sparade av WebSDR-sidorna)
+Worth trying if the WebSDR pages no longer show (empty window, as if there were no Internet).	Värt att prova om WebSDR-sidorna inte längre visas (tomt fönster, som utan internet).
+Reset	Återställ
+SDRLink will then restart. The current settings are kept in {0} (Import/Export can load them back). SDRLink updates never reset anything.	SDRLink startar sedan om. De nuvarande inställningarna sparas i {0} (Import/Export kan läsa in dem igen). Uppdateringar av SDRLink återställer aldrig något.
+Connecting...	Ansluter...
+Connected, waiting for the rig...	Ansluten, väntar på riggen...
+Rig online	Riggen online
+The rig does not answer (check port, baud rate, CI-V address, CAT menu)	Riggen svarar inte (kontrollera port, baudhastighet, CI-V-adress, CAT-meny)
+Error: 	Fel: 
+Profile:	Profil:
+Rename	Byt namn
+Scan type:	Typ av avsökning:
+Frequencies	Frekvenser
+Start (kHz):	Start (kHz):
+End (kHz):	Slut (kHz):
+Time on each frequency:	Tid på varje frekvens:
+Skipped ranges (from … to … kHz):	Överhoppade områden (från … till … kHz):
++ Skipped range	+ Överhoppat område
+Memories to scan:	Minnen att söka av:
+Time on each memory:	Tid på varje minne:
+(no memory: Memories button)	(inga minnen: knappen Minnen)
+Start scan	Starta avsökning
+from	från
+to	till
+First type a profile name in the "Profile" box.	Skriv först ett profilnamn i rutan ”Profil”.
+First choose a profile in the list, then type its new name in the box and click Rename.	Välj först en profil i listan, skriv sedan dess nya namn i rutan och klicka på Byt namn.
+Choose in the list the profile to delete.	Välj i listan den profil som ska tas bort.
+Enter different start and end frequencies, in kHz (e.g. 7000 and 7200).	Ange olika start- och slutfrekvenser i kHz (t.ex. 7000 och 7200).
+All frequencies from start to end are in skipped ranges.	Alla frekvenser från start till slut ligger i överhoppade områden.
+Check at least one memory to scan.	Markera minst ett minne att söka av.
+memories: {0}, {1}	minnen: {0}, {1}
+skipped ranges: {0}	överhoppade områden: {0}
+{0} s	{0} s
+{0} min	{0} min
+Replace the profile "{0}" with the settings shown?	Ersätta profilen ”{0}” med de visade inställningarna?
+{0} profiles at most: delete one first.	Högst {0} profiler: ta bort en först.
+The profile "{0}" already exists.	Profilen ”{0}” finns redan.
+Delete the profile "{0}"?	Ta bort profilen ”{0}”?
+Skipped range no. {0}: enter two frequencies in kHz (e.g. 7097 and 7103).	Överhoppat område nr {0}: ange två frekvenser i kHz (t.ex. 7097 och 7103).
+No TCI server at 	Ingen TCI-server på 
+TCI connection lost	TCI-anslutningen förlorad
+unavailable	ej tillgänglig
+unexpected format	oväntat format
+Find WebSDRs (France and neighbouring countries)	Sök WebSDR (Frankrike och grannländer)
+All	Alla
+Max distance from the centre of France (km):	Max avstånd från Frankrikes mitt (km):
+Filter:	Filter:
+Type:	Typ:
+Location	Plats
+Country	Land
+Users	Anv.
+Add checked to favorites	Lägg bockade i favoriter
+Refresh	Uppdatera
+Searching directories (websdr.org, KiwiSDR, ReceiverBook)…	Söker i kataloger (websdr.org, KiwiSDR, ReceiverBook)…
+Please select a receiver in the list first.	Välj först en mottagare i listan.
+Please check the receivers to add first.	Bocka först för mottagarna som ska läggas till.
+Add to favorites	Lägg till i favoriter
+{0} receiver(s) shown, {1} checked, {2} already in favorites hidden   —   sources: 	{0} mottagare visas, {1} bockade, {2} redan i favoriter dolda   —   källor: 
+{0} favorite(s) added to "{1}". You can rename them in "Manage favorites…".	{0} favorit(er) tillagda i ”{1}”. Du kan byta namn på dem i ”Hantera favoriter…”.
+Profile name	Profilnamn
+Noise reducer (DNR)	Brusreducering (DNR)
+Check at startup	Kontrollera vid start
+Name or callsign for WebSDRs	Namn eller anropssignal för WebSDR
+Import: this file does not contain SDRLink or PhoneSDRLink settings	Import: filen innehåller inga inställningar från SDRLink eller PhoneSDRLink
+Configuration (display, language, name…)	Konfiguration (visning, språk, namn…)
+Favorites, memories and scan profiles already in the app:	Favoriter, minnen och skanningsprofiler som redan finns i appen:
+Full reset (all settings, favorites and memories are lost)	Fullständig återställning (alla inställningar, favoriter och minnen går förlorade)
+Full reset: all settings, favorites, memories and scans will be lost.	Fullständig återställning: alla inställningar, favoriter, minnen och skanningar går förlorade.
+⚠ Warning	⚠ Varning
+Continue?	Fortsätta?
+WebSDR address	WebSDR-adress
+Check a single favorite.	Markera bara en favorit.
+Tick to add to favorites; long-press a receiver to listen to it.	Markera för att lägga till i favoriter; tryck länge på en mottagare för att lyssna.
+◀ swipe: − frequency | + frequency ▶	◀ svep: − frekvens | + frekvens ▶
+🔇 Muted	🔇 Ljud av
+The page crashed: reloading	Sidan kraschade: laddar om
+Phone call: WebSDR sound muted	Telefonsamtal: WebSDR-ljudet är avstängt
+PhoneSDRLink: updates	PhoneSDRLink: uppdateringar
+You are using the latest version.	Du använder den senaste versionen.
+Sort by:	Sortera efter:
+🔒 Locked: press Lock to change	🔒 Låst: tryck på Lås för att ändra
+Mute	Ljud av
+INIT: restarting the WebSDR	INIT: WebSDR startas om
+Lock	Lås
+This page cannot be displayed in this app	Den här sidan kan inte visas i den här appen
+Keep the screen on	Stäng inte av skärmen
+Spectrum zoom (1 kHz per mm)	Spektrumzoom (1 kHz per mm)
+Cannot record: no audio	Kan inte spela in: inget ljud
+Cannot record: 	Kan inte spela in:
+The recordings are in Music/PhoneSDRLink	Inspelningarna finns i Musik/PhoneSDRLink
+Listening to "{0}"	Du lyssnar på "{0}"
+{0} minutes	{0} minuter
+Cancel the timer	Avbryt timern
+Other duration (minutes)…	Annan längd (minuter)…
+Cut the sound and close the application in:	Stäng av ljudet och stäng programmet om:
+Duration in minutes	Längd i minuter
+Invalid duration (1 to 1440 minutes).	Ogiltig längd (1 till 1440 minuter).
+At the same time as the sound ({0} min)	Samtidigt som ljudet ({0} min)
+{0} min (after the sound is cut)	{0} min (efter att ljudet stängts av)
+The recording in progress stops in:	Den pågående inspelningen stoppar om:
+Stop the recording in (minutes)	Stoppa inspelningen om (minuter)
+The sound will be cut and the application closed in {0} min	Ljudet stängs av och programmet stängs om {0} min
+(recording stopped in {0} min)	(inspelningen stoppar om {0} min)
+Timer cancelled	Timern avbruten
+Sound cut; the application will close when the recording ends	Ljudet avstängt; programmet stängs när inspelningen är klar
+Cannot set the bandwidth: no active WebSDR	Det går inte att ställa in bandbredden: ingen aktiv WebSDR
+WebSDR default filter	WebSDR:s standardfilter
+Other value (kHz)…	Annat värde (kHz)…
+Signal bandwidth:	Signalbandbredd:
+Bandwidth in kHz (0.3 to 12)	Bandbredd i kHz (0,3 till 12)
+Invalid value (0.3 to 12 kHz).	Ogiltigt värde (0,3 till 12 kHz).
+Bandwidth: WebSDR default filter	Bandbredd: WebSDR:s standardfilter
+Bandwidth: {0}	Bandbredd: {0}
+The recording continues on the new WebSDR	Inspelningen fortsätter på den nya WebSDR
+Check for updates at startup	Sök efter uppdateringar vid start
+PhoneSDRLink V{0} is available (you are using V{1}).	PhoneSDRLink V{0} är tillgänglig (du använder V{1}).
+Update available	Uppdatering tillgänglig
+Download and install now? Android will ask for confirmation.	Ladda ner och installera nu? Android ber om bekräftelse.
+Install	Installera
+Open the download page?	Öppna nedladdningssidan?
+Downloading the update…	Laddar ner uppdateringen…
+Update failed: opening the download page	Uppdateringen misslyckades: öppnar nedladdningssidan
+Update installation cancelled or failed	Installationen av uppdateringen avbröts eller misslyckades
+Search the list…	Sök i listan…
+Bandwidth in kHz (0.1 to 15)	Bandbredd i kHz (0,1 till 15)
+Invalid value (0.1 to 15 kHz).	Ogiltigt värde (0,1 till 15 kHz).
+Automatic WebSDR reset	Automatisk återställning av WebSDR
+Reloads the WebSDR if the sound has been lost for 30 s (unless volume is zero or muted).	Laddar om WebSDR om ljudet saknats i 30 s (utom vid volym noll eller avstängt ljud).
+No sound for 30 s: the WebSDR is reloaded.	Inget ljud på 30 s: WebSDR laddas om.
+Main screen colours:	Huvudskärmens färger:
+Button background	Knappbakgrund
+Button text	Knapptext
+Frequency text	Frekvenstext
+Frequency background	Frekvensbakgrund
+Tuning bar foreground	Förgrund på inställningsfältet
+Tuning bar background	Bakgrund på inställningsfältet
+Default colours	Standardfärger
+Choose a colour	Välj en färg
+Same colour as its counterpart (text would vanish): pick another one	Samma färg som motstycket (texten skulle försvinna): välj en annan
+Colours	Färger
+Colours…	Färger…
+General background	Allmän bakgrund
+Custom colour (RGB)	Egen färg (RGB)
+G	G
+Headset button: stop the scan	Hörlursknapp: stoppa skanningen
+Pressing the earphone or headset button stops the scan; pressing again resumes it.	Ett tryck på knappen på hörsnäckan eller hörlurarna stoppar skanningen; ett nytt tryck återupptar den.
+headset button	hörlursknapp
+Back one step: {0}	Ett steg tillbaka: {0}
+Headset buttons (stop / start the scan)	Hörlursknappar (stoppa / starta skanningen)
+Earphone or headset button: stops the scan, then starts it again; a double press while it is stopped goes back one step. Unticked: the headset buttons are ignored.	Knapp på hörsnäckan eller hörlurarna: stoppar skanningen och startar den igen; ett dubbeltryck när den är stoppad går ett steg tillbaka. Ej ikryssad: hörlursknapparna ignoreras.
+Quit the app	Avsluta appen
+Quit PhoneSDRLink? The sound and the scan stop.	Avsluta PhoneSDRLink? Ljudet och skanningen stoppas.
+Quit	Avsluta
+FT8 / FreeDV decoder…	FT8-/FreeDV-avkodare…
+Decoder	Avkodare
+Analyses the WebSDR sound continuously, even when muted. FT8: USB or DATA mode, on an FT8 frequency (7.074, 14.074 MHz…); the phone clock must be accurate. FreeDV RADE: USB mode, on a RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	WebSDR-ljudet analyseras löpande, även när det är avstängt. FT8: USB- eller DATA-läge, på en FT8-frekvens (7.074, 14.074 MHz…); telefonens klocka måste vara exakt. FreeDV RADE: USB-läge, på en RADE-signal (14.236 MHz…); det avkodade talet ersätter WebSDR-ljudet.
+UTC time · DT (s) · audio frequency (Hz) · message	UTC-tid · DT (s) · ljudfrekvens (Hz) · meddelande
+Starting…	Startar…
+FT8: listening	FT8: lyssnar
+Decoder not available on this phone	Avkodaren finns inte på den här telefonen
+Decoder stopped	Avkodare stoppad
+No sound to decode in this page	Inget ljud att avkoda på den här sidan
+FreeDV RADE needs a 64-bit phone	FreeDV RADE kräver en 64-bitars telefon
+in sync (SNR {0} dB)	synkroniserad (SNR {0} dB)
+signal lost	signal förlorad
+in sync	synkroniserad
+offset	förskjutning
+searching for the signal…	söker efter signalen…
+FT8: {0} slots, {1} messages, delay {2} s	FT8: {0} perioder, {1} meddelanden, fördröjning {2} s
+Stop	Stopp
+FT8 / FT4 / CW / RTTY / FreeDV decoder…	FT8-/FT4-/CW-/RTTY-/FreeDV-avkodare…
+Decoder colours (the two FT8 / FT4 periods):	Avkodarens färger (de två FT8-/FT4-perioderna):
+Decoder: period 1	Avkodare: period 1
+Decoder: period 2	Avkodare: period 2
+The WebSDR sound is analysed continuously, even when muted. FT8 / FT4: USB or DATA mode, on an FT8 or FT4 frequency (7.074 / 7.0475, 14.074 / 14.080 MHz…); the phone clock must be accurate. CW: CW or USB mode, on a CW signal. RTTY: USB or LSB mode (at least 500 Hz bandwidth), on an RTTY signal (14.080 to 14.099 MHz…). FreeDV RADE: USB mode, on a RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	WebSDR-ljudet analyseras löpande, även när det är avstängt. FT8 / FT4: USB- eller DATA-läge, på en FT8- eller FT4-frekvens (7.074 / 7.0475, 14.074 / 14.080 MHz…); telefonens klocka måste vara exakt. CW: CW- eller USB-läge, på en CW-signal. RTTY: USB- eller LSB-läge (minst 500 Hz bandbredd), på en RTTY-signal (14.080 till 14.099 MHz…). FreeDV RADE: USB-läge, på en RADE-signal (14.236 MHz…); det avkodade talet ersätter WebSDR-ljudet.
+UTC time · DT (s) · audio frequency (Hz) · message (FT8, FT4); UTC time · text (CW, RTTY)	UTC-tid · DT (s) · ljudfrekvens (Hz) · meddelande (FT8, FT4); UTC-tid · text (CW, RTTY)
+Show the latest messages on the main screen	Visa de senaste meddelandena på huvudskärmen
+{3}: {0} slots, {1} messages, delay {2} s	{3}: {0} perioder, {1} meddelanden, fördröjning {2} s
+listening	lyssnar
+reversed	inverterad
+Settings (SET)…	Inställningar (SET)…
+CW settings (applied immediately):	CW-inställningar (används direkt):
+Automatic tone	Automatisk ton
+Automatic speed	Automatisk hastighet
+Tone: {0} Hz	Ton: {0} Hz
+Filter: {0} Hz	Filter: {0} Hz
+Speed: {0} WPM	Hastighet: {0} WPM
+Detection threshold: {0} %	Detekteringströskel: {0} %
+Squelch (signal / noise): ×{0}	Squelch (signal / brus): ×{0}
+Letter gap: {0} dots	Bokstavsmellanrum: {0} punkter
+Word gap: {0} dots	Ordmellanrum: {0} punkter
+Default values	Standardvärden
+Filter follows the speed	Filtret följer hastigheten
+Drift tracking (AFC)	Driftföljning (AFC)
+AGC (fading): {0}	AGC (fädning): {0}
+slow	långsam
+medium	medel
+fast	snabb
+RTTY settings (applied immediately):	RTTY-inställningar (används direkt):
+Speed (baud rate)	Hastighet (baud)
+Shift between the two tones	Skift mellan de två tonerna
+Polarity	Polaritet
+Automatic	Automatisk
+Normal (mark = low tone)	Normal (mark = låg ton)
+Reversed	Omvänd
+Automatic frequency	Automatisk frekvens
+Low tone: {0} Hz	Låg ton: {0} Hz
+A space returns to letters (UOS)	Mellanslag återgår till bokstäver (UOS)
+Normal listening all the time; as soon as FreeDV RADE frames are decoded, the sound switches to the decoded speech. Suspended while another decoder is active, resumed as soon as it stops.	Vanlig lyssning hela tiden; så fort FreeDV RADE-ramar avkodas växlar ljudet till det avkodade talet. Pausas medan en annan avkodare är aktiv och återupptas när den stoppar.
+Audio frequency: {0} Hz	Audiofrekvens: {0} Hz
+Automatic frequency (strongest signal)	Automatisk frekvens (starkaste signalen)
+Bottom of the screen	Nederkant av skärmen
+Cut the sound in:	Stäng av ljudet om:
+FT8 / FT4 / CW / RTTY / PSK31 / SSTV / FreeDV decoder…	FT8 / FT4 / CW / RTTY / PSK31 / SSTV / FreeDV-avkodare…
+Folder: Android/data/fr.f5pbg.phonesdrlink/files/Pictures/SSTV	Mapp: Android/data/fr.f5pbg.phonesdrlink/files/Pictures/SSTV
+No application can open the folder: look in Pictures › PhoneSDRLink	Ingen app kan öppna mappen: titta i Pictures › PhoneSDRLink
+Open the folder of saved pictures	Öppna mappen med sparade bilder
+PSK31 settings (applied immediately):	PSK31-inställningar (tillämpas direkt):
+SSTV image saved: 	SSTV-bild sparad:
+Save the pictures automatically (Pictures › PhoneSDRLink)	Spara bilderna automatiskt (Pictures › PhoneSDRLink)
+Speed	Hastighet
+Squelch (phase coherence): {0} %	Squelch (fashärmning): {0} %
+The recording in progress stops and the application closes in:	Pågående inspelning stoppas och appen stängs om:
+The sound will be cut in {0} min; the recording will stop and the application close in {1} min	Ljudet stängs av om {0} min; inspelningen stoppas och appen stängs om {1} min
+Top of the screen	Överkant av skärmen
+Tuning bar	Avstämningsfält
+UTC time · DT (s) · audio frequency (Hz) · message (FT8, FT4); UTC time · text (CW, RTTY, PSK31); UTC time · picture mode (SSTV)	UTC-tid · DT (s) · audiofrekvens (Hz) · meddelande (FT8, FT4); UTC-tid · text (CW, RTTY, PSK31); UTC-tid · bildläge (SSTV)
+could not save	kunde inte sparas
+image complete	bilden klar
+image saved: 	bild sparad:
+listening at %.0f Hz	lyssnar på %.0f Hz
+searching for a signal…	söker efter en signal…
+signal at %.0f Hz	signal på %.0f Hz
+too short, not saved	för kort, inte sparad
+unsupported mode (VIS %d)	läget stöds inte (VIS %d)
+The WebSDR sound is analysed continuously, even when muted. FT8 / FT4: USB or DATA mode, on an FT8 or FT4 frequency (7.074 / 7.0475, 14.074 / 14.080 MHz…); the phone clock must be accurate. CW: CW or USB mode, on a CW signal. RTTY: USB or LSB mode (at least 500 Hz bandwidth), on an RTTY signal (14.080 to 14.099 MHz…). PSK31: USB mode, on a PSK31 signal (14.070, 7.035, 3.580 MHz…), the audio frequency is found automatically. SSTV: USB mode (at least 2.4 kHz bandwidth), on an SSTV frequency (14.230, 7.033, 3.730 MHz…); the mode is recognised automatically, the picture is shown and saved when it ends. FreeDV RADE: USB mode, on a RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	WebSDR-ljudet analyseras hela tiden, även när det är avstängt. FT8 / FT4: läge USB eller DATA, på en FT8- eller FT4-frekvens (7,074 / 7,0475, 14,074 / 14,080 MHz…); telefonens klocka måste gå rätt. CW: läge CW eller USB, på en CW-signal. RTTY: läge USB eller LSB (minst 500 Hz bandbredd), på en RTTY-signal (14,080 till 14,099 MHz…). PSK31: läge USB, på en PSK31-signal (14,070, 7,035, 3,580 MHz…), audiofrekvensen hittas automatiskt. SSTV: läge USB (minst 2,4 kHz bandbredd), på en SSTV-frekvens (14,230, 7,033, 3,730 MHz…); läget känns igen automatiskt, bilden visas och sparas när den är klar. FreeDV RADE: läge USB, på en RADE-signal (14,236 MHz…); det avkodade talet ersätter WebSDR-ljudet.
+CW or USB mode, on a CW signal. Settings (tone, filter, speed, thresholds…) under the text.	CW- eller USB-läge, på en CW-signal. Inställningar (ton, filter, hastighet, trösklar…) under texten.
+Received text (reception frame): it will appear here.	Mottagen text (mottagningsruta): den visas här.
+The WebSDR sound is analysed continuously, even when muted.	WebSDR-ljudet analyseras hela tiden, även när det är avstängt.
+USB mode (at least 2.4 kHz bandwidth), on an SSTV frequency (14.230, 7.033, 3.730 MHz…); the picture mode is recognised automatically, the picture builds up line by line and is saved when it ends.	USB-läge (minst 2,4 kHz bandbredd), på en SSTV-frekvens (14.230, 7.033, 3.730 MHz…); bildläget känns igen automatiskt, bilden byggs upp rad för rad och sparas när den är klar.
+USB mode, on a FreeDV RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	USB-läge, på en FreeDV RADE-signal (14.236 MHz…); det avkodade talet ersätter WebSDR-ljudet.
+USB mode, on a JT9 frequency (14.078, 7.078, 3.578 MHz…). 1-minute slots; the phone clock must be accurate.	USB-läge, på en JT9-frekvens (14.078, 7.078, 3.578 MHz…). Tidsluckor på 1 minut; telefonens klocka måste vara exakt.
+USB mode, on a PSK31 signal (14.070, 7.035, 3.580 MHz…); the audio frequency is found automatically (or set by hand). PSK63 possible.	USB-läge, på en PSK31-signal (14.070, 7.035, 3.580 MHz…); ljudfrekvensen hittas automatiskt (eller ställs in för hand). PSK63 möjligt.
+USB mode, on a WSPR frequency (14.0956, 7.0386, 10.1387 MHz…: carrier frequency + 1500 Hz). 2-minute slots; the phone clock must be accurate; first results at the end of the first slot.	USB-läge, på en WSPR-frekvens (14.0956, 7.0386, 10.1387 MHz…: bärfrekvens + 1500 Hz). Tidsluckor på 2 minuter; telefonens klocka måste vara exakt; första resultat i slutet av den första tidsluckan.
+USB or DATA mode, on an FT8 (7.074, 14.074 MHz…) or FT4 (7.0475, 14.080 MHz…) frequency. The phone clock must be accurate.	USB- eller DATA-läge, på en FT8- (7.074, 14.074 MHz…) eller FT4-frekvens (7.0475, 14.080 MHz…). Telefonens klocka måste vara exakt.
+USB or LSB mode (at least 500 Hz bandwidth), on an RTTY signal (14.080 to 14.099 MHz…). Settings under the text.	USB- eller LSB-läge (minst 500 Hz bandbredd), på en RTTY-signal (14.080 till 14.099 MHz…). Inställningar under texten.
+UTC time · DT (s) · audio frequency (Hz) · message. The two periods (even and odd) are shown in two colours.	UTC-tid · DT (s) · ljudfrekvens (Hz) · meddelande. De två perioderna (jämna och udda) visas i två färger.
+UTC time · SNR (dB) · DT (s) · audio frequency (Hz) · callsign, locator, power (dBm).	UTC-tid · SNR (dB) · DT (s) · ljudfrekvens (Hz) · anropssignal, lokator, effekt (dBm).
+UTC time · SNR (dB) · DT (s) · audio frequency (Hz) · message.	UTC-tid · SNR (dB) · DT (s) · ljudfrekvens (Hz) · meddelande.
+UTC time · picture mode.	UTC-tid · bildläge.
+UTC time · text.	UTC-tid · text.
+FT8 / FT4 / WSPR / JT9 / CW / RTTY / PSK31 / SSTV / FreeDV decoder…	FT8 / FT4 / WSPR / JT9 / CW / RTTY / PSK31 / SSTV / FreeDV-avkodare…
+(original position)	(ursprunglig position)
+Asks the WebSDR for a larger audio output buffer: more latency, in the hope of removing small dropouts. The WebSDR is reloaded when the value is changed.	Ber WebSDR om en större ljudutgångsbuffert: mer fördröjning, i hopp om att ta bort små avbrott i ljudet. WebSDR laddas om när värdet ändras.
+Audio buffer: {0} ms; reloading the WebSDR	Ljudbuffert: {0} ms; laddar om WebSDR
+Bottom left	Nere till vänster
+Bottom right	Nere till höger
+Copy "{0}" to ▸	Kopiera "{0}" till ▸
+Digital modes	Digitala trafiksätt
+Extra audio buffer (test)	Extra ljudbuffert (test)
+IARU Region 1 (Europe, Africa)	IARU Region 1 (Europa, Afrika)
+IARU Region 2 (Americas)	IARU Region 2 (Amerika)
+IARU Region 3 (Asia-Pacific)	IARU Region 3 (Asien och Stillahavsområdet)
+INIT + − buttons	INIT + − knappar
+None (original setting)	Ingen (ursprunglig inställning)
+Top left	Uppe till vänster
+Top right	Uppe till höger
+Usual {0} frequencies, {1}: they follow the decoder mode. Click to go there (long press: copy to a list).	Vanliga {0}-frekvenser, {1}: de följer avkodarläget. Klicka för att gå dit (långt tryck: kopiera till en lista).
+horizontal	horisontell
+vertical	vertikal
+Active digital mode (frequency box)	Aktivt digitalt läge (frekvensruta)
+Detection threshold (applied immediately):	Detekteringströskel (tillämpas direkt):
+normal (original)	normal (original)
+slightly more sensitive	något känsligare
+sensitive	känslig
+very sensitive	mycket känslig
+maximum (risk of false detections)	maximal (risk för falska detekteringar)
+Weak-signal sensitivity: {0}	Känslighet för svaga signaler: {0}
+The higher the value, the more the start code, the sync pulses and the lines are accepted with little signal.	Ju högre värde, desto lättare godtas startkoden, synkpulserna och raderna vid svag signal.
+— signal found again, line	— signal återfunnen, rad
+— start missing, picked up in progress	— start saknas, fångad under gång
+Sensitivity	Känslighet
+Data loss	Dataförlust
+Sensitivity (1 to 10): the higher the number, the weaker the signals the decoder accepts (start code, sync pulses, lines), at the risk of a few false detections. Data loss (1 to 10): how long the decoder keeps going with a picture when the signal disappears (3 s at 1, 12 s at 4, 120 s at 10); if the signal comes back in that time, the picture resumes at the right line and the lost lines stay grey; after that time the picture is saved as it is and the decoder listens again (it then finds the mode by itself).	Känslighet (1 till 10): ju högre tal, desto svagare signaler accepterar avkodaren (startkod, synkpulser, rader), med risk för några felaktiga detekteringar. Dataförlust (1 till 10): hur länge avkodaren fortsätter med en bild när signalen försvinner (3 s vid 1, 12 s vid 4, 120 s vid 10); om signalen kommer tillbaka inom den tiden fortsätter bilden på rätt rad och de förlorade raderna förblir grå; efter den tiden sparas bilden som den är och avkodaren lyssnar igen (den hittar då läget själv).
+Sensitivity (1 to 10): the higher the number, the weaker the signals the decoder accepts (start code, sync pulses, lines), at the risk of a few false detections.	Känslighet (1 till 10): ju högre tal, desto svagare signaler accepterar avkodaren (startkod, synkpulser, rader), med risk för några falska detekteringar.
+Data loss (1 to 10): how long the decoder keeps going with a picture when the signal disappears (3 s at 1, 12 s at 4, 120 s at 10). If the signal comes back in that time, the picture resumes at the right line and the lost lines stay grey. After that time the picture is saved as it is and the decoder listens again (it then finds the mode by itself).	Dataförlust (1 till 10): hur länge avkodaren fortsätter med en bild när signalen försvinner (3 s vid 1, 12 s vid 4, 120 s vid 10). Om signalen kommer tillbaka inom den tiden fortsätter bilden på rätt rad, och de förlorade raderna förblir gråa. Efter den tiden sparas bilden som den är och avkodaren lyssnar igen (den hittar då läget själv).
+USB mode, on a FreeDV RADE V2 signal (FreeDV 3.0). Warning: V2 is still in development (waveform and neural networks may change, not compatible with FreeDV 2.x's V1): this version uses a snapshot of the sources of 6 November 2026 and may not decode future V2 signals. The decoded speech replaces the WebSDR sound.	USB-läge, på en FreeDV RADE V2-signal (FreeDV 3.0). Varning: V2 är fortfarande under utveckling (vågformen och de neurala nätverken kan ändras, inte kompatibel med V1 i FreeDV 2.x): den här versionen använder en ögonblicksbild av källkoden från 6 november 2026 och kanske inte avkodar framtida V2-signaler. Det avkodade talet ersätter WebSDR-ljudet.
+Slow (30 s)	Långsam (30 s)
+Normal (15 s)	Normal (15 s)
+Fast (10 s)	Snabb (10 s)
+USB mode, on a JS8Call frequency (14.078, 7.078, 3.578 MHz…). Receive only: heartbeat frames, directed messages, free text. Choose the transmitter's speed (the Speed list under the text): Slow (30 s slots), Normal (15 s), Fast (10 s), Turbo (6 s), Ultra (4 s); it must be the same as the station you listen to. The phone clock must be accurate.	USB-läge, på en JS8Call-frekvens (14.078, 7.078, 3.578 MHz…). Endast mottagning: heartbeat-ramar, riktade meddelanden, fri text. Välj sändarens hastighet (listan Hastighet under texten): Långsam (30 s-slots), Normal (15 s), Snabb (10 s), Turbo (6 s), Ultra (4 s); den måste vara densamma som hos stationen du lyssnar på. Telefonens klocka måste vara exakt.
+UTC time · SNR (dB) · DT (s) · audio frequency (Hz) · frame (sender callsign: addressee or command, text). The two periods (even and odd) are shown in two colours.	UTC-tid · SNR (dB) · DT (s) · ljudfrekvens (Hz) · ram (avsändarens anropssignal: mottagare eller kommando, text). De två perioderna (jämn och udda) visas i två färger.
+Highlight	Markering
+USB or DATA mode, on an FT2 frequency (3.578, 7.052, 14.084 MHz…). FT2 is FT4 at double speed: 3.75 s slots, 2.5 s messages, 170 Hz wide. The phone clock must be accurate. Reception only; weak signals decode less well than in FT4 (shorter symbols).	USB- eller DATA-läge, på en FT2-frekvens (3.578, 7.052, 14.084 MHz…). FT2 är FT4 med dubbel hastighet: tidsluckor på 3.75 s, meddelanden på 2.5 s, 170 Hz bred. Telefonens klocka måste vara exakt. Endast mottagning; svaga signaler avkodas sämre än i FT4 (kortare symboler).
+Validate	Bekräfta
+Back	Tillbaka
+Highlight: callsigns or texts to spot, separated by commas	Markering: anropssignaler eller texter att upptäcka, åtskilda med kommatecken
+Finger ring: delay between two wheel strokes to accelerate	Ring: fördröjning mellan två hjulrörelser för att accelerera
+Two wheel strokes in the same direction closer together than this delay start the fast scroll; otherwise each stroke is a single step.	Två hjulrörelser i samma riktning med kortare mellanrum än denna fördröjning startar snabb rullning; annars är varje rörelse ett enda steg.
+Headset / Wheel	Headset / Hjul
+Finger ring: speed of the fast scroll (100 % = original speed)	Ring: hastighet för snabb rullning (100 % = ursprunglig hastighet)
+Speed reached when several wheel strokes follow each other: from almost zero (10 %) to 150 %; 100 % is the original speed.	Hastighet som uppnås när flera hjulslag följer på varandra: från nästan noll (10 %) till 150 %; 100 % är den ursprungliga hastigheten.
+Reception buffer	Mottagningsbuffert
+Auto frequency change for digital modes	Automatiskt frekvensbyte för digitala moder
+When a decoder is started, tunes to the nearest frequency (and mode) of that decoder's "Digital modes" list.	När en avkodare startas ställs den närmaste frekvensen (och moden) in från avkodarens lista ”Digitala moder”.
+USB mode, on an Olivia signal (calling 8/250: 14.0729, 7.0729, 3.5729 MHz…; 16/500 and 32/1000 a little higher, around 14.075 and 14.106 MHz). Set the transmitter's number of tones and bandwidth (lists under the text): they must be the same as its own; common formats: 8/250, 16/500, 32/1000. The signal's centre is found automatically in the spectrum (or fixed by hand). The text appears in blocks, a few seconds after synchronisation; the signal can even be well below the noise. Receive only.	USB-läge, på en Olivia-signal (anrop 8/250: 14.0729, 7.0729, 3.5729 MHz…; 16/500 och 32/1000 något högre, runt 14.075 och 14.106 MHz). Ställ in sändarens antal toner och bandbredd (listorna under texten): de måste vara desamma som sändarens; vanliga format: 8/250, 16/500, 32/1000. Signalens mittpunkt hittas automatiskt i spektrumet (eller anges manuellt). Texten visas i block, några sekunder efter synkroniseringen; signalen kan till och med ligga långt under bruset. Endast mottagning.
+UTC time · text. Above the text, the status line shows the synchronisation, the signal-to-noise ratio and the frequency offset.	UTC-tid · text. Ovanför texten visar statusraden synkroniseringen, signal-brusförhållandet och frekvensavvikelsen.
+USB mode, on a Contestia signal (an Olivia variant with 6-bit characters: 3.5825, 7.0425, 14.0725 MHz…). Set the transmitter's number of tones and bandwidth (lists under the text): common formats 8/250, 16/500, 32/1000. The signal's centre is found automatically in the spectrum (or fixed by hand). Receive only.	USB-läge, på en Contestia-signal (en Olivia-variant med 6-bitars tecken: 3.5825, 7.0425, 14.0725 MHz…). Ställ in sändarens antal toner och bandbredd (listorna under texten): vanliga format 8/250, 16/500, 32/1000. Signalens mittpunkt hittas automatiskt i spektrumet (eller anges manuellt). Endast mottagning.
+USB mode, on a Hellschreiber signal (Feld Hell: 14.063, 7.046, 3.592 MHz…; FM Hell 105: 3.585, 7.0695, 10.1425 MHz…). Choose the transmitter's variant in the list under the picture: Feld Hell, Slow Hell, Hell X5, Hell X9, FM Hell 105, FM Hell 245 or Hell 80. The text is not decoded into letters: it is written as a picture that you read by eye, like on the original machine (14-dot lines scrolling up). The frequency is found automatically in the spectrum; the dot rows line up by themselves. Receive only.	USB-läge, på en Hellschreiber-signal (Feld Hell: 14.063, 7.046, 3.592 MHz…; FM Hell 105: 3.585, 7.0695, 10.1425 MHz…). Välj sändarens variant i listan under bilden: Feld Hell, Slow Hell, Hell X5, Hell X9, FM Hell 105, FM Hell 245 eller Hell 80. Texten avkodas inte till bokstäver: den skrivs som en bild som du läser med blicken, som på originalmaskinen (rader om 14 punkter som rullar uppåt). Frekvensen hittas automatiskt i spektrumet; punktraderna riktar in sig själva. Endast mottagning.
+Picture: the letters are written from left to right and the line wraps at its end. If the text looks slanted, the two stations' clocks differ slightly: tracking catches up by itself.	Bild: bokstäverna skrivs från vänster till höger och raden bryts vid slutet. Om texten ser lutande ut skiljer sig de två stationernas klockor något: spårningen kompenserar själv.
+{0} settings (applied immediately):	Inställningar för {0} (tillämpas direkt):
+Speed: about {0} characters per second ({1} tones over {2} Hz)	Hastighet: cirka {0} tecken per sekund ({1} toner över {2} Hz)
+Number of tones	Antal toner
+Signal bandwidth	Signalens bandbredd
+Automatic signal centre	Automatisk signalmittpunkt
+Signal centre: {0} Hz	Signalmittpunkt: {0} Hz
+Reversed signal (opposite sideband)	Inverterad signal (motsatt sidband)
+Frequency search margin: ± {0} tones	Frekvenssökningsmarginal: ± {0} toner
+Synchronisation integration: {0}	Synkroniseringsintegration: {0}
+Synchronisation threshold (signal / noise): ×{0}	Synkroniseringströskel (signal / brus): ×{0}
+Hell settings (applied immediately):	Hell-inställningar (tillämpas direkt):
+Transmitter variant	Sändarvariant
+Squelch: {0}	Squelch: {0}
+none	ingen
+Swap the tones (FM Hell 105 / 245, Hell 80)	Växla tonerna (FM Hell 105 / 245, Hell 80)
+Clear the screen	Rensa skärmen
+Save the picture	Spara bilden
+Nothing to save	Inget att spara
+Could not save	Kunde inte spara
+Picture saved: 	Bild sparad: 
+Olivia: settings refused	Olivia: inställningarna nekades
+listening at %d Hz	lyssnar på %d Hz
+in sync, S/N %.0f dB, offset %+.0f Hz, centre %d Hz	synkad, S/N %.0f dB, avvikelse %+.0f Hz, mittpunkt %d Hz
+searching for a signal… (centre %d Hz)	söker efter en signal… (mittpunkt %d Hz)
+receiving at %.0f Hz (S/N %.0f dB)	tar emot på %.0f Hz (S/N %.0f dB)
+searching for a signal… (%.0f Hz)	söker efter en signal… (%.0f Hz)
+Stored: 	Sparat: 
+Delete from the "Mem" list?	Ta bort från listan "Mem"?
+Empty list: "Store" or the automatic storing fills it.	Tom lista: "Store" eller den automatiska lagringen fyller den.
+Long press a line to delete it.	Långt tryck på en rad: ta bort den.
+Decoder button (SET)	Knappen Avkodare (SET)
+Store in "Memories" ▸	Spara i "Memories" ▸
+Delete from the "Mem" list	Ta bort från listan "Mem"
+Long press a line: store it in "Memories" or delete it.	Långt tryck på en rad: spara i "Memories" eller ta bort.
+waiting for a signal…	väntar på en signal…
+looking for the phasing…	söker fasningen…
+picture: %d lines (%d:%02d)	bild: %d rader (%d:%02d)
+phasing: %d lines	fasning: %d rader
+USB mode, on a weather-fax station (carrier frequency − 1.9 kHz; the "Digital modes" list gives the right value). Choose the lines per minute (120 for most stations). The decoder waits for the phasing, then locks the line start and corrects the slant by itself; the picture is saved when it ends (stop tone or signal lost). Arriving in the middle of a picture: "Start the picture now". Receive only.	USB-läge, på en väderfaxstation (bärvågsfrekvens − 1,9 kHz; listan "Digital modes" ger rätt värde). Välj rader per minut (120 hos de flesta stationer). Avkodaren väntar på fasningen, låser själv radens början och rättar snedställningen; bilden sparas i slutet (stopptton eller signalförlust). Om du kommer in mitt i en bild: "Starta bilden nu". Endast mottagning.
+UTC time · picture events. The picture stays visible under the status line.	UTC-tid · bildhändelser. Bilden förblir synlig under statusraden.
+Lines per minute	Rader per minut
+Reverse (LSB reception, or negative fax)	Invertera (LSB-mottagning eller negativt fax)
+Start the picture now	Starta bilden nu
+End the picture	Avsluta bilden
+Tolerant phasing detection	Tolerant fasningsdetektering
+A little	Lite
+A lot	Mycket
+Trigger on the 300 Hz start tone	Starta på starttonen 300 Hz
+Re-align a picture joined midway	Justera om en bild som tagits mitt i
+Black frame	Svart ram
+White margin	Vit marginal
+start tone heard: looking for the phasing…	starttonen hörd: söker fasningen…
+Settings…	Parametrar…
+Settings	Parametrar
+Share the frequency	Dela frekvensen
+No WebSDR to share	Ingen WebSDR att dela
+Invalid share link	Ogiltig delningslänk
+Shared frequency	Delad frekvens
+Open {0} on {1}?	Öppna {0} på {1}?
+{0} on {1}	{0} på {1}
+Update now	Uppdatera nu
+The update downloads and installs by itself; Android may ask for a final confirmation.	Uppdateringen laddas ned och installeras av sig själv; Android kan be om en sista bekräftelse.
+Downloading… {0}%	Laddar ned… {0} %
+Downloading…	Laddar ned…
+Installing… confirm in the Android window if it appears.	Installerar… bekräfta i Android-fönstret om det visas.
+Update failed. Check the connection and try again.	Uppdateringen misslyckades. Kontrollera anslutningen och försök igen.
+Installation cancelled or failed. You can try again.	Installationen avbröts eller misslyckades. Du kan försöka igen.
+Max distance from the current position (km):	Max avstånd från nuvarande position (km):
+Find WebSDRs	Hitta WebSDR
+Power saving mode	Strömsparläge
+Limits the WebSDR spectrum and waterfall animation to about 20 frames per second instead of 60: the processor and graphics chip work less, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected. Useful on 4G, on battery or when the phone gets hot; the spectrum is slightly less smooth.	Begränsar animeringen av WebSDR-spektrumet och vattenfallet till cirka 20 bilder per sekund i stället för 60: processorn och grafikchipet arbetar mindre, telefonen blir mindre varm och batteriet räcker längre. Ljud och avkodare påverkas inte. Användbart på 4G, på batteri eller när telefonen blir varm; spektrumet är något mindre flytande.
+Detects steady whistles (carriers) in the sound and attenuates them automatically. The level, from 1 (original setting) to 10, increases the number of whistles handled and the strength of the action. Not applied in CW or in digital modes (DATA, decoders).	Hittar fasta vissel (bärvågor) i ljudet och dämpar dem automatiskt. Nivån, från 1 (ursprunglig inställning) till 10, ökar antalet behandlade toner och verkans styrka. Används inte i CW eller i digitala lägen (DATA, avkodare).
+Attenuates the background hiss when there is no useful signal. The level, from 1 (light) to 10 (strong), sets the strength of the reduction; a high level can make voices sound slightly metallic. Not applied while a digital decoder is running.	Dämpar bakgrundsbruset när det inte finns någon användbar signal. Nivån, från 1 (lätt) till 10 (kraftig), bestämmer reduceringens styrka; en hög nivå kan göra röster något metalliska. Används inte medan en digital avkodare körs.
+Time without sound before the reload	Tid utan ljud före omladdning
+Reloads the WebSDR when the sound has been lost for the chosen time (10 to 60 s), for example after a server drop or a WebSDR time-out. Three attempts in a row at most.	Laddar om WebSDR när ljudet har saknats den valda tiden (10 till 60 s), till exempel efter ett serveravbrott eller en timeout i WebSDR. Högst tre försök i rad.
+No sound for {0} s: the WebSDR is reloaded.	Inget ljud på {0} s: WebSDR laddas om.
+Setting button colours:	Färger på inställningsknappar:
+Active button (function on)	Aktiv knapp (funktionen är på)
+Busy button (scan, REC, search…)	Knapp pågår (skanning, REC, sökning…)
+CPU / RAM resources	Processor- / RAM-resurser
+Live measurements, only while this window is open.	Direktmätningar, bara medan det här fönstret är öppet.
+The WebSDR page process (WebView) is separate: the application cannot measure it.	WebSDR-sidans process (WebView) är separat: appen kan inte mäta den.
+⚠ Warning: permanent FreeDV decoding noticeably raises the processor load (about 10 to 25 % of one core on a OnePlus Nord smartphone) and can make the phone hot and drain the battery.	⚠ Obs: permanent FreeDV-avkodning ökar processorbelastningen märkbart (ungefär 10 till 25 % av en kärna på en OnePlus Nord-smartphone) och kan göra telefonen varm och tömma batteriet.
+To check the load: SET › CPU / RAM resources.	Belastningen kan kontrolleras i SET › Processor- / RAM-resurser.
+Volume per WebSDR	Volym per WebSDR
+The volume set with the phone keys is remembered for the displayed WebSDR, if it is in your favorites. When you come back to this WebSDR, the phone volume is set back to that level automatically; a WebSDR without a remembered level keeps the current volume. The level is saved with the favorites: it is exported and imported with them.	Volymen som ställts in med telefonens knappar kommer ihåg för den visade WebSDR om den finns bland favoriterna. När du återvänder till den WebSDR:n återställs telefonens volym automatiskt till den nivån; en WebSDR utan sparad nivå behåller den aktuella volymen. Nivån sparas med favoriterna: den exporteras och importeras med dem.
+phone button	telefonknapp
+Voice command of the scan	Röstkommando för skanning
+During a scan, the microphone listens for four words: "stop" pauses the scan, "start" resumes it, "plus un" moves one step of the tuning bar forward and "moins un" one step back. Recognition runs inside the phone, without Internet. The microphone is open only during a scan (and for 5 minutes after it is paused), with the application on screen. It also hears the loudspeaker: with a headset, reliability is much better. Listening raises the processor and memory load.	Under en skanning lyssnar mikrofonen efter fyra ord: ”stop” pausar skanningen, ”start” återupptar den, ”plus un” går ett steg framåt på skalan och ”moins un” ett steg bakåt. Igenkänningen sker i telefonen, utan internet. Mikrofonen är bara öppen under en skanning (och 5 minuter efter pausen), när appen visas på skärmen. Den hör också högtalaren: med hörlurar är tillförlitligheten mycket bättre. Lyssnandet ökar belastningen på processor och minne.
+Voice model: installed.	Röstmodell: installerad.
+Voice model: not downloaded.	Röstmodell: inte nedladdad.
+Delete the voice model	Radera röstmodellen
+Download the voice model (40 MB)	Ladda ner röstmodellen (40 MB)
+Download the voice model first.	Ladda först ner röstmodellen.
+Microphone access refused.	Åtkomst till mikrofonen nekad.
+Voice model downloaded.	Röstmodell nedladdad.
+Download failed. Check the connection and try again.	Nedladdningen misslyckades. Kontrollera anslutningen och försök igen.
+voice command	röstkommando
+Voice command: "{0}"	Röstkommando: ”{0}”
+Reset the voice model	Återställ röstmodellen
+The voice model follows the application language, with the orders in that language (in French: stop, start, plus un, moins un). Languages without a voice model use English (stop, start, plus one, minus one). If you change the language, use "Reset the voice model".	Röstmodellen följer appens språk, med kommandona på det språket (på franska: stop, start, plus un, moins un). Språk utan röstmodell använder engelska (stop, start, plus one, minus one). Om du byter språk, använd ”Återställ röstmodellen”.
+Noise reducer type	Typ av brusreducering
+Light (phone)	Lätt (telefon)
+Classic	Klassisk
+Improved (MMSE-LSA)	Förbättrad (MMSE-LSA)
+AI (RNNoise)	AI (RNNoise)
+Types: light (browser filters, easiest on the phone), classic (spectral filter), improved (MMSE-LSA, less distorted voice) and AI (RNNoise neural network, the noise can almost vanish between words, uses more processor). Each type keeps its own level.	Typer: lätt (webbläsarens filter, skonsammast för telefonen), klassisk (spektralfilter), förbättrad (MMSE-LSA, mindre förvrängd röst) och AI (neuralt nätverk RNNoise, bruset kan nästan försvinna mellan orden, använder mer processor). Varje typ behåller sin egen nivå.
+Notch type	Notchtyp
+Adaptive (LMS)	Adaptiv (LMS)
+Spectral (FFT)	Spektral (FFT)
+Types: classic (browser notch filters that follow the detected whistles), adaptive (a filter learns and continuously subtracts steady whistles; it follows drifting ones), spectral (FFT analysis: steady lines are brought down to the level of their neighbours). Each type keeps its own level; the higher it is, the faster and stronger the DNF acts, with a risk of touching the voice.	Typer: klassisk (webbläsarens notchfilter som följer de funna tjuten), adaptiv (ett filter lär sig och drar kontinuerligt bort stabila tjut; det följer även dem som driver), spektral (FFT-analys: stabila linjer sänks till grannarnas nivå). Varje typ behåller sin egen nivå; ju högre, desto snabbare och kraftigare verkar DNF, med risk att påverka rösten.
+Scan of the {0} m band	Skanning av {0} m-bandet
+No sound after the screen woke up: the WebSDR is reloaded.	Inget ljud efter att skärmen vaknade: WebSDR laddas om.
++ Range	+ Område
+Skipped ranges (kHz):	Områden som hoppas över (kHz):
+Pause on signal	Paus vid signal
+pause on signal {0}	paus vid signal {0}
+Scan paused on {0}: signal {1} dB, resumes in {2}	Skanning pausad på {0}: signal {1} dB, återupptas om {2}
+Signal threshold (S/N):	Signaltröskel (S/N):
+Steps back:	Steg tillbaka:
+Scan of the extended 27 MHz band	Skanning av det utökade 27 MHz-bandet
+Flat	Platt
+Clear voice (presence)	Klar röst (presence)
+Bass cut	Basavskärning
+Warm	Varm
+Softened treble	Dämpade diskanter
+DX (boosted midrange)	DX (förstärkta mellanregister)
+Equalizer on	Equalizer på
+Preset…	Förinställning…
+10-band equalizer — PhoneSDRLink	10-bands equalizer — PhoneSDRLink
+(-10 slow, 0 normal, 10 fast)	(-10 långsamt, 0 normalt, 10 snabbt)
+(the other one takes over if needed)	(den andra tar över vid behov)
+1. Create a free key (Google account): open the page below, "Create API key", then copy the key.	1. Skapa en gratis nyckel (Google-konto): öppna sidan nedan, ”Create API key”, och kopiera nyckeln.
+2. Paste the key here:	2. Klistra in nyckeln här:
+Automatic (translation language)	Automatisk (översättningens språk)
+Clear	Rensa
+Gemini model:	Gemini-modell:
+key accepted ✓	nyckeln godkänd ✓
+key refused by Google	nyckeln nekades av Google
+listening…	lyssnar…
+model "{0}" unknown to Google	modellen ”{0}” är okänd för Google
+Mute received audio while reading	Tysta mottaget ljud under uppläsningen
+no answer from Google (Internet connection?)	inget svar från Google (internetanslutning?)
+paste the key first	klistra in nyckeln först
+Read the translation aloud	Läs upp översättningen
+Show	Visa
+Speed:	Hastighet:
+Test the key	Testa nyckeln
+testing…	testar…
+Translate into:	Översätt till:
+translating…	översätter…
+Translation	Översättning
+Translation off	Översättning av
+Translation on	Översättning på
+Translation on (into: {0})	Översättning på (till: {0})
+Translation: {0}	Översättning: {0}
+Translation: Google answered {0}	Översättning: Google svarade {0}
+Translation: Google daily quota reached, nothing more is sent; resumes around {0}	Översättning: Googles dagskvot är slut, inget mer skickas; fortsätter runt {0}
+Translation: Google free quota reached, new try in 1 minute	Översättning: Googles gratiskvot är slut, nytt försök om 1 minut
+Translation: Google servers overloaded (not a quota problem), new try in a few seconds	Översättning: Googles servrar är överbelastade (inget kvotproblem), nytt försök om några sekunder
+Translation: no answer from Google (Internet connection?)	Översättning: inget svar från Google (internetanslutning?)
+Voice:	Röst:
+No sound to translate in this page	Inget ljud att översätta på den här sidan
+Paste	Klistra in
+Paste the free Google key first.	Klistra först in den kostnadsfria Google-nyckeln.
+The speech received from the WebSDR is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	Talet som tas emot från WebSDR transkriberas och översätts av Google Gemini, gratis med en personlig nyckel (daglig kvot). Det mottagna ljudet skickas till Google under översättningen. Ett långt tryck på SET startar eller stoppar översättningen. Bra resultat med en stark och ren signal; med en svag signal gör igenkänningen fel.
+Translation: Google key refused (SET > Translation)	Översättning: Google-nyckeln avvisades (SET > Översättning)
+Translation: no "{0}" voice in the phone (Settings > Language > Text-to-speech)	Översättning: ingen röst ”{0}” i telefonen (Inställningar > Språk > Text till tal)
+Translation: phone speech synthesis unavailable	Översättning: telefonens talsyntes är inte tillgänglig
+FM squelch…	FM-squelch…
+FM squelch	FM-squelch
+In FM the sound is muted while the signal is too weak (hiss only). Set the slider just above the level measured when nobody is transmitting. 0 = no squelch. Only works in FM.	I FM dämpas ljudet medan signalen är för svag (bara brus). Ställ reglaget strax över nivån som mäts när ingen sänder. 0 = ingen squelch. Fungerar bara i FM.
+off	av
+Received signal: {0}	Mottagen signal: {0}
+Received signal: no sound measured	Mottagen signal: inget ljud uppmätt
+The current mode is not FM: the squelch only works in FM.	Aktuellt läge är inte FM: squelchen fungerar bara i FM.
+Level limiter	Nivåbegränsare
+Threshold: {0} dB	Tröskel: {0} dB
+Release time	Återgångstid
+Brings sound peaks below the threshold without changing the level of weak signals. Useful when a strong signal cuts or chops the sound on a Bluetooth headset. The lower the threshold (-20 dB), the stronger the limiting; -10 dB is a good start. A long release sounds smoother, a short one follows speech better.	Håller ljudtopparna under tröskeln utan att ändra nivån på svaga signaler. Användbart när en stark signal klipper eller hackar ljudet i ett Bluetooth-headset. Ju lägre tröskel (-20 dB), desto starkare begränsning; -10 dB är en bra början. Lång återgång låter mjukare, kort följer tal bättre.
+Open Sony Headphones Connect	Öppna Sony Headphones Connect
+Phone Bluetooth settings	Telefonens Bluetooth-inställningar
+Phone sound effects	Telefonens ljudeffekter
+Sony Headphones Connect is not installed	Sony Headphones Connect är inte installerad
+These settings cannot be changed from PhoneSDRLink (the headset only accepts Sony's app): the buttons above open them directly. If the sound cuts on strong signals, try in Headphones Connect: System › Connection quality = "Prioritize stable connection"; Sound › DSEE Extreme = Off; Multipoint connection = Off if a PC or another device is paired; Adaptive Sound Control and Speak-to-Chat = Off. On the phone: Sound effects (Dolby / Dirac) = Off. The level limiter in SET can also help.	Dessa inställningar kan inte ändras från PhoneSDRLink (hörlurarna accepterar bara Sonys app): knapparna ovan öppnar dem direkt. Om ljudet bryts vid starka signaler, prova i Headphones Connect: System › Anslutningskvalitet = stabil anslutning; Ljud › DSEE Extreme = Av; Multipoint = Av om en dator eller annan enhet är ihopparad; Adaptive Sound Control och Speak-to-Chat = Av. På telefonen: ljudeffekter (Dolby / Dirac) = Av. Nivåbegränsaren i SET kan också hjälpa.
+Cut below 50 Hz (high-pass filter)	Kapa under 50 Hz (högpassfilter)
+Control listening (diagnostic)	Kontrolllyssning (diagnostik)
+DNF/DNR on an http page: processed on the page's main thread, the sound may degrade (echo, dropouts). Turn the DNF/DNR off in SET if needed.	DNF/DNR på en http-sida: bearbetas i sidans huvudtråd, ljudet kan försämras (eko, avbrott). Stäng av DNF/DNR i SET vid behov.
+Recent apps (stop)	Senaste appar (stoppa)
+Free memory: {0} MB of {1} MB	Ledigt minne: {0} MB av {1} MB
+Android does not let an app see all running apps: the list shows the apps used in the last 12 hours. A tap stops their background processes; a long press opens their info page, where "Force stop" is possible. An app with a foreground service (music, call, tracking) is not stopped by a tap.	Android låter inte en app se alla appar som körs: listan visar appar som använts de senaste 12 timmarna. Ett tryck stoppar deras bakgrundsprocesser; ett långt tryck öppnar deras infosida, där ”Tvinga stopp” är möjligt. En app med förgrundstjänst (musik, samtal, spårning) stoppas inte av ett tryck.
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneSDRLink in the list and allow it, then come back here.	För att visa senaste appar kräver Android behörigheten ”Åtkomst till användningsdata”: tryck på knappen, välj PhoneSDRLink, tillåt den och gå tillbaka hit.
+Allow access (Settings)	Tillåt åtkomst (Inställningar)
+Also show system apps	Visa även systemappar
+No recent app	Inga senaste appar
+{0} ago	för {0} sedan
+Stop requested: {0}	Stopp begärt: {0}
+Hide	Dölj
+Show	Visa
+Translator	Översättare
+Equalizer	Equalizer
+stop requested at {0}	stopp begärt kl. {0}

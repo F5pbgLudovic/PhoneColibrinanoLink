@@ -1,0 +1,897 @@
+sound card not found	звуковата карта не е намерена
+sound card unplugged or disabled	звуковата карта е изключена или деактивирана
+output not found	изходът не е намерен
+output already used in exclusive mode by another program	изходът вече се използва в монополен режим от друга програма
+cannot open, error 	не може да се отвори, грешка 
+Name:	Име:
+Address:	Адрес:
+Cancel	Отказ
+List:	Списък:
+Please enter a name and an address.	Въведете име и адрес.
+Save to list:	Запис в списък:
+Rename list	Преименуване на списък
+Favorite manager	Управление на предпочитани
+Add favorite…	Добави в предпочитани…
+Import…	Импорт…
+Export…	Експорт…
+Selected / checked items	Избрани / отметнати елементи
+Remove…	Премахни…
+Rename…	Преименувай…
+Move up	Нагоре
+Move down	Надолу
+Check	Проверка
+Check favorites	Провери предпочитаните
+Check all	Отметни всички
+Uncheck all	Махни отметките
+Move to ▸	Премести в ▸
+New list	Нов списък
+Delete list…	Изтриване на списъка…
+(right-click the list to rename it)	(десен клик върху списъка, за да го преименувате)
+Name	Име
+Address	Адрес
+Status	Състояние
+List	Списък
+Listen to selection	Слушай избрания
+Open	Отвори
+Close	Затвори
+All lists	Всички списъци
+Please select a favorite in the list first.	Първо изберете запис от списъка.
+Add favorite	Добавяне в предпочитани
+checking…	проверка…
+OK	OK
+invalid address	невалиден адрес
+answers	отговаря
+not found	не е намерен
+answers (certificate)	отговаря (сертификат)
+no answer	няма отговор
+unknown host	неизвестен хост
+connection refused	връзката е отказана
+unreachable	недостъпен
+Import favorites	Импорт на предпочитани
+Favorites (*.csv;*.txt;*.html;*.htm)|*.csv;*.txt;*.html;*.htm|All files (*.*)|*.*	Предпочитани (*.csv;*.txt;*.html;*.htm)|*.csv;*.txt;*.html;*.htm|Всички файлове (*.*)|*.*
+Export favorites	Експорт на предпочитани
+Firefox / browser bookmarks (*.html)|*.html|CSV, Excel-readable (*.csv)|*.csv|Text (*.txt)|*.txt	Firefox / Отметки на браузър (*.html)|*.html|CSV, за Excel (*.csv)|*.csv|Текст (*.txt)|*.txt
+This WebSDR is already in "{0}".	Този WebSDR вече е в „{0}“.
+List {0}	Списък {0}
+Rename "{0}"…	Преименувай „{0}“…
+List "{0}" added ({1}/{2}).	Списъкът „{0}“ е добавен ({1}/{2}).
+Delete the list "{0}" (empty)?	Да се изтрие ли списъкът „{0}“ (празен)?
+Delete the list "{0}" and its {1} favorite(s)?	Да се изтрие ли списъкът „{0}“ и неговите {1} любими?
+List "{0}" deleted.	Списъкът „{0}“ е изтрит.
+{0} favorite(s) moved to "{1}".	Преместени записи в „{1}“: {0}.
+{0} favorite(s) shown, {1} checked	Показани записи: {0}, отметнати: {1}
+Remove favorite "{0}"?	Да се премахне ли „{0}“ от предпочитаните?
+Remove the {0} checked favorites?	Да се премахнат ли отметнатите записи ({0})?
+Checking {0} address(es)…	Проверка на адреси: {0}…
+Checking… {0} left	Проверка… остават {0}
+Check done: {1} duplicate(s) removed, {0} dead link(s) checked. Click "Remove…" to delete them.	Проверката завърши: премахнати дубликати – {1}, отметнати мъртви връзки – {0}. Щракнете „Премахни…“, за да ги изтриете.
+{0} favorite(s) imported, {1} already present.	Импортирани записи: {0}, вече налични: {1}.
+{0} favorite(s) exported.	Експортирани записи: {0}.
+rigctld connection closed	Връзката с rigctld е затворена
+stopped	спрян
+No rigctld at {0}:{1} (start rigctld, or tick "Start rigctld").	Няма rigctld на {0}:{1} (стартирайте rigctld или отметнете „Старт rigctld“).
+Invalid HRD answer	Невалиден отговор от HRD
+HRD connection closed	Връзката с HRD е затворена
+No HRD server at {0}:{1} (enable the IP server in HRD Rig Control).	Няма HRD сървър на {0}:{1} (включете IP сървъра в HRD Rig Control).
+Import settings	Импортиране на настройки
+What should be imported from this file?	Какво да се импортира от този файл?
+Configuration (rig, interface, display, colours, language…)	Конфигурация (радиостанция, интерфейс, изглед, цветове, език…)
+WebSDR (favorites and favorite lists)	WebSDR (любими и списъци с любими)
+Frequency memories	Памети на честоти
+Scan (setting, skipped ranges and scan profiles)	Сканиране (настройка, пропуснати обхвати и профили за сканиране)
+ — not in the file	 — липсва във файла
+Favorites, memories and scan profiles already in SDRLink:	Любими, памети и профили за сканиране, които вече са в SDRLink:
+keep them and add those of the file (no duplicates)	да се запазят и към тях да се добавят тези от файла (без дубликати)
+delete them and replace them with those of the file	да се изтрият и заменят с тези от файла
+SDRLink will then restart. The current settings are kept in settings.avant-import.ini.	След това SDRLink ще се рестартира. Текущите настройки се запазват в settings.avant-import.ini.
+Import	Импортиране
+Cannot open the log: 	Дневникът не може да се отвори: 
+Export all settings…	Експортиране на всички настройки…
+Import settings…	Импортиране на настройки…
+Reset the program…	Нулиране на програмата…
+Export or import all settings, for the same configuration on another computer (right-click: reset the program, button colour)	Експорт или импорт на всички настройки за същата конфигурация на друг компютър (десен клик: нулиране на програмата, цвят на бутона)
+Name or callsign given automatically to WebSDRs that ask for one before the audio (KiwiSDR, websdr.org). Click: change it (right-click: button colour)	Име или позивна, давани автоматично на WebSDR, които ги искат преди звука (KiwiSDR, websdr.org). Клик: промяна (десен клик: цвят на бутона)
+Right-click: receivers muted while transmitting	Десен клик: приемници без звук при предаване
+Save: no known frequency (rig or WebSDR)	Запис: няма известна честота (трансивър или WebSDR)
+Store the current frequency…	Запомняне на текущата честота…
+Switch the audio to the next receiver (right-click: receiver to keep muted)	Превключване на звука към следващия приемник (десен бутон: приемник, който остава заглушен)
+Colour when connected	Цвят при свързване
+Colour when disconnected	Цвят при прекъсната връзка
+Colour when on	Цвят при включено
+Colour when off	Цвят при изключено
+Colour when the scan is stopped	Цвят при спряно сканиране
+Colour while scanning	Цвят по време на сканиране
+Colour when receiving	Цвят при приемане
+Colour when transmitting (PTT on)	Цвят при предаване (PTT включен)
+Background colour	Цвят на фона
+Text colour	Цвят на текста
+Colour of the selected mode	Цвят на избрания вид работа
+Colour of the other modes	Цвят на другите видове работа
+Colour when muted	Цвят при изключен звук
+Colour when the sound is on	Цвят при включен звук
+Export all SDRLink settings	Експортиране на всички настройки на SDRLink
+SDRLink settings (*.ini)|*.ini	Настройки на SDRLink (*.ini)|*.ini
+Cannot export the settings: 	Настройките не могат да бъдат експортирани: 
+Import SDRLink settings	Импортиране на настройки на SDRLink
+Cannot import the settings: 	Настройките не могат да бъдат импортирани: 
+Import: this file does not contain SDRLink settings	Импортиране: този файл не съдържа настройки на SDRLink
+Full reset: all settings, favorites, memories, scans and colours will be lost.	Пълно нулиране: всички настройки, любими, памети, сканирания и цветове ще бъдат загубени.
+The checked items will be set back as at first installation.	Отметнатите елементи ще бъдат върнати както при първата инсталация.
+SDRLink will restart. Continue?	SDRLink ще се рестартира. Продължаване?
+Reset the program	Нулиране на програмата
+Cannot reset: 	Нулирането е невъзможно: 
+Button colour	Цвят на бутона
+RIG	РАДИО
+Disconnected	Няма връзка
+Connect	Свържи
+Disconnect	Прекъсни
+Location of rigctld.exe (Hamlib)	Местоположение на rigctld.exe (Hamlib)
+Programs (*.exe)|*.exe	Програми (*.exe)|*.exe
+Please choose a rig model.	Изберете модел на трансивъра.
+Invalid CI-V address (e.g. 70 for the IC-7000).	Невалиден CI-V адрес (напр. 70 за IC-7000).
+rigctld.exe (Hamlib) was not found. Set its location with the "…" button, or install Hamlib (free).\n\nOpen the Hamlib download page?	rigctld.exe (Hamlib) не е намерен. Задайте местоположението му с бутона „…“ или инсталирайте Hamlib (безплатно).\n\nДа се отвори ли страницата за изтегляне на Hamlib?
+Please choose the rig's COM port.	Изберете COM порта на трансивъра.
+Cannot start rigctld: 	rigctld не може да се стартира: 
+TX safety timeout (PTT button)	Предпазен таймер за TX (бутон PTT)
+Off	Изкл.
+PTT: connect the rig first	PTT: първо свържете трансивъра
+transmitting	предаване
+Receivers muted while transmitting:	Приемници без звук при предаване:
+Rig (Mute TRX)	Трансивър (Без звук TRX)
+Invalid frequency: type a value in kHz, e.g. 7074 or 14074.5	Невалидна честота: въведете стойност в kHz, напр. 7074 или 14074.5
+Remove this value (pick it in the list first)	Премахни тази стойност (първо я изберете от списъка)
+RIG 	РАДИО 
+Cannot start WebView2 (Edge):\n	WebView2 (Edge) не може да се стартира:\n
+Name or callsign given to WebSDRs that ask for one (KiwiSDR, websdr.org):	Име или позивна, давани на WebSDR, които ги искат (KiwiSDR, websdr.org):
+The callsign cannot be empty.	Името не може да бъде празно.
+A name already typed on a site is kept. To give no name: a non-breaking space (Alt+255).	Име, вече въведено в сайт, се запазва. За да не давате име: неразделен интервал (Alt+255).
+Invalid address: 	Невалиден адрес: 
+SDRLINK cable: no virtual audio cable found. Install VB-CABLE (free): "SDRLINK cable" button.	Кабел SDRLINK: не е намерен виртуален аудиокабел. Инсталирайте VB-CABLE (безплатно): бутон „Кабел SDRLINK“.
+Output receiving the WebSDR audio:	Изход, който получава звука от WebSDR:
+Name the other end of the cable "SDRLINK" (pick a virtual cable first)	Наименувай другия край на кабела „SDRLINK“ (първо изберете виртуален кабел)
+Download VB-CABLE (free, vb-audio.com)…	Изтегли VB-CABLE (безплатно, vb-audio.com)…
+permission denied	достъпът е отказан
+error	грешка
+SDRLINK cable	Кабел SDRLINK
+ (off) ▾	 (изкл.) ▾
+Mute TRX: connect the rig first	Без звук TRX: първо свържете трансивъра
+Rig volume not available with this rig or interface (OmniRig, HRD, FT-817/818…)	Силата на звука на трансивъра не е достъпна с този трансивър или интерфейс (OmniRig, HRD, FT-817/818…)
+Mutes ignored by ⇄ (stay muted, two at most):	Заглушавания, пренебрегвани от ⇄ (остават заглушени, най-много две):
+None	Няма
+HDSDR does not play through Windows sound (reception stopped, or audio through ASIO): SDRLink cannot mute it.	HDSDR не използва звука на Windows (приемането е спряно или звукът е през ASIO): SDRLink не може да го заглуши.
+ExpertSDR TCI port	TCI порт на ExpertSDR
+TCI server port (ExpertSDR, Options > TCI):	Порт на TCI сървъра (ExpertSDR, Options > TCI):
+Add memory	Добавяне на памет
+Resume the scan	Продължаване на сканирането
+Current "Scan setup" setting	Текуща настройка в „Настройка на сканирането“
+No scan while transmitting	Не може да се сканира по време на предаване
+Scan: set the start and end frequencies in "Scan setup"	Сканиране: задайте началната и крайната честота в „Настройка на сканирането“
+Scan: all frequencies are in skipped ranges ("Scan setup")	Сканиране: всички честоти са в пропуснати обхвати („Настройка на сканирането“)
+Scan: check memories in "Scan setup"	Сканиране: отметнете памети в „Настройка на сканирането“
+frequencies not set	честотите не са зададени
+all frequencies are in skipped ranges	всички честоти са в пропуснати обхвати
+no memory checked	няма отметнати памети
+Scan stopped	Сканирането е спряно
+■ Stop scan	■ Спиране на сканирането
+Rig sound card, recorded when Mute WebSDR, Mute ExpertSDR and Mute HDSDR are on:	Звукова карта на радиостанцията, записвана при включени Mute WebSDR, Mute ExpertSDR и Mute HDSDR:
+None (always the speakers)	Няма (винаги високоговорителите)
+REC button width	Ширина на бутона REC
+Narrow	Тесен
+Wide	Широк
+REC button colour	Цвят на бутона REC
+Navy blue (default)	Тъмносин (по подразбиране)
+Navy blue	Тъмносин
+Blue	Син
+Sky blue	Небесносин
+Teal	Синьозелен
+Green	Зелен
+Red	Червен
+Burgundy	Бордо
+Purple	Лилав
+Pink	Розов
+Brown	Кафяв
+Grey	Сив
+Black	Черен
+Yellow	Жълт
+Orange	Оранжев
+White	Бял
+Default	По подразбиране
+Other colour…	Друг цвят…
+REC: recording the speakers	REC: запис на високоговорителите
+Empty recording: nothing to save	Празен запис: няма нищо за запазване
+Recording deleted	Записът е изтрит
+The file could not be written: 	Файлът не можа да бъде записан: 
+Stop recording and save the sound	Спиране на записа и запазване на звука
+Record the sound heard in the speakers (right-click: rig sound card, colour)	Запис на звука от високоговорителите (десен бутон: звукова карта на радиостанцията, цвят)
+(no memory used yet)	(няма използвани памети)
+Memories…	Памети…
+Clear this list	Изчистване на списъка
+Text size	Размер на текста
+Window text size (100% = original size):	Размер на текста на прозореца (100 % = първоначален размер):
+(no message)	(няма съобщения)
+SDRLink: update available	SDRLink: налична е актуализация
+SDRLink: updates	SDRLink: актуализации
+Could not reach GitHub to check for updates.	Няма връзка с GitHub за проверка за актуализации.
+You are using the latest version of SDRLink.	Използвате най-новата версия на SDRLink.
+Latest published version: unknown	Последна публикувана версия: неизвестна
+All versions (the latest one is marked “Latest”):	Всички версии (последната е отбелязана с „Latest“):
+To stop these notices, untick “Check for updates”.	За да не получавате тези известия, махнете отметката „Проверка за актуализации“.
+Later	По-късно
+Open the update page	Отвори страницата на актуализацията
+Last {0} memories used	Последните {0} използвани памети
+ExpertSDR TCI port: {0}…	TCI порт на ExpertSDR: {0}…
+⚠ Update V{0} available: click to download it	⚠ Налична е актуализация V{0}: щракнете, за да я изтеглите
+Settings exported to "{0}"	Настройките са експортирани в „{0}“
+Transmission stopped automatically after {0} (safety timeout, right-click PTT to change it)	Предаването е спряно автоматично след {0} (предпазен таймер; десен клик върху PTT за промяна)
+Remove "{0}" from the list	Премахни „{0}“ от списъка
+Remove all ({0} values)	Премахни всички (стойности: {0})
+Remove all {0} frequencies from the list?	Да се премахнат ли всички честоти от списъка ({0})?
+"{0}" does not look like a virtual cable: the WebSDR audio will be played there all the time (and transmitted, if it is a radio's transmit sound card).\n\nUse this output anyway?	„{0}“ не прилича на виртуален кабел: звукът от WebSDR ще се възпроизвежда там постоянно (и ще се излъчва, ако това е звуковата карта за предаване на трансивър).\n\nДа се използва ли все пак този изход?
+Name the other end of the cable "SDRLINK" ("{0}")…	Наименувай другия край на кабела „SDRLINK“ („{0}“)…
+This cable was already renamed "{0}": it may already be used by other software (VoiceMeeter…). Renaming it "{1}" means selecting it again in that software.\n\nContinue?	Този кабел вече е преименуван на „{0}“: възможно е да се използва от друг софтуер (VoiceMeeter…). Ако го преименувате на „{1}“, ще трябва да го изберете отново в този софтуер.\n\nПродължаване?
+The recording device "{0}" will be renamed "{1}".\n\nIt will show under this name in the audio inputs of WSJT-X, JTDX, fldigi… (restart them). Windows may ask for administrator permission.\n\nContinue?	Записващото устройство „{0}“ ще бъде преименувано на „{1}“.\n\nТо ще се показва с това име в аудиовходовете на WSJT-X, JTDX, fldigi… (рестартирайте ги). Windows може да поиска администраторско разрешение.\n\nПродължаване?
+Done: the audio input is now called "{0}". Restart WSJT-X to see it.	Готово: аудиовходът вече се казва „{0}“. Рестартирайте WSJT-X, за да го видите.
+Renaming failed ({0}).\n\nBy hand: Sound control panel › Recording tab › "{1}" › Properties › name.	Преименуването не успя ({0}).\n\nРъчно: контролен панел Звук › раздел Записване › „{1}“ › Свойства › име.
+SDRLINK cable: WebSDR audio sent to "{0}"	Кабел SDRLINK: звукът от WebSDR се изпраща към „{0}“
+SDRLINK cable: "{0}": {1}	Кабел SDRLINK: „{0}“: {1}
+ExpertSDR is running but does not answer on TCI port {0}: right-click "WebSDR volume" to change the port.	ExpertSDR работи, но не отговаря на TCI порт {0}: щракнете с десния бутон върху „Сила на звука WebSDR“, за да смените порта.
+SDRLink cannot mute ExpertSDR: ExpertSDR does not play through Windows sound (audio comes out of the radio or through ASIO), and its TCI server does not answer on port {0}.\n\nIn ExpertSDR, enable the TCI server (Options > TCI). If its port is not {0}, right-click Mute ExpertSDR to set it.	SDRLink не може да спре звука на ExpertSDR: ExpertSDR не възпроизвежда звука през Windows (звукът излиза от радиостанцията или през ASIO), а неговият TCI сървър не отговаря на порт {0}.\n\nВ ExpertSDR включете TCI сървъра (Options > TCI). Ако портът му не е {0}, задайте го с десен бутон върху „Без звук ExpertSDR“.
+"{0}" added to "{1}".	„{0}“ е добавен в „{1}“.
+This page is not in "{0}".	Тази страница не е в „{0}“.
+Remove "{0}" from "{1}"?	Да се премахне ли „{0}“ от „{1}“?
+Unexpected error, written to the log: {0}	Неочаквана грешка, записана в дневника: {0}
+Memory "{0}" added to "{1}".	Паметта „{0}“ е добавена към „{1}“.
+Memory "{0}": {1} kHz	Памет „{0}“: {1} kHz
+at {0} kHz	от {0} kHz
+from the start ({0} kHz): current frequency out of range	от началото ({0} kHz): текущата честота е извън обхвата
+at memory {0}	от паметта {0}
+from the start ({0}): current frequency not in the memories	от началото ({0}): текущата честота не е в паметите
+click in the page, stopped on {0} kHz	клик в страницата, спряно на {0} kHz
+Scan stopped: {0}	Сканирането е спряно: {0}
+Scan: {0}	Сканиране: {0}
+Cannot record: {0}	Записът е невъзможен: {0}
+Rig sound card "{0}" not available ({1}): recording the speakers	Звуковата карта на радиостанцията „{0}“ не е налична ({1}): запис на високоговорителите
+Recording the sound of "{0}" (click REC to stop)	Записва се звукът от „{0}“ (щракнете REC за спиране)
+{0} (not connected)	{0} (не е свързана)
+REC: "{0}" will be recorded when only the rig is heard	REC: „{0}“ ще се записва, когато се слуша само радиостанцията
+Writing "{0}": {1}%	Записване на „{0}“: {1}%
+Recording saved: "{0}"	Записът е запазен: „{0}“
+Last {0} messages (click: hide or show this kind of message again, ✓ = hidden)	Последните {0} съобщения (щракване: скриване или показване на този вид съобщение, ✓ = скрито)
+Show all hidden messages again ({0})	Показване отново на всички скрити съобщения ({0})
+A new version of SDRLink is available: V{0}	Налична е нова версия на SDRLink: V{0}
+Version in use: V{0}	Използвана версия: V{0}
+Latest published version: V{0}	Последна публикувана версия: V{0}
+Version {0} page (download, what's new):	Страница на версия {0} (изтегляне, новости):
+Interface:	Интерфейс:
+Brand:	Марка:
+Model:	Модел:
+Port:	Порт:
+Baud rate:	Скорост:
+Stop bits:	Стоп битове:
+CI-V address (hex):	CI-V адрес (hex):
+OmniRig rig:	OmniRig трансивър:
+Host:	Хост:
+TX detection (HRD):	Откриване на TX (HRD):
+Hamlib model no.:	№ на модел Hamlib:
+Language:	Език:
+Sync:	Синхр.:
+WebSDR offset (Hz):	Отместване WebSDR (Hz):
+restore after (ms):	възстанови след (мс):
+kHz:	kHz:
+Step:	Стъпка:
+WebSDR:	WebSDR:
+WebSDR volume:	Сила на звука WebSDR:
+TRX volume:	Звук TRX:
+ExpertSDR volume:	Сила на звука ExpertSDR:
+HDSDR volume:	Сила на звука HDSDR:
+Open log	Отвори дневника
+Text size…	Размер на текста…
+Import/Export ▾	Импорт/Експорт ▾
+…	…
+Download Hamlib…	Изтегли Hamlib…
+SDRLINK cable ▾	Кабел SDRLINK ▾
+Scan setup	Настройка на сканирането
+▶ Scan	▶ Сканиране
+QSY	QSY
+Save	Запис
+Memories	Памети
+▾	▾
+Go	Отиди
+◀ Back	◀ Назад
+Reload	Презареди
+★ Add to favorites	★ Добави в предпочитани
+Remove from favorites	Махни от предпочитани
+Manage favorites…	Управление на предпочитани…
+Find WebSDRs…	Търсене на WebSDR…
+Mute WebSDR	Без звук WebSDR
+Mute TRX	Без звук TRX
+⇄	⇄
+Mute ExpertSDR	Без звук ExpertSDR
+Mute HDSDR	Без звук HDSDR
+Auto-connect at startup	Автосвързване при старт
+Dark mode	Тъмен режим
+Check for updates	Проверка за актуализации
+RTS	RTS
+DTR	DTR
+Start rigctld:	Старт rigctld:
+Sync mode	Синхр. на режима
+Mute WebSDR while transmitting	Без звук WebSDR при предаване
+Auto notch (DNF)	Авто notch (DNF)
+Reduced view	Намален изглед
+Mini view	Мини изглед
+Always on top	Винаги отгоре
+PTT view	PTT изглед
+COM port (direct CAT)	COM порт (директен CAT)
+OmniRig	OmniRig
+TCI	TCI
+Ham Radio Deluxe	Ham Radio Deluxe
+Hamlib (rigctld)	Hamlib (rigctld)
+MOX/TX/PTT buttons	Бутони MOX/TX/PTT
+MOX/VOX/TX/PTT buttons	Бутони MOX/VOX/TX/PTT
+Both ways	Двупосочно
+Rig → WebSDR	TRX → WebSDR
+WebSDR → Rig	WebSDR → TRX
+100 Hz	100 Hz
+250 Hz	250 Hz
+500 Hz	500 Hz
+1 kHz	1 kHz
+2.5 kHz	2,5 kHz
+5 kHz	5 kHz
+10 kHz	10 kHz
+Frequency (kHz):	Честота (kHz):
+Mode:	Режим:
+(mode unchanged)	(режимът не се променя)
+Edit…	Редактиране…
+Frequency (kHz)	Честота (kHz)
+Mode	Режим
+Select a memory first.	Първо изберете памет.
+Edit memory	Редактиране на паметта
+{0} memory(ies). Click a memory to go there.	{0} памет(и). Щракнете върху памет, за да отидете на нея.
+Tuned to "{0}" ({1} kHz).	Настроено на „{0}“ ({1} kHz).
+Remove the memory "{0}"?	Да се премахне ли паметта „{0}“?
+Delete the list "{0}" and its {1} memory(ies)?	Да се изтрие ли списъкът „{0}“ и неговите {1} памети?
+OmniRig is not installed (OmniRig.OmniRigX not found).	OmniRig не е инсталиран (OmniRig.OmniRigX не е намерен).
+Dark mode colour	Цвят на тъмния режим
+Light mode colour	Цвят на светлия режим
+SDRLink needs Microsoft .NET Framework 4.6.2 or later (4.8 recommended).\nIt is not installed on this PC.\n\nDownload and install .NET Framework 4.8 now?\n(a restart may be required, then start SDRLink again)	SDRLink изисква Microsoft .NET Framework 4.6.2 или по-нова версия (препоръчва се 4.8).\nТой не е инсталиран на този компютър.\n\nДа се изтегли и инсталира ли .NET Framework 4.8 сега?\n(може да е необходимо рестартиране, след което стартирайте SDRLink отново)
+SDRLink - missing component	SDRLink - липсващ компонент
+SDRLink needs the Microsoft Edge WebView2 Runtime to display WebSDRs.\nIt is not installed on this PC.\n\nDownload and install WebView2 now? (free, about 2 MB)	SDRLink изисква Microsoft Edge WebView2 Runtime, за да показва WebSDR.\nТой не е инсталиран на този компютър.\n\nДа се изтегли и инсталира ли WebView2 сега? (безплатно, около 2 MB)
+Download or installation failed:\n	Изтеглянето или инсталирането не успя:\n
+\n\nThe official download page will open:\n	\n\nЩе се отвори официалната страница за изтегляне:\n
+the audio output does not answer	аудиоизходът не отговаря
+recording too long for the WAV format (4 GB at most)	записът е твърде дълъг за формат WAV (най-много 4 GB)
+Save the recording	Запазване на записа
+Folder:	Папка:
+Format:	Формат:
+Browse…	Преглед…
+Save file	Запазване
+Delete	Изтриване
+Delete this recording without saving it?	Да се изтрие ли този запис, без да се запази?
+compressed, plays everywhere	компресиран, възпроизвежда се навсякъде
+lossless, large file	без загуби, голям файл
+lossless, compressed	без загуби, компресиран
+Folder where the recording is saved	Папка за запазване на записа
+Enter a name for the file.	Въведете име на файла.
+Cannot create the folder: 	Папката не може да бъде създадена: 
+unsupported audio format ({0} bits, {1} Hz)	неподдържан аудиоформат ({0} бита, {1} Hz)
+Windows MP3 encoder not available (0x{0:X8}): choose WAV or FLAC	MP3 кодерът на Windows не е наличен (0x{0:X8}): изберете WAV или FLAC
+Recording length: {0}	Продължителност на записа: {0}
+"{0}" already exists. Replace it?	„{0}“ вече съществува. Да се замени ли?
+Full reset (all settings, memories and colours are lost)	Пълно нулиране (губят се всички настройки, памети и цветове)
+SDRLink goes back to how it was when first installed: starting WebSDR favorites, no memory, no scan, original colours, browser data deleted.	SDRLink става както при първата си инсталация: начални любими WebSDR, без памети, без сканиране, първоначални цветове, изтрити данни на браузъра.
+Partial reset:	Частично нулиране:
+Colours (buttons, REC, palette)	Цветове (бутони, REC, палитра)
+WebSDR (favorites and favorite lists, back to the starting ones)	WebSDR (любими и списъци с любими, върнати към началните)
+Configuration (rig, interface, sync, audio, display, language, name…)	Конфигурация (радиостанция, интерфейс, синхронизация, звук, изглед, език, име…)
+Built-in browser data (cache, cookies, settings kept by the WebSDR sites)	Данни на вградения браузър (кеш, бисквитки, настройки, пазени от сайтовете WebSDR)
+Worth trying if the WebSDR pages no longer show (empty window, as if there were no Internet).	Опитайте, ако страниците на WebSDR вече не се показват (празен прозорец, сякаш няма интернет).
+Reset	Нулиране
+SDRLink will then restart. The current settings are kept in {0} (Import/Export can load them back). SDRLink updates never reset anything.	След това SDRLink ще се рестартира. Текущите настройки се пазят в {0} (Импорт/Експорт може да ги зареди отново). Обновяванията на SDRLink никога не нулират нищо.
+Connecting...	Свързване...
+Connected, waiting for the rig...	Свързан, изчакване на трансивъра...
+Rig online	Трансивърът е на линия
+The rig does not answer (check port, baud rate, CI-V address, CAT menu)	Трансивърът не отговаря (проверете порта, скоростта, CI-V адреса, менюто CAT)
+Error: 	Грешка: 
+Profile:	Профил:
+Rename	Преименувай
+Scan type:	Вид сканиране:
+Frequencies	Честоти
+Start (kHz):	Начало (kHz):
+End (kHz):	Край (kHz):
+Time on each frequency:	Време на всяка честота:
+Skipped ranges (from … to … kHz):	Пропуснати обхвати (от … до … kHz):
++ Skipped range	+ Пропуснат обхват
+Memories to scan:	Памети за сканиране:
+Time on each memory:	Време на всяка памет:
+(no memory: Memories button)	(няма памети: бутон Памети)
+Start scan	Старт на сканирането
+from	от
+to	до
+First type a profile name in the "Profile" box.	Първо въведете име на профил в полето „Профил“.
+First choose a profile in the list, then type its new name in the box and click Rename.	Първо изберете профил от списъка, след това въведете новото му име в полето и щракнете Преименувай.
+Choose in the list the profile to delete.	Изберете от списъка профила за изтриване.
+Enter different start and end frequencies, in kHz (e.g. 7000 and 7200).	Въведете различни начална и крайна честота в kHz (напр. 7000 и 7200).
+All frequencies from start to end are in skipped ranges.	Всички честоти от началото до края са в пропуснати обхвати.
+Check at least one memory to scan.	Отметнете поне една памет за сканиране.
+memories: {0}, {1}	памети: {0}, {1}
+skipped ranges: {0}	пропуснати обхвати: {0}
+{0} s	{0} s
+{0} min	{0} min
+Replace the profile "{0}" with the settings shown?	Да се замени ли профилът „{0}“ с показаните настройки?
+{0} profiles at most: delete one first.	Най-много {0} профила: първо изтрийте един.
+The profile "{0}" already exists.	Профилът „{0}“ вече съществува.
+Delete the profile "{0}"?	Да се изтрие ли профилът „{0}“?
+Skipped range no. {0}: enter two frequencies in kHz (e.g. 7097 and 7103).	Пропуснат обхват № {0}: въведете две честоти в kHz (напр. 7097 и 7103).
+No TCI server at 	Няма TCI сървър на 
+TCI connection lost	Връзката с TCI е изгубена
+unavailable	недостъпно
+unexpected format	неочакван формат
+Find WebSDRs (France and neighbouring countries)	Търсене на WebSDR (Франция и съседни страни)
+All	Всички
+Max distance from the centre of France (km):	Макс. разстояние от центъра на Франция (km):
+Filter:	Филтър:
+Type:	Тип:
+Location	Място
+Country	Държава
+Users	Потреб.
+Add checked to favorites	Добави отметнатите в предпочитани
+Refresh	Обнови
+Searching directories (websdr.org, KiwiSDR, ReceiverBook)…	Търсене в каталозите (websdr.org, KiwiSDR, ReceiverBook)…
+Please select a receiver in the list first.	Първо изберете приемник от списъка.
+Please check the receivers to add first.	Първо отметнете приемниците за добавяне.
+Add to favorites	Добавяне в предпочитани
+{0} receiver(s) shown, {1} checked, {2} already in favorites hidden   —   sources: 	Показани приемници: {0}, отметнати: {1}, скрити (вече в предпочитани) – {2}   —   източници: 
+{0} favorite(s) added to "{1}". You can rename them in "Manage favorites…".	Добавени записи в „{1}“: {0}. Можете да ги преименувате в „Управление на предпочитани…“.
+Profile name	Име на профила
+Noise reducer (DNR)	Намаляване на шума (DNR)
+Check at startup	Проверка при стартиране
+Name or callsign for WebSDRs	Име или позивна за WebSDR
+Import: this file does not contain SDRLink or PhoneSDRLink settings	Импортиране: този файл не съдържа настройки на SDRLink или PhoneSDRLink
+Configuration (display, language, name…)	Конфигурация (екран, език, име…)
+Favorites, memories and scan profiles already in the app:	Любими, памети и профили за сканиране, които вече са в приложението:
+Full reset (all settings, favorites and memories are lost)	Пълно нулиране (всички настройки, любими и памети ще бъдат загубени)
+Full reset: all settings, favorites, memories and scans will be lost.	Пълно нулиране: всички настройки, любими, памети и сканирания ще бъдат загубени.
+⚠ Warning	⚠ Внимание
+Continue?	Продължаване?
+WebSDR address	Адрес на WebSDR
+Check a single favorite.	Отметнете само един любим.
+Tick to add to favorites; long-press a receiver to listen to it.	Отметнете за добавяне към любимите; задръжте приемник, за да го чуете.
+◀ swipe: − frequency | + frequency ▶	◀ плъзнете: − честота | + честота ▶
+🔇 Muted	🔇 Заглушено
+The page crashed: reloading	Страницата се срина: презареждане
+Phone call: WebSDR sound muted	Телефонно обаждане: звукът на WebSDR е заглушен
+PhoneSDRLink: updates	PhoneSDRLink: актуализации
+You are using the latest version.	Използвате най-новата версия.
+Sort by:	Подреди по:
+🔒 Locked: press Lock to change	🔒 Заключено: натиснете Заключване за промяна
+Mute	Заглуши
+INIT: restarting the WebSDR	INIT: WebSDR се рестартира
+Lock	Заключване
+This page cannot be displayed in this app	Тази страница не може да се покаже в това приложение
+Keep the screen on	Без изключване на екрана
+Spectrum zoom (1 kHz per mm)	Увеличение на спектъра (1 kHz на mm)
+Cannot record: no audio	Записът е невъзможен: няма звук
+Cannot record: 	Записът е невъзможен:
+The recordings are in Music/PhoneSDRLink	Записите са в Музика/PhoneSDRLink
+Listening to "{0}"	Слушате „{0}“
+{0} minutes	{0} минути
+Cancel the timer	Отмяна на таймера
+Other duration (minutes)…	Друга продължителност (минути)…
+Cut the sound and close the application in:	Заглушаване и затваряне на приложението след:
+Duration in minutes	Продължителност в минути
+Invalid duration (1 to 1440 minutes).	Невалидна продължителност (от 1 до 1440 минути).
+At the same time as the sound ({0} min)	Едновременно със заглушаването ({0} мин)
+{0} min (after the sound is cut)	{0} мин (след заглушаване)
+The recording in progress stops in:	Текущият запис спира след:
+Stop the recording in (minutes)	Спиране на записа след (минути)
+The sound will be cut and the application closed in {0} min	Звукът ще бъде заглушен и приложението затворено след {0} мин
+(recording stopped in {0} min)	(записът спира след {0} мин)
+Timer cancelled	Таймерът е отменен
+Sound cut; the application will close when the recording ends	Звукът е заглушен; приложението ще се затвори при края на записа
+Cannot set the bandwidth: no active WebSDR	Не може да се зададе честотната лента: няма активен WebSDR
+WebSDR default filter	Филтър по подразбиране на WebSDR
+Other value (kHz)…	Друга стойност (kHz)…
+Signal bandwidth:	Ширина на сигнала:
+Bandwidth in kHz (0.3 to 12)	Ширина на лентата в kHz (0,3 до 12)
+Invalid value (0.3 to 12 kHz).	Невалидна стойност (0,3 до 12 kHz).
+Bandwidth: WebSDR default filter	Ширина: филтър по подразбиране на WebSDR
+Bandwidth: {0}	Ширина: {0}
+The recording continues on the new WebSDR	Записът продължава на новия WebSDR
+Check for updates at startup	Проверка за актуализации при стартиране
+PhoneSDRLink V{0} is available (you are using V{1}).	PhoneSDRLink V{0} е налична (използвате V{1}).
+Update available	Има налична актуализация
+Download and install now? Android will ask for confirmation.	Да се изтегли и инсталира ли сега? Android ще поиска потвърждение.
+Install	Инсталиране
+Open the download page?	Да се отвори ли страницата за изтегляне?
+Downloading the update…	Изтегляне на актуализацията…
+Update failed: opening the download page	Неуспешна актуализация: отваря се страницата за изтегляне
+Update installation cancelled or failed	Инсталирането на актуализацията е отказано или неуспешно
+Search the list…	Търсене в списъка…
+Bandwidth in kHz (0.1 to 15)	Широчина на лентата в kHz (0,1 до 15)
+Invalid value (0.1 to 15 kHz).	Невалидна стойност (0,1 до 15 kHz).
+Automatic WebSDR reset	Автоматично рестартиране на WebSDR
+Reloads the WebSDR if the sound has been lost for 30 s (unless volume is zero or muted).	Презарежда WebSDR, ако звукът е изчезнал за 30 s (освен при нулева сила на звука или заглушаване).
+No sound for 30 s: the WebSDR is reloaded.	Няма звук от 30 s: WebSDR се презарежда.
+Main screen colours:	Цветове на главния екран:
+Button background	Фон на бутоните
+Button text	Текст на бутоните
+Frequency text	Текст на честотата
+Frequency background	Фон на честотата
+Tuning bar foreground	Преден план на лентата
+Tuning bar background	Фон на лентата
+Default colours	Цветове по подразбиране
+Choose a colour	Изберете цвят
+Same colour as its counterpart (text would vanish): pick another one	Същият цвят като съседния (текстът ще изчезне): изберете друг
+Colours	Цветове
+Colours…	Цветове…
+General background	Общ фон
+Custom colour (RGB)	Свой цвят (RGB)
+G	G
+Headset button: stop the scan	Бутон на слушалките: спиране на сканирането
+Pressing the earphone or headset button stops the scan; pressing again resumes it.	Натискането на бутона на слушалките спира сканирането; ново натискане го възобновява.
+headset button	бутон на слушалките
+Back one step: {0}	Назад с една стъпка: {0}
+Headset buttons (stop / start the scan)	Бутони на слушалките (спиране / старт на сканирането)
+Earphone or headset button: stops the scan, then starts it again; a double press while it is stopped goes back one step. Unticked: the headset buttons are ignored.	Бутон на слушалките: спира сканирането, после го стартира отново; двойно натискане при спряно сканиране връща една стъпка назад. Без отметка: бутоните на слушалките се игнорират.
+Quit the app	Изход от приложението
+Quit PhoneSDRLink? The sound and the scan stop.	Изход от PhoneSDRLink? Звукът и сканирането спират.
+Quit	Изход
+FT8 / FreeDV decoder…	Декодер FT8 / FreeDV…
+Decoder	Декодер
+Analyses the WebSDR sound continuously, even when muted. FT8: USB or DATA mode, on an FT8 frequency (7.074, 14.074 MHz…); the phone clock must be accurate. FreeDV RADE: USB mode, on a RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	Звукът на WebSDR се анализира непрекъснато, дори когато е заглушен. FT8: режим USB или DATA, на честота FT8 (7.074, 14.074 MHz…); часовникът на телефона трябва да е точен. FreeDV RADE: режим USB, на RADE сигнал (14.236 MHz…); декодираната реч замества звука на WebSDR.
+UTC time · DT (s) · audio frequency (Hz) · message	UTC време · DT (s) · звукова честота (Hz) · съобщение
+Starting…	Стартиране…
+FT8: listening	FT8: слушане
+Decoder not available on this phone	Декодерът не е наличен на този телефон
+Decoder stopped	Декодерът е спрян
+No sound to decode in this page	Няма звук за декодиране в тази страница
+FreeDV RADE needs a 64-bit phone	FreeDV RADE изисква 64-битов телефон
+in sync (SNR {0} dB)	синхронизиран (SNR {0} dB)
+signal lost	сигналът е изгубен
+in sync	синхронизиран
+offset	отклонение
+searching for the signal…	търсене на сигнал…
+FT8: {0} slots, {1} messages, delay {2} s	FT8: {0} цикъла, {1} съобщения, закъснение {2} s
+Stop	Стоп
+FT8 / FT4 / CW / RTTY / FreeDV decoder…	Декодер FT8 / FT4 / CW / RTTY / FreeDV…
+Decoder colours (the two FT8 / FT4 periods):	Цветове на декодера (двата периода FT8 / FT4):
+Decoder: period 1	Декодер: период 1
+Decoder: period 2	Декодер: период 2
+The WebSDR sound is analysed continuously, even when muted. FT8 / FT4: USB or DATA mode, on an FT8 or FT4 frequency (7.074 / 7.0475, 14.074 / 14.080 MHz…); the phone clock must be accurate. CW: CW or USB mode, on a CW signal. RTTY: USB or LSB mode (at least 500 Hz bandwidth), on an RTTY signal (14.080 to 14.099 MHz…). FreeDV RADE: USB mode, on a RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	Звукът на WebSDR се анализира непрекъснато, дори когато е заглушен. FT8 / FT4: режим USB или DATA, на честота FT8 или FT4 (7.074 / 7.0475, 14.074 / 14.080 MHz…); часовникът на телефона трябва да е точен. CW: режим CW или USB, на CW сигнал. RTTY: режим USB или LSB (поне 500 Hz лента), на RTTY сигнал (14.080 до 14.099 MHz…). FreeDV RADE: режим USB, на RADE сигнал (14.236 MHz…); декодираната реч замества звука на WebSDR.
+UTC time · DT (s) · audio frequency (Hz) · message (FT8, FT4); UTC time · text (CW, RTTY)	UTC време · DT (s) · звукова честота (Hz) · съобщение (FT8, FT4); UTC време · текст (CW, RTTY)
+Show the latest messages on the main screen	Показване на последните съобщения на главния екран
+{3}: {0} slots, {1} messages, delay {2} s	{3}: {0} цикъла, {1} съобщения, закъснение {2} s
+listening	слуша
+reversed	обърнат
+Settings (SET)…	Настройки (SET)…
+CW settings (applied immediately):	Настройки на CW (прилагат се веднага):
+Automatic tone	Автоматичен тон
+Automatic speed	Автоматична скорост
+Tone: {0} Hz	Тон: {0} Hz
+Filter: {0} Hz	Филтър: {0} Hz
+Speed: {0} WPM	Скорост: {0} WPM
+Detection threshold: {0} %	Праг на откриване: {0} %
+Squelch (signal / noise): ×{0}	Squelch (сигнал / шум): ×{0}
+Letter gap: {0} dots	Пауза между букви: {0} точки
+Word gap: {0} dots	Пауза между думи: {0} точки
+Default values	Стойности по подразбиране
+Filter follows the speed	Филтър според скоростта
+Drift tracking (AFC)	Проследяване на отклонението (AFC)
+AGC (fading): {0}	AGC (затихване): {0}
+slow	бавен
+medium	среден
+fast	бърз
+RTTY settings (applied immediately):	Настройки на RTTY (прилагат се веднага):
+Speed (baud rate)	Скорост (бод)
+Shift between the two tones	Отстояние между двата тона
+Polarity	Полярност
+Automatic	Автоматично
+Normal (mark = low tone)	Нормална (mark = нисък тон)
+Reversed	Обърната
+Automatic frequency	Автоматична честота
+Low tone: {0} Hz	Нисък тон: {0} Hz
+A space returns to letters (UOS)	Интервалът връща към букви (UOS)
+Normal listening all the time; as soon as FreeDV RADE frames are decoded, the sound switches to the decoded speech. Suspended while another decoder is active, resumed as soon as it stops.	Постоянно нормално слушане; щом се декодират кадри FreeDV RADE, звукът преминава към декодираната реч. Спира, докато друг декодер е активен, и се възобновява щом той спре.
+Audio frequency: {0} Hz	Звукова честота: {0} Hz
+Automatic frequency (strongest signal)	Автоматична честота (най-силен сигнал)
+Bottom of the screen	Долната част на екрана
+Cut the sound in:	Заглушаване след:
+FT8 / FT4 / CW / RTTY / PSK31 / SSTV / FreeDV decoder…	FT8 / FT4 / CW / RTTY / PSK31 / SSTV / FreeDV декодер…
+Folder: Android/data/fr.f5pbg.phonesdrlink/files/Pictures/SSTV	Папка: Android/data/fr.f5pbg.phonesdrlink/files/Pictures/SSTV
+No application can open the folder: look in Pictures › PhoneSDRLink	Никое приложение не може да отвори папката: потърсете в Pictures › PhoneSDRLink
+Open the folder of saved pictures	Отвори папката със запазените изображения
+PSK31 settings (applied immediately):	Настройки на PSK31 (прилагат се веднага):
+SSTV image saved: 	SSTV изображение запазено:
+Save the pictures automatically (Pictures › PhoneSDRLink)	Автоматично запазване на изображенията (Pictures › PhoneSDRLink)
+Speed	Скорост
+Squelch (phase coherence): {0} %	Шумоподтискане (фазова кохерентност): {0} %
+The recording in progress stops and the application closes in:	Текущият запис спира и приложението се затваря след:
+The sound will be cut in {0} min; the recording will stop and the application close in {1} min	Звукът ще бъде заглушен след {0} мин; записът ще спре и приложението ще се затвори след {1} мин
+Top of the screen	Горната част на екрана
+Tuning bar	Лента за настройка
+UTC time · DT (s) · audio frequency (Hz) · message (FT8, FT4); UTC time · text (CW, RTTY, PSK31); UTC time · picture mode (SSTV)	UTC време · DT (s) · звукова честота (Hz) · съобщение (FT8, FT4); UTC време · текст (CW, RTTY, PSK31); UTC време · режим на изображение (SSTV)
+could not save	неуспешно запазване
+image complete	изображението е пълно
+image saved: 	изображение запазено:
+listening at %.0f Hz	слушане на %.0f Hz
+searching for a signal…	търсене на сигнал…
+signal at %.0f Hz	сигнал на %.0f Hz
+too short, not saved	твърде кратко, не е запазено
+unsupported mode (VIS %d)	неподдържан режим (VIS %d)
+The WebSDR sound is analysed continuously, even when muted. FT8 / FT4: USB or DATA mode, on an FT8 or FT4 frequency (7.074 / 7.0475, 14.074 / 14.080 MHz…); the phone clock must be accurate. CW: CW or USB mode, on a CW signal. RTTY: USB or LSB mode (at least 500 Hz bandwidth), on an RTTY signal (14.080 to 14.099 MHz…). PSK31: USB mode, on a PSK31 signal (14.070, 7.035, 3.580 MHz…), the audio frequency is found automatically. SSTV: USB mode (at least 2.4 kHz bandwidth), on an SSTV frequency (14.230, 7.033, 3.730 MHz…); the mode is recognised automatically, the picture is shown and saved when it ends. FreeDV RADE: USB mode, on a RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	Звукът от WebSDR се анализира непрекъснато, дори когато е заглушен. FT8 / FT4: режим USB или DATA, на честота за FT8 или FT4 (7,074 / 7,0475, 14,074 / 14,080 MHz…); часовникът на телефона трябва да е точен. CW: режим CW или USB, върху CW сигнал. RTTY: режим USB или LSB (ширина на лентата поне 500 Hz), върху RTTY сигнал (14,080 до 14,099 MHz…). PSK31: режим USB, върху PSK31 сигнал (14,070, 7,035, 3,580 MHz…), звуковата честота се намира автоматично. SSTV: режим USB (ширина на лентата поне 2,4 kHz), на честота за SSTV (14,230, 7,033, 3,730 MHz…); режимът се разпознава автоматично, изображението се показва и се запазва в края. FreeDV RADE: режим USB, върху RADE сигнал (14,236 MHz…); декодираната реч замества звука от WebSDR.
+CW or USB mode, on a CW signal. Settings (tone, filter, speed, thresholds…) under the text.	Режим CW или USB, на CW сигнал. Настройки (тон, филтър, скорост, прагове…) под текста.
+Received text (reception frame): it will appear here.	Приет текст (рамка за приемане): ще се появи тук.
+The WebSDR sound is analysed continuously, even when muted.	Звукът от WebSDR се анализира непрекъснато, дори когато е заглушен.
+USB mode (at least 2.4 kHz bandwidth), on an SSTV frequency (14.230, 7.033, 3.730 MHz…); the picture mode is recognised automatically, the picture builds up line by line and is saved when it ends.	Режим USB (честотна лента поне 2,4 kHz), на SSTV честота (14.230, 7.033, 3.730 MHz…); режимът на изображението се разпознава автоматично, изображението се изгражда ред по ред и се запазва в края.
+USB mode, on a FreeDV RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	Режим USB, на сигнал FreeDV RADE (14.236 MHz…); декодираната реч замества звука от WebSDR.
+USB mode, on a JT9 frequency (14.078, 7.078, 3.578 MHz…). 1-minute slots; the phone clock must be accurate.	Режим USB, на JT9 честота (14.078, 7.078, 3.578 MHz…). Времеви слотове от 1 минута; часовникът на телефона трябва да е точен.
+USB mode, on a PSK31 signal (14.070, 7.035, 3.580 MHz…); the audio frequency is found automatically (or set by hand). PSK63 possible.	Режим USB, на PSK31 сигнал (14.070, 7.035, 3.580 MHz…); звуковата честота се намира автоматично (или се задава ръчно). PSK63 е възможен.
+USB mode, on a WSPR frequency (14.0956, 7.0386, 10.1387 MHz…: carrier frequency + 1500 Hz). 2-minute slots; the phone clock must be accurate; first results at the end of the first slot.	Режим USB, на WSPR честота (14.0956, 7.0386, 10.1387 MHz…: честота на носещата + 1500 Hz). Времеви слотове от 2 минути; часовникът на телефона трябва да е точен; първите резултати в края на първия слот.
+USB or DATA mode, on an FT8 (7.074, 14.074 MHz…) or FT4 (7.0475, 14.080 MHz…) frequency. The phone clock must be accurate.	Режим USB или DATA, на FT8 (7.074, 14.074 MHz…) или FT4 (7.0475, 14.080 MHz…) честота. Часовникът на телефона трябва да е точен.
+USB or LSB mode (at least 500 Hz bandwidth), on an RTTY signal (14.080 to 14.099 MHz…). Settings under the text.	Режим USB или LSB (честотна лента поне 500 Hz), на RTTY сигнал (от 14.080 до 14.099 MHz…). Настройки под текста.
+UTC time · DT (s) · audio frequency (Hz) · message. The two periods (even and odd) are shown in two colours.	UTC време · DT (s) · звукова честота (Hz) · съобщение. Двата периода (четен и нечетен) са показани в два цвята.
+UTC time · SNR (dB) · DT (s) · audio frequency (Hz) · callsign, locator, power (dBm).	UTC време · SNR (dB) · DT (s) · звукова честота (Hz) · позивна, локатор, мощност (dBm).
+UTC time · SNR (dB) · DT (s) · audio frequency (Hz) · message.	UTC време · SNR (dB) · DT (s) · звукова честота (Hz) · съобщение.
+UTC time · picture mode.	UTC време · режим на изображението.
+UTC time · text.	UTC време · текст.
+FT8 / FT4 / WSPR / JT9 / CW / RTTY / PSK31 / SSTV / FreeDV decoder…	Декодер FT8 / FT4 / WSPR / JT9 / CW / RTTY / PSK31 / SSTV / FreeDV…
+(original position)	(първоначална позиция)
+Asks the WebSDR for a larger audio output buffer: more latency, in the hope of removing small dropouts. The WebSDR is reloaded when the value is changed.	Иска от WebSDR по-голям буфер за аудио изхода: по-голямо закъснение, с надеждата да се премахнат малките прекъсвания на звука. WebSDR се презарежда при промяна на стойността.
+Audio buffer: {0} ms; reloading the WebSDR	Аудио буфер: {0} ms; презареждане на WebSDR
+Bottom left	Долу вляво
+Bottom right	Долу вдясно
+Copy "{0}" to ▸	Копиране на "{0}" в ▸
+Digital modes	Цифрови режими
+Extra audio buffer (test)	Допълнителен аудио буфер (тест)
+IARU Region 1 (Europe, Africa)	IARU Регион 1 (Европа, Африка)
+IARU Region 2 (Americas)	IARU Регион 2 (Америка)
+IARU Region 3 (Asia-Pacific)	IARU Регион 3 (Азия и Тихоокеански регион)
+INIT + − buttons	Бутони INIT + −
+None (original setting)	Няма (първоначална настройка)
+Top left	Горе вляво
+Top right	Горе вдясно
+Usual {0} frequencies, {1}: they follow the decoder mode. Click to go there (long press: copy to a list).	Обичайни честоти {0}, {1}: следват режима на декодера. Щракнете, за да отидете там (дълго натискане: копиране в списък).
+horizontal	хоризонтално
+vertical	вертикално
+Active digital mode (frequency box)	Активен цифров режим (поле на честотата)
+Detection threshold (applied immediately):	Праг на откриване (прилага се веднага):
+normal (original)	нормален (оригинален)
+slightly more sensitive	малко по-чувствителен
+sensitive	чувствителен
+very sensitive	много чувствителен
+maximum (risk of false detections)	максимален (риск от фалшиви засичания)
+Weak-signal sensitivity: {0}	Чувствителност към слаби сигнали: {0}
+The higher the value, the more the start code, the sync pulses and the lines are accepted with little signal.	Колкото по-висока е стойността, толкова по-лесно се приемат стартовият код, синхронизиращите импулси и редовете при слаб сигнал.
+— signal found again, line	— сигналът е намерен отново, ред
+— start missing, picked up in progress	— липсва начало, поето в движение
+Sensitivity	Чувствителност
+Data loss	Загуба на данни
+Sensitivity (1 to 10): the higher the number, the weaker the signals the decoder accepts (start code, sync pulses, lines), at the risk of a few false detections. Data loss (1 to 10): how long the decoder keeps going with a picture when the signal disappears (3 s at 1, 12 s at 4, 120 s at 10); if the signal comes back in that time, the picture resumes at the right line and the lost lines stay grey; after that time the picture is saved as it is and the decoder listens again (it then finds the mode by itself).	Чувствителност (от 1 до 10): колкото по-голямо е числото, толкова по-слаби сигнали приема декодерът (стартов код, синхроимпулси, редове), с риск от няколко грешни откривания. Загуба на данни (от 1 до 10): колко дълго декодерът продължава с изображението, когато сигналът изчезне (3 s при 1, 12 s при 4, 120 s при 10); ако сигналът се върне в този срок, изображението продължава от правилния ред, а изгубените редове остават сиви; след този срок изображението се запазва такова, каквото е, и декодерът отново слуша (тогава сам намира режима).
+Sensitivity (1 to 10): the higher the number, the weaker the signals the decoder accepts (start code, sync pulses, lines), at the risk of a few false detections.	Чувствителност (от 1 до 10): колкото по-голямо е числото, толкова по-слаби сигнали приема декодерът (стартов код, синхронизиращи импулси, редове), с риск от няколко фалшиви засичания.
+Data loss (1 to 10): how long the decoder keeps going with a picture when the signal disappears (3 s at 1, 12 s at 4, 120 s at 10). If the signal comes back in that time, the picture resumes at the right line and the lost lines stay grey. After that time the picture is saved as it is and the decoder listens again (it then finds the mode by itself).	Загуба на данни (от 1 до 10): колко дълго декодерът продължава с изображението, когато сигналът изчезне (3 s при 1, 12 s при 4, 120 s при 10). Ако сигналът се върне през това време, изображението продължава от правилния ред, а изгубените редове остават сиви. След това време изображението се запазва такова, каквото е, и декодерът отново слуша (тогава сам намира режима).
+USB mode, on a FreeDV RADE V2 signal (FreeDV 3.0). Warning: V2 is still in development (waveform and neural networks may change, not compatible with FreeDV 2.x's V1): this version uses a snapshot of the sources of 6 November 2026 and may not decode future V2 signals. The decoded speech replaces the WebSDR sound.	USB режим, при сигнал FreeDV RADE V2 (FreeDV 3.0). Внимание: V2 все още е в разработка (формата на сигнала и невронните мрежи може да се променят, несъвместим с V1 на FreeDV 2.x): тази версия използва моментна снимка на изходния код от 6 ноември 2026 г. и може да не декодира бъдещи сигнали V2. Декодираната реч заменя звука на WebSDR.
+Slow (30 s)	Бавно (30 s)
+Normal (15 s)	Нормално (15 s)
+Fast (10 s)	Бързо (10 s)
+USB mode, on a JS8Call frequency (14.078, 7.078, 3.578 MHz…). Receive only: heartbeat frames, directed messages, free text. Choose the transmitter's speed (the Speed list under the text): Slow (30 s slots), Normal (15 s), Fast (10 s), Turbo (6 s), Ultra (4 s); it must be the same as the station you listen to. The phone clock must be accurate.	USB режим, на честота на JS8Call (14.078, 7.078, 3.578 MHz…). Само приемане: heartbeat кадри, адресирани съобщения, свободен текст. Изберете скоростта на предавателя (списъкът Скорост под текста): Бавно (слотове от 30 s), Нормално (15 s), Бързо (10 s), Turbo (6 s), Ultra (4 s); тя трябва да е същата като на станцията, която слушате. Часовникът на телефона трябва да е точен.
+UTC time · SNR (dB) · DT (s) · audio frequency (Hz) · frame (sender callsign: addressee or command, text). The two periods (even and odd) are shown in two colours.	UTC време · SNR (dB) · DT (s) · звукова честота (Hz) · кадър (позивна на подателя: адресат или команда, текст). Двата периода (четен и нечетен) се показват в два цвята.
+Highlight	Подчертаване
+USB or DATA mode, on an FT2 frequency (3.578, 7.052, 14.084 MHz…). FT2 is FT4 at double speed: 3.75 s slots, 2.5 s messages, 170 Hz wide. The phone clock must be accurate. Reception only; weak signals decode less well than in FT4 (shorter symbols).	Режим USB или DATA, на честота FT2 (3.578, 7.052, 14.084 MHz…). FT2 е FT4 с двойна скорост: слотове от 3.75 s, съобщения от 2.5 s, ширина 170 Hz. Часовникът на телефона трябва да е точен. Само приемане; слабите сигнали се декодират по-зле, отколкото във FT4 (по-къси символи).
+Validate	Потвърди
+Back	Назад
+Highlight: callsigns or texts to spot, separated by commas	Маркиране: позивни или текстове за търсене, разделени със запетаи
+Finger ring: delay between two wheel strokes to accelerate	Пръстен: забавяне между два удара на колелцето за ускорение
+Two wheel strokes in the same direction closer together than this delay start the fast scroll; otherwise each stroke is a single step.	Два удара на колелцето в една и съща посока, по-близо един до друг от това забавяне, стартират бързото превъртане; в противен случай всеки удар е една стъпка.
+Headset / Wheel	Слушалки / Колелце
+Finger ring: speed of the fast scroll (100 % = original speed)	Пръстен: скорост на бързото превъртане (100 % = първоначална скорост)
+Speed reached when several wheel strokes follow each other: from almost zero (10 %) to 150 %; 100 % is the original speed.	Скорост, достигната при последователни удари на колелцето: от почти нула (10 %) до 150 %; 100 % е първоначалната скорост.
+Reception buffer	Буфер за приемане
+Auto frequency change for digital modes	Автоматична смяна на честотата за цифрови режими
+When a decoder is started, tunes to the nearest frequency (and mode) of that decoder's "Digital modes" list.	При пускане на декодер се настройва на най-близката честота (и режим) от списъка „Цифрови режими“ на този декодер.
+USB mode, on an Olivia signal (calling 8/250: 14.0729, 7.0729, 3.5729 MHz…; 16/500 and 32/1000 a little higher, around 14.075 and 14.106 MHz). Set the transmitter's number of tones and bandwidth (lists under the text): they must be the same as its own; common formats: 8/250, 16/500, 32/1000. The signal's centre is found automatically in the spectrum (or fixed by hand). The text appears in blocks, a few seconds after synchronisation; the signal can even be well below the noise. Receive only.	Режим USB, върху сигнал Olivia (повикване 8/250: 14.0729, 7.0729, 3.5729 MHz…; 16/500 и 32/1000 малко по-нагоре, около 14.075 и 14.106 MHz). Задайте броя тонове и ширината на лентата на предавателя (списъците под текста): те трябва да са същите като неговите; чести формати: 8/250, 16/500, 32/1000. Центърът на сигнала се намира автоматично в спектъра (или се задава ръчно). Текстът се появява на блокове, няколко секунди след синхронизацията; сигналът може да е и доста под нивото на шума. Само приемане.
+UTC time · text. Above the text, the status line shows the synchronisation, the signal-to-noise ratio and the frequency offset.	Време UTC · текст. Над текста редът за състоянието показва синхронизацията, отношението сигнал/шум и честотното отклонение.
+USB mode, on a Contestia signal (an Olivia variant with 6-bit characters: 3.5825, 7.0425, 14.0725 MHz…). Set the transmitter's number of tones and bandwidth (lists under the text): common formats 8/250, 16/500, 32/1000. The signal's centre is found automatically in the spectrum (or fixed by hand). Receive only.	Режим USB, върху сигнал Contestia (вариант на Olivia с 6-битови знаци: 3.5825, 7.0425, 14.0725 MHz…). Задайте броя тонове и ширината на лентата на предавателя (списъците под текста): чести формати 8/250, 16/500, 32/1000. Центърът на сигнала се намира автоматично в спектъра (или се задава ръчно). Само приемане.
+USB mode, on a Hellschreiber signal (Feld Hell: 14.063, 7.046, 3.592 MHz…; FM Hell 105: 3.585, 7.0695, 10.1425 MHz…). Choose the transmitter's variant in the list under the picture: Feld Hell, Slow Hell, Hell X5, Hell X9, FM Hell 105, FM Hell 245 or Hell 80. The text is not decoded into letters: it is written as a picture that you read by eye, like on the original machine (14-dot lines scrolling up). The frequency is found automatically in the spectrum; the dot rows line up by themselves. Receive only.	Режим USB, върху сигнал Hellschreiber (Feld Hell: 14.063, 7.046, 3.592 MHz…; FM Hell 105: 3.585, 7.0695, 10.1425 MHz…). Изберете варианта на предавателя от списъка под картината: Feld Hell, Slow Hell, Hell X5, Hell X9, FM Hell 105, FM Hell 245 или Hell 80. Текстът не се разчита като букви: той се изписва като картина, която четете с поглед, както на оригиналната машина (редове от 14 точки, които се придвижват нагоре). Честотата се намира автоматично в спектъра; редовете от точки се подравняват сами. Само приемане.
+Picture: the letters are written from left to right and the line wraps at its end. If the text looks slanted, the two stations' clocks differ slightly: tracking catches up by itself.	Картина: буквите се изписват отляво надясно, а редът продължава на следващия в края си. Ако текстът изглежда наклонен, часовниците на двете станции се разминават леко: проследяването се изравнява само.
+{0} settings (applied immediately):	Настройки на {0} (прилагат се веднага):
+Speed: about {0} characters per second ({1} tones over {2} Hz)	Скорост: около {0} знака в секунда ({1} тона в {2} Hz)
+Number of tones	Брой тонове
+Signal bandwidth	Ширина на лентата на сигнала
+Automatic signal centre	Автоматичен център на сигнала
+Signal centre: {0} Hz	Център на сигнала: {0} Hz
+Reversed signal (opposite sideband)	Обърнат сигнал (противоположна странична лента)
+Frequency search margin: ± {0} tones	Граница на търсене по честота: ± {0} тона
+Synchronisation integration: {0}	Интегриране на синхронизацията: {0}
+Synchronisation threshold (signal / noise): ×{0}	Праг на синхронизация (сигнал / шум): ×{0}
+Hell settings (applied immediately):	Настройки на Hell (прилагат се веднага):
+Transmitter variant	Вариант на предавателя
+Squelch: {0}	Шумоподтискане: {0}
+none	няма
+Swap the tones (FM Hell 105 / 245, Hell 80)	Размяна на тоновете (FM Hell 105 / 245, Hell 80)
+Clear the screen	Изчистване на екрана
+Save the picture	Запазване на картината
+Nothing to save	Няма какво да се запази
+Could not save	Неуспешно запазване
+Picture saved: 	Картината е запазена: 
+Olivia: settings refused	Olivia: настройките са отказани
+listening at %d Hz	слушане на %d Hz
+in sync, S/N %.0f dB, offset %+.0f Hz, centre %d Hz	синхронизиран, S/N %.0f dB, отклонение %+.0f Hz, център %d Hz
+searching for a signal… (centre %d Hz)	търсене на сигнал… (център %d Hz)
+receiving at %.0f Hz (S/N %.0f dB)	приемане на %.0f Hz (S/N %.0f dB)
+searching for a signal… (%.0f Hz)	търсене на сигнал… (%.0f Hz)
+Stored: 	Запазено: 
+Delete from the "Mem" list?	Изтриване от списъка "Mem"?
+Empty list: "Store" or the automatic storing fills it.	Празен списък: "Store" или автоматичният запис го пълнят.
+Long press a line to delete it.	Дълго натискане върху ред: изтриване.
+Decoder button (SET)	Бутон Декодер (SET)
+Store in "Memories" ▸	Запис в "Memories" ▸
+Delete from the "Mem" list	Изтриване от списъка "Mem"
+Long press a line: store it in "Memories" or delete it.	Дълго натискане върху ред: запис в "Memories" или изтриване.
+waiting for a signal…	изчакване на сигнал…
+looking for the phasing…	търсене на фазирането…
+picture: %d lines (%d:%02d)	изображение: %d реда (%d:%02d)
+phasing: %d lines	фазиране: %d реда
+USB mode, on a weather-fax station (carrier frequency − 1.9 kHz; the "Digital modes" list gives the right value). Choose the lines per minute (120 for most stations). The decoder waits for the phasing, then locks the line start and corrects the slant by itself; the picture is saved when it ends (stop tone or signal lost). Arriving in the middle of a picture: "Start the picture now". Receive only.	USB режим, на станция за метеорологичен факс (честота на носещата − 1,9 kHz; списъкът "Digital modes" дава правилната стойност). Изберете редовете в минута (120 при повечето станции). Декодерът изчаква фазирането, сам фиксира началото на реда и коригира наклона; изображението се записва накрая (спиращ тон или загуба на сигнала). Ако се включите по средата на изображението: "Започни изображението сега". Само приемане.
+UTC time · picture events. The picture stays visible under the status line.	UTC време · събития на изображението. Изображението остава видимо под реда за състоянието.
+Lines per minute	Редове в минута
+Reverse (LSB reception, or negative fax)	Обръщане (приемане в LSB или негативен факс)
+Start the picture now	Започни изображението сега
+End the picture	Завърши изображението
+Tolerant phasing detection	Толерантно откриване на фазирането
+A little	Малко
+A lot	Много
+Trigger on the 300 Hz start tone	Старт по началния тон от 300 Hz
+Re-align a picture joined midway	Подравняване на изображение, хванато по средата
+Black frame	Черна рамка
+White margin	Бял край
+start tone heard: looking for the phasing…	чуто начален тон: търсене на фазирането…
+Settings…	Параметри…
+Settings	Параметри
+Share the frequency	Сподели честотата
+No WebSDR to share	Няма WebSDR за споделяне
+Invalid share link	Невалидна връзка за споделяне
+Shared frequency	Споделена честота
+Open {0} on {1}?	Да се отвори ли {0} на {1}?
+{0} on {1}	{0} на {1}
+Update now	Актуализирай сега
+The update downloads and installs by itself; Android may ask for a final confirmation.	Актуализацията се изтегля и инсталира сама; Android може да поиска последно потвърждение.
+Downloading… {0}%	Изтегляне… {0}%
+Downloading…	Изтегляне…
+Installing… confirm in the Android window if it appears.	Инсталиране… потвърдете в прозореца на Android, ако се появи.
+Update failed. Check the connection and try again.	Актуализацията не успя. Проверете връзката и опитайте отново.
+Installation cancelled or failed. You can try again.	Инсталирането е отменено или неуспешно. Можете да опитате отново.
+Max distance from the current position (km):	Максимално разстояние от текущата позиция (км):
+Find WebSDRs	Търсене на WebSDR
+Power saving mode	Икономичен режим
+Limits the WebSDR spectrum and waterfall animation to about 20 frames per second instead of 60: the processor and graphics chip work less, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected. Useful on 4G, on battery or when the phone gets hot; the spectrum is slightly less smooth.	Ограничава анимацията на спектъра и водопада на WebSDR до около 20 кадъра в секунда вместо 60: процесорът и графичният чип работят по-малко, телефонът се загрява по-малко и батерията издържа по-дълго. Звукът и декодерите не се засягат. Полезно при 4G, на батерия или когато телефонът се загрява; спектърът е малко по-малко плавен.
+Detects steady whistles (carriers) in the sound and attenuates them automatically. The level, from 1 (original setting) to 10, increases the number of whistles handled and the strength of the action. Not applied in CW or in digital modes (DATA, decoders).	Открива постоянни свирения (носещи) в звука и ги заглушава автоматично. Нивото, от 1 (оригинална настройка) до 10, увеличава броя на обработваните свирения и силата на действието. Не се прилага в CW и в цифрови режими (DATA, декодери).
+Attenuates the background hiss when there is no useful signal. The level, from 1 (light) to 10 (strong), sets the strength of the reduction; a high level can make voices sound slightly metallic. Not applied while a digital decoder is running.	Заглушава фоновия шум, когато няма полезен сигнал. Нивото, от 1 (леко) до 10 (силно), задава силата на намаляването; високо ниво може да направи гласа леко метален. Не се прилага, докато работи цифров декодер.
+Time without sound before the reload	Време без звук преди презареждане
+Reloads the WebSDR when the sound has been lost for the chosen time (10 to 60 s), for example after a server drop or a WebSDR time-out. Three attempts in a row at most.	Презарежда WebSDR, когато звукът е прекъснат за избраното време (от 10 до 60 s), например след прекъсване на сървъра или тайм-аут на WebSDR. Най-много три опита поред.
+No sound for {0} s: the WebSDR is reloaded.	Няма звук от {0} s: WebSDR се презарежда.
+Setting button colours:	Цветове на бутоните за настройки:
+Active button (function on)	Активен бутон (функцията работи)
+Busy button (scan, REC, search…)	Бутон в действие (скан, REC, търсене…)
+CPU / RAM resources	Ресурси на процесора / RAM
+Live measurements, only while this window is open.	Измервания на живо, само докато този прозорец е отворен.
+The WebSDR page process (WebView) is separate: the application cannot measure it.	Процесът на страницата на WebSDR (WebView) е отделен: приложението не може да го измери.
+⚠ Warning: permanent FreeDV decoding noticeably raises the processor load (about 10 to 25 % of one core on a OnePlus Nord smartphone) and can make the phone hot and drain the battery.	⚠ Внимание: постоянното декодиране на FreeDV значително увеличава натоварването на процесора (около 10 до 25 % от едно ядро на смартфон OnePlus Nord) и може да загрее телефона и да изтощи батерията.
+To check the load: SET › CPU / RAM resources.	За проверка на натоварването: SET › Ресурси на процесора / RAM.
+Volume per WebSDR	Сила на звука за всеки WebSDR
+The volume set with the phone keys is remembered for the displayed WebSDR, if it is in your favorites. When you come back to this WebSDR, the phone volume is set back to that level automatically; a WebSDR without a remembered level keeps the current volume. The level is saved with the favorites: it is exported and imported with them.	Силата на звука, зададена с бутоните на телефона, се запомня за показвания WebSDR, ако е във вашите любими. Когато се върнете на този WebSDR, силата на звука на телефона автоматично се връща на това ниво; WebSDR без запомнено ниво запазва текущата сила на звука. Нивото се записва с любимите: изнася се и се внася заедно с тях.
+phone button	бутон на телефона
+Voice command of the scan	Гласова команда за сканирането
+During a scan, the microphone listens for four words: "stop" pauses the scan, "start" resumes it, "plus un" moves one step of the tuning bar forward and "moins un" one step back. Recognition runs inside the phone, without Internet. The microphone is open only during a scan (and for 5 minutes after it is paused), with the application on screen. It also hears the loudspeaker: with a headset, reliability is much better. Listening raises the processor and memory load.	По време на сканиране микрофонът слуша четири думи: „stop“ паузира сканирането, „start“ го възобновява, „plus un“ премества с една стъпка напред по скалата, а „moins un“ с една стъпка назад. Разпознаването става в телефона, без интернет. Микрофонът е отворен само по време на сканиране (и 5 минути след паузата му), когато приложението е на екрана. Той чува и високоговорителя: със слушалки надеждността е много по-добра. Слушането увеличава натоварването на процесора и паметта.
+Voice model: installed.	Гласов модел: инсталиран.
+Voice model: not downloaded.	Гласов модел: не е изтеглен.
+Delete the voice model	Изтриване на гласовия модел
+Download the voice model (40 MB)	Изтегляне на гласовия модел (40 MB)
+Download the voice model first.	Първо изтеглете гласовия модел.
+Microphone access refused.	Достъпът до микрофона е отказан.
+Voice model downloaded.	Гласовият модел е изтеглен.
+Download failed. Check the connection and try again.	Изтеглянето не успя. Проверете връзката и опитайте отново.
+voice command	гласова команда
+Voice command: "{0}"	Гласова команда: „{0}“
+Reset the voice model	Нулиране на гласовия модел
+The voice model follows the application language, with the orders in that language (in French: stop, start, plus un, moins un). Languages without a voice model use English (stop, start, plus one, minus one). If you change the language, use "Reset the voice model".	Гласовият модел следва езика на приложението, а командите са на този език (на френски: stop, start, plus un, moins un). Езиците без гласов модел използват английски (stop, start, plus one, minus one). Ако смените езика, използвайте „Нулиране на гласовия модел“.
+Noise reducer type	Тип шумопотискане
+Light (phone)	Лек (телефон)
+Classic	Класически
+Improved (MMSE-LSA)	Подобрен (MMSE-LSA)
+AI (RNNoise)	ИИ (RNNoise)
+Types: light (browser filters, easiest on the phone), classic (spectral filter), improved (MMSE-LSA, less distorted voice) and AI (RNNoise neural network, the noise can almost vanish between words, uses more processor). Each type keeps its own level.	Типове: лек (филтри на браузъра, най-малко натоварва телефона), класически (спектрален филтър), подобрен (MMSE-LSA, по-малко изкривен глас) и ИИ (невронна мрежа RNNoise, шумът между думите може почти да изчезне, използва повече процесор). Всеки тип запомня собственото си ниво.
+Notch type	Тип нотч
+Adaptive (LMS)	Адаптивен (LMS)
+Spectral (FFT)	Спектрален (FFT)
+Types: classic (browser notch filters that follow the detected whistles), adaptive (a filter learns and continuously subtracts steady whistles; it follows drifting ones), spectral (FFT analysis: steady lines are brought down to the level of their neighbours). Each type keeps its own level; the higher it is, the faster and stronger the DNF acts, with a risk of touching the voice.	Типове: класически (нотч филтри на браузъра, които следват откритите свирки), адаптивен (филтър се учи и непрекъснато изважда стабилните свирки; следва и онези, които се изместват), спектрален (FFT анализ: стабилните линии се свалят до нивото на съседните). Всеки тип запомня собственото си ниво; колкото е по-високо, толкова по-бързо и по-силно действа DNF, с риск да засегне гласа.
+Scan of the {0} m band	Сканиране на обхвата {0} m
+No sound after the screen woke up: the WebSDR is reloaded.	Няма звук след събуждане на екрана: WebSDR се зарежда отново.
++ Range	+ Зона
+Skipped ranges (kHz):	Пропускани зони (kHz):
+Pause on signal	Пауза при сигнал
+pause on signal {0}	пауза при сигнал {0}
+Scan paused on {0}: signal {1} dB, resumes in {2}	Сканиране на пауза на {0}: сигнал {1} dB, продължава след {2}
+Signal threshold (S/N):	Праг на сигнала (S/N):
+Steps back:	Стъпки назад:
+Scan of the extended 27 MHz band	Сканиране на разширения обхват 27 MHz
+Flat	Плоска
+Clear voice (presence)	Ясен глас (присъствие)
+Bass cut	Срязване на баса
+Warm	Топъл
+Softened treble	Смекчени високи
+DX (boosted midrange)	DX (подсилена средна област)
+Equalizer on	Еквалайзер включен
+Preset…	Предварителна настройка…
+10-band equalizer — PhoneSDRLink	10-лентов еквалайзер — PhoneSDRLink
+(-10 slow, 0 normal, 10 fast)	(-10 бавно, 0 нормално, 10 бързо)
+(the other one takes over if needed)	(другият поема при нужда)
+1. Create a free key (Google account): open the page below, "Create API key", then copy the key.	1. Създайте безплатен ключ (профил в Google): отворете страницата по-долу, „Create API key“, след това копирайте ключа.
+2. Paste the key here:	2. Поставете ключа тук:
+Automatic (translation language)	Автоматично (езикът на превода)
+Clear	Изчистване
+Gemini model:	Модел Gemini:
+key accepted ✓	ключът е приет ✓
+key refused by Google	ключът е отхвърлен от Google
+listening…	слушане…
+model "{0}" unknown to Google	моделът „{0}“ е непознат за Google
+Mute received audio while reading	Заглушаване на приемания звук по време на четенето
+no answer from Google (Internet connection?)	няма отговор от Google (връзка с интернет?)
+paste the key first	първо поставете ключа
+Read the translation aloud	Четене на превода на глас
+Show	Показване
+Speed:	Скорост:
+Test the key	Проверка на ключа
+testing…	проверка…
+Translate into:	Превод на:
+translating…	превеждане…
+Translation	Превод
+Translation off	Преводът е изключен
+Translation on	Преводът е включен
+Translation on (into: {0})	Преводът е включен (на: {0})
+Translation: {0}	Превод: {0}
+Translation: Google answered {0}	Превод: Google отговори {0}
+Translation: Google daily quota reached, nothing more is sent; resumes around {0}	Превод: дневната квота на Google е изчерпана, нищо повече не се изпраща; продължава около {0}
+Translation: Google free quota reached, new try in 1 minute	Превод: безплатната квота на Google е изчерпана, нов опит след 1 минута
+Translation: Google servers overloaded (not a quota problem), new try in a few seconds	Превод: сървърите на Google са претоварени (не е проблем с квотата), нов опит след няколко секунди
+Translation: no answer from Google (Internet connection?)	Превод: няма отговор от Google (връзка с интернет?)
+Voice:	Глас:
+No sound to translate in this page	Няма звук за превод на тази страница
+Paste	Постави
+Paste the free Google key first.	Първо поставете безплатния ключ на Google.
+The speech received from the WebSDR is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	Речта, приета от WebSDR, се транскрибира и превежда от Google Gemini, безплатно с личен ключ (дневна квота). Приетият звук се изпраща на Google по време на превода. Дълго натискане на SET стартира или спира превода. Добър резултат при силен и чист сигнал; при слаб сигнал разпознаването греши.
+Translation: Google key refused (SET > Translation)	Превод: ключът на Google е отхвърлен (SET > Превод)
+Translation: no "{0}" voice in the phone (Settings > Language > Text-to-speech)	Превод: няма глас „{0}“ в телефона (Настройки > Език > Синтез на реч)
+Translation: phone speech synthesis unavailable	Превод: синтезът на реч на телефона не е достъпен
+FM squelch…	FM шумоподтискане…
+FM squelch	FM шумоподтискане
+In FM the sound is muted while the signal is too weak (hiss only). Set the slider just above the level measured when nobody is transmitting. 0 = no squelch. Only works in FM.	При FM звукът се заглушава, докато сигналът е твърде слаб (само шум). Задайте плъзгача малко над нивото, измерено, когато никой не излъчва. 0 = без шумоподтискане. Работи само при FM.
+off	изкл.
+Received signal: {0}	Приет сигнал: {0}
+Received signal: no sound measured	Приет сигнал: не се измерва звук
+The current mode is not FM: the squelch only works in FM.	Текущият режим не е FM: шумоподтискането работи само при FM.
+Level limiter	Ограничител на нивото
+Threshold: {0} dB	Праг: {0} dB
+Release time	Време на възстановяване
+Brings sound peaks below the threshold without changing the level of weak signals. Useful when a strong signal cuts or chops the sound on a Bluetooth headset. The lower the threshold (-20 dB), the stronger the limiting; -10 dB is a good start. A long release sounds smoother, a short one follows speech better.	Свежда пиковете на звука под прага, без да променя нивото на слабите сигнали. Полезно, когато силен сигнал къса или трепти звука в Bluetooth слушалки. Колкото по-нисък е прагът (-20 dB), толкова по-силно е ограничението; -10 dB е добро начало. Дългото възстановяване звучи по-меко, късото следва по-добре речта.
+Open Sony Headphones Connect	Отвори Sony Headphones Connect
+Phone Bluetooth settings	Bluetooth настройки на телефона
+Phone sound effects	Звукови ефекти на телефона
+Sony Headphones Connect is not installed	Sony Headphones Connect не е инсталирано
+These settings cannot be changed from PhoneSDRLink (the headset only accepts Sony's app): the buttons above open them directly. If the sound cuts on strong signals, try in Headphones Connect: System › Connection quality = "Prioritize stable connection"; Sound › DSEE Extreme = Off; Multipoint connection = Off if a PC or another device is paired; Adaptive Sound Control and Speak-to-Chat = Off. On the phone: Sound effects (Dolby / Dirac) = Off. The level limiter in SET can also help.	Тези настройки не могат да се променят от PhoneSDRLink (слушалките приемат само приложението на Sony): бутоните горе ги отварят директно. Ако звукът прекъсва при силни сигнали, опитайте в Headphones Connect: Система › Качество на връзката = стабилна връзка; Звук › DSEE Extreme = изкл.; Multipoint = изкл., ако е свързан компютър или друго устройство; Adaptive Sound Control и Speak-to-Chat = изкл. На телефона: звукови ефекти (Dolby / Dirac) = изкл. Ограничителят на нивото в SET също може да помогне.
+Cut below 50 Hz (high-pass filter)	Отрязване под 50 Hz (високочестотен филтър)
+Control listening (diagnostic)	Контролно слушане (диагностика)
+DNF/DNR on an http page: processed on the page's main thread, the sound may degrade (echo, dropouts). Turn the DNF/DNR off in SET if needed.	DNF/DNR на http страница: обработката е в главната нишка на страницата, звукът може да се влоши (ехо, прекъсвания). Изключете DNF/DNR в SET при нужда.
+Recent apps (stop)	Скорошни приложения (спиране)
+Free memory: {0} MB of {1} MB	Свободна памет: {0} MB от {1} MB
+Android does not let an app see all running apps: the list shows the apps used in the last 12 hours. A tap stops their background processes; a long press opens their info page, where "Force stop" is possible. An app with a foreground service (music, call, tracking) is not stopped by a tap.	Android не позволява на приложение да вижда всички работещи приложения: списъкът показва ползваните през последните 12 часа. Докосване спира фоновите им процеси; дълго натискане отваря страницата им, където е възможно „Принудително спиране“. Приложение с услуга на преден план (музика, разговор, следене) не се спира с докосване.
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneSDRLink in the list and allow it, then come back here.	За списъка със скорошни приложения Android изисква разрешение „Достъп до данни за използване“: натиснете бутона, изберете PhoneSDRLink и го разрешете, после се върнете тук.
+Allow access (Settings)	Разреши достъпа (Настройки)
+Also show system apps	Показвай и системните приложения
+No recent app	Няма скорошно приложение
+{0} ago	преди {0}
+Stop requested: {0}	Заявено спиране: {0}
+Hide	Скрий
+Show	Покажи
+Translator	Преводач
+Equalizer	Еквалайзер
+stop requested at {0}	спиране заявено в {0}

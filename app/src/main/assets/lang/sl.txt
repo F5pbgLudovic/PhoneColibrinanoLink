@@ -1,0 +1,897 @@
+sound card not found	zvočne kartice ni mogoče najti
+sound card unplugged or disabled	zvočna kartica izklopljena ali onemogočena
+output not found	izhoda ni mogoče najti
+output already used in exclusive mode by another program	izhod že uporablja drug program v izključnem načinu
+cannot open, error 	ni mogoče odpreti, napaka 
+Name:	Ime:
+Address:	Naslov:
+Cancel	Prekliči
+List:	Seznam:
+Please enter a name and an address.	Vnesite ime in naslov.
+Save to list:	Shrani na seznam:
+Rename list	Preimenuj seznam
+Favorite manager	Upravitelj priljubljenih
+Add favorite…	Dodaj priljubljeno…
+Import…	Uvozi…
+Export…	Izvozi…
+Selected / checked items	Izbrani / označeni elementi
+Remove…	Odstrani…
+Rename…	Preimenuj…
+Move up	Premakni gor
+Move down	Premakni dol
+Check	Preverjanje
+Check favorites	Preveri priljubljene
+Check all	Označi vse
+Uncheck all	Odznači vse
+Move to ▸	Premakni v ▸
+New list	Nov seznam
+Delete list…	Izbriši seznam…
+(right-click the list to rename it)	(seznam preimenujete z desnim klikom nanj)
+Name	Ime
+Address	Naslov
+Status	Stanje
+List	Seznam
+Listen to selection	Poslušaj izbrano
+Open	Odpri
+Close	Zapri
+All lists	Vsi seznami
+Please select a favorite in the list first.	Najprej izberite priljubljeno na seznamu.
+Add favorite	Dodaj priljubljeno
+checking…	preverjanje…
+OK	V redu
+invalid address	neveljaven naslov
+answers	odgovarja
+not found	ni najdeno
+answers (certificate)	odgovarja (potrdilo)
+no answer	ni odgovora
+unknown host	neznan gostitelj
+connection refused	povezava zavrnjena
+unreachable	nedosegljivo
+Import favorites	Uvozi priljubljene
+Favorites (*.csv;*.txt;*.html;*.htm)|*.csv;*.txt;*.html;*.htm|All files (*.*)|*.*	Priljubljene (*.csv;*.txt;*.html;*.htm)|*.csv;*.txt;*.html;*.htm|Vse datoteke (*.*)|*.*
+Export favorites	Izvozi priljubljene
+Firefox / browser bookmarks (*.html)|*.html|CSV, Excel-readable (*.csv)|*.csv|Text (*.txt)|*.txt	Firefox / Zaznamki brskalnika (*.html)|*.html|CSV, berljiv v Excelu (*.csv)|*.csv|Besedilo (*.txt)|*.txt
+This WebSDR is already in "{0}".	Ta WebSDR je že v »{0}«.
+List {0}	Seznam {0}
+Rename "{0}"…	Preimenuj »{0}«…
+List "{0}" added ({1}/{2}).	Seznam »{0}« dodan ({1}/{2}).
+Delete the list "{0}" (empty)?	Izbrišem seznam »{0}« (prazen)?
+Delete the list "{0}" and its {1} favorite(s)?	Izbrišem seznam »{0}« in njegovih {1} priljubljenih?
+List "{0}" deleted.	Seznam »{0}« izbrisan.
+{0} favorite(s) moved to "{1}".	Premaknjene priljubljene v »{1}«: {0}.
+{0} favorite(s) shown, {1} checked	Prikazane priljubljene: {0}, označene: {1}
+Remove favorite "{0}"?	Odstranim priljubljeno »{0}«?
+Remove the {0} checked favorites?	Odstranim označene priljubljene ({0})?
+Checking {0} address(es)…	Preverjanje naslovov ({0})…
+Checking… {0} left	Preverjanje… preostalo: {0}
+Check done: {1} duplicate(s) removed, {0} dead link(s) checked. Click "Remove…" to delete them.	Preverjanje končano. Odstranjeni dvojniki: {1}, označene mrtve povezave: {0}. Kliknite »Odstrani…«, da jih izbrišete.
+{0} favorite(s) imported, {1} already present.	Uvožene priljubljene: {0}, že obstoječe: {1}.
+{0} favorite(s) exported.	Izvožene priljubljene: {0}.
+rigctld connection closed	Povezava z rigctld zaprta
+stopped	ustavljeno
+No rigctld at {0}:{1} (start rigctld, or tick "Start rigctld").	Na {0}:{1} ni rigctld (zaženite rigctld ali označite »Zaženi rigctld«).
+Invalid HRD answer	Neveljaven odgovor HRD
+HRD connection closed	Povezava s HRD zaprta
+No HRD server at {0}:{1} (enable the IP server in HRD Rig Control).	Na {0}:{1} ni strežnika HRD (omogočite strežnik IP v HRD Rig Control).
+Import settings	Uvozi nastavitve
+What should be imported from this file?	Kaj naj se uvozi iz te datoteke?
+Configuration (rig, interface, display, colours, language…)	Konfiguracija (postaja, vmesnik, prikaz, barve, jezik…)
+WebSDR (favorites and favorite lists)	WebSDR (priljubljene in seznami priljubljenih)
+Frequency memories	Frekvenčni pomnilniki
+Scan (setting, skipped ranges and scan profiles)	Iskanje (nastavitev, izpuščena območja in profili iskanja)
+ — not in the file	 — ni v datoteki
+Favorites, memories and scan profiles already in SDRLink:	Priljubljene, pomnilniki in profili iskanja, ki so že v SDRLink:
+keep them and add those of the file (no duplicates)	jih obdržati in dodati tiste iz datoteke (brez podvojitev)
+delete them and replace them with those of the file	jih izbrisati in nadomestiti s tistimi iz datoteke
+SDRLink will then restart. The current settings are kept in settings.avant-import.ini.	SDRLink se bo nato znova zagnal. Trenutne nastavitve se ohranijo v settings.avant-import.ini.
+Import	Uvozi
+Cannot open the log: 	Dnevnika ni mogoče odpreti: 
+Export all settings…	Izvozi vse nastavitve…
+Import settings…	Uvozi nastavitve…
+Reset the program…	Ponastavi program…
+Export or import all settings, for the same configuration on another computer (right-click: reset the program, button colour)	Izvoz ali uvoz vseh nastavitev za enako konfiguracijo na drugem računalniku (desni klik: ponastavi program, barva gumba)
+Name or callsign given automatically to WebSDRs that ask for one before the audio (KiwiSDR, websdr.org). Click: change it (right-click: button colour)	Ime ali klicni znak, ki se samodejno poda sprejemnikom WebSDR, ki ga zahtevajo pred zvokom (KiwiSDR, websdr.org). Klik: sprememba (desni klik: barva gumba)
+Right-click: receivers muted while transmitting	Desni klik: sprejemniki, utišani med oddajanjem
+Save: no known frequency (rig or WebSDR)	Shrani: frekvenca ni znana (TRX ali WebSDR)
+Store the current frequency…	Shrani trenutno frekvenco…
+Switch the audio to the next receiver (right-click: receiver to keep muted)	Preklopi zvok na naslednji sprejemnik (desni klik: sprejemnik, ki ostane utišan)
+Colour when connected	Barva ob povezavi
+Colour when disconnected	Barva ob prekinjeni povezavi
+Colour when on	Barva ob vklopu
+Colour when off	Barva ob izklopu
+Colour when the scan is stopped	Barva ob ustavljenem iskanju
+Colour while scanning	Barva med iskanjem
+Colour when receiving	Barva pri sprejemu
+Colour when transmitting (PTT on)	Barva pri oddaji (PTT vklopljen)
+Background colour	Barva ozadja
+Text colour	Barva besedila
+Colour of the selected mode	Barva izbranega načina
+Colour of the other modes	Barva drugih načinov
+Colour when muted	Barva ob utišanem zvoku
+Colour when the sound is on	Barva ob vklopljenem zvoku
+Export all SDRLink settings	Izvozi vse nastavitve SDRLink
+SDRLink settings (*.ini)|*.ini	Nastavitve SDRLink (*.ini)|*.ini
+Cannot export the settings: 	Nastavitev ni mogoče izvoziti: 
+Import SDRLink settings	Uvozi nastavitve SDRLink
+Cannot import the settings: 	Nastavitev ni mogoče uvoziti: 
+Import: this file does not contain SDRLink settings	Uvoz: ta datoteka ne vsebuje nastavitev SDRLink
+Full reset: all settings, favorites, memories, scans and colours will be lost.	Popolna ponastavitev: vse nastavitve, priljubljene, pomnilniki, iskanja in barve bodo izgubljeni.
+The checked items will be set back as at first installation.	Označeni elementi bodo vrnjeni kot ob prvi namestitvi.
+SDRLink will restart. Continue?	SDRLink se bo znova zagnal. Nadaljujem?
+Reset the program	Ponastavi program
+Cannot reset: 	Ponastavitev ni mogoča: 
+Button colour	Barva gumba
+RIG	TRX
+Disconnected	Prekinjeno
+Connect	Poveži
+Disconnect	Prekini
+Location of rigctld.exe (Hamlib)	Mesto rigctld.exe (Hamlib)
+Programs (*.exe)|*.exe	Programi (*.exe)|*.exe
+Please choose a rig model.	Izberite model postaje.
+Invalid CI-V address (e.g. 70 for the IC-7000).	Neveljaven naslov CI-V (npr. 70 za IC-7000).
+rigctld.exe (Hamlib) was not found. Set its location with the "…" button, or install Hamlib (free).\n\nOpen the Hamlib download page?	rigctld.exe (Hamlib) ni bil najden. Nastavite njegovo mesto z gumbom »…« ali namestite Hamlib (brezplačno).\n\nŽelite odpreti stran za prenos Hamlib?
+Please choose the rig's COM port.	Izberite vrata COM postaje.
+Cannot start rigctld: 	Ni mogoče zagnati rigctld: 
+TX safety timeout (PTT button)	Varnostna časovna omejitev TX (gumb PTT)
+Off	Izkl.
+PTT: connect the rig first	PTT: najprej povežite postajo
+transmitting	oddajanje
+Receivers muted while transmitting:	Sprejemniki, utišani med oddajanjem:
+Rig (Mute TRX)	Postaja (Utišaj TRX)
+Invalid frequency: type a value in kHz, e.g. 7074 or 14074.5	Neveljavna frekvenca: vnesite vrednost v kHz, npr. 7074 ali 14074.5
+Remove this value (pick it in the list first)	Odstrani to vrednost (najprej jo izberite na seznamu)
+RIG 	TRX 
+Cannot start WebView2 (Edge):\n	Ni mogoče zagnati WebView2 (Edge):\n
+Name or callsign given to WebSDRs that ask for one (KiwiSDR, websdr.org):	Ime ali klicni znak za sprejemnike WebSDR, ki ga zahtevajo (KiwiSDR, websdr.org):
+The callsign cannot be empty.	Ime ne sme biti prazno.
+A name already typed on a site is kept. To give no name: a non-breaking space (Alt+255).	Ime, že vpisano na strani, se ohrani. Če ne želite podati imena: nedeljivi presledek (Alt+255).
+Invalid address: 	Neveljaven naslov: 
+SDRLINK cable: no virtual audio cable found. Install VB-CABLE (free): "SDRLINK cable" button.	Kabel SDRLINK: navideznega zvočnega kabla ni mogoče najti. Namestite VB-CABLE (brezplačno): gumb »Kabel SDRLINK«.
+Output receiving the WebSDR audio:	Izhod, ki prejema zvok WebSDR:
+Name the other end of the cable "SDRLINK" (pick a virtual cable first)	Poimenuj drugi konec kabla »SDRLINK« (najprej izberite navidezni kabel)
+Download VB-CABLE (free, vb-audio.com)…	Prenesi VB-CABLE (brezplačno, vb-audio.com)…
+permission denied	dostop zavrnjen
+error	napaka
+SDRLINK cable	Kabel SDRLINK
+ (off) ▾	 (izkl.) ▾
+Mute TRX: connect the rig first	Utišaj TRX: najprej povežite postajo
+Rig volume not available with this rig or interface (OmniRig, HRD, FT-817/818…)	Glasnost postaje ni na voljo pri tej postaji ali vmesniku (OmniRig, HRD, FT-817/818…)
+Mutes ignored by ⇄ (stay muted, two at most):	Utišanja, ki jih ⇄ prezre (ostanejo utišana, največ dve):
+None	Brez
+HDSDR does not play through Windows sound (reception stopped, or audio through ASIO): SDRLink cannot mute it.	HDSDR ne predvaja prek zvoka Windows (sprejem ustavljen ali zvok prek ASIO): SDRLink ga ne more utišati.
+ExpertSDR TCI port	Vrata TCI programa ExpertSDR
+TCI server port (ExpertSDR, Options > TCI):	Vrata strežnika TCI (ExpertSDR, Options > TCI):
+Add memory	Dodaj pomnilnik
+Resume the scan	Nadaljuj iskanje
+Current "Scan setup" setting	Trenutna nastavitev v »Nastavitve iskanja«
+No scan while transmitting	Med oddajanjem iskanje ni mogoče
+Scan: set the start and end frequencies in "Scan setup"	Iskanje: vnesite začetno in končno frekvenco v »Nastavitve iskanja«
+Scan: all frequencies are in skipped ranges ("Scan setup")	Iskanje: vse frekvence so v izpuščenih območjih (»Nastavitve iskanja«)
+Scan: check memories in "Scan setup"	Iskanje: označite pomnilnike v »Nastavitve iskanja«
+frequencies not set	frekvence niso nastavljene
+all frequencies are in skipped ranges	vse frekvence so v izpuščenih območjih
+no memory checked	noben pomnilnik ni označen
+Scan stopped	Iskanje ustavljeno
+■ Stop scan	■ Ustavi iskanje
+Rig sound card, recorded when Mute WebSDR, Mute ExpertSDR and Mute HDSDR are on:	Zvočna kartica postaje, posneta ko so vklopljeni Mute WebSDR, Mute ExpertSDR in Mute HDSDR:
+None (always the speakers)	Nobena (vedno zvočniki)
+REC button width	Širina gumba REC
+Narrow	Ozko
+Wide	Široko
+REC button colour	Barva gumba REC
+Navy blue (default)	Mornarsko modra (privzeto)
+Navy blue	Mornarsko modra
+Blue	Modra
+Sky blue	Nebesno modra
+Teal	Modrozelena
+Green	Zelena
+Red	Rdeča
+Burgundy	Bordo
+Purple	Vijolična
+Pink	Rožnata
+Brown	Rjava
+Grey	Siva
+Black	Črna
+Yellow	Rumena
+Orange	Oranžna
+White	Bela
+Default	Privzeto
+Other colour…	Druga barva…
+REC: recording the speakers	REC: snemanje zvočnikov
+Empty recording: nothing to save	Prazen posnetek: nič za shranjevanje
+Recording deleted	Posnetek izbrisan
+The file could not be written: 	Datoteke ni bilo mogoče zapisati: 
+Stop recording and save the sound	Ustavi snemanje in shrani zvok
+Record the sound heard in the speakers (right-click: rig sound card, colour)	Posnemi zvok, ki se sliši v zvočnikih (desni klik: zvočna kartica postaje, barva)
+(no memory used yet)	(noben pomnilnik še ni bil uporabljen)
+Memories…	Pomnilniki…
+Clear this list	Počisti ta seznam
+Text size	Velikost besedila
+Window text size (100% = original size):	Velikost besedila okna (100 % = izvirna velikost):
+(no message)	(ni sporočil)
+SDRLink: update available	SDRLink: na voljo je posodobitev
+SDRLink: updates	SDRLink: posodobitve
+Could not reach GitHub to check for updates.	Povezava z GitHubom za preverjanje posodobitev ni uspela.
+You are using the latest version of SDRLink.	Uporabljate najnovejšo različico SDRLink.
+Latest published version: unknown	Zadnja objavljena različica: neznana
+All versions (the latest one is marked “Latest”):	Vse različice (najnovejša je označena z »Latest«):
+To stop these notices, untick “Check for updates”.	Če ne želite več teh obvestil, počistite »Preveri posodobitve«.
+Later	Pozneje
+Open the update page	Odpri stran posodobitve
+Last {0} memories used	Zadnjih {0} uporabljenih pomnilnikov
+ExpertSDR TCI port: {0}…	Vrata TCI programa ExpertSDR: {0}…
+⚠ Update V{0} available: click to download it	⚠ Na voljo je posodobitev V{0}: kliknite za prenos
+Settings exported to "{0}"	Nastavitve izvožene v »{0}«
+Transmission stopped automatically after {0} (safety timeout, right-click PTT to change it)	Oddajanje samodejno ustavljeno po {0} (varnostna omejitev, spremenite jo z desnim klikom na PTT)
+Remove "{0}" from the list	Odstrani »{0}« s seznama
+Remove all ({0} values)	Odstrani vse (vrednosti: {0})
+Remove all {0} frequencies from the list?	Odstranim vse frekvence s seznama ({0})?
+"{0}" does not look like a virtual cable: the WebSDR audio will be played there all the time (and transmitted, if it is a radio's transmit sound card).\n\nUse this output anyway?	»{0}« ni videti kot navidezni kabel: zvok WebSDR se bo tam ves čas predvajal (in oddajal, če je to oddajna zvočna kartica postaje).\n\nŽelite vseeno uporabiti ta izhod?
+Name the other end of the cable "SDRLINK" ("{0}")…	Poimenuj drugi konec kabla »SDRLINK« (»{0}«)…
+This cable was already renamed "{0}": it may already be used by other software (VoiceMeeter…). Renaming it "{1}" means selecting it again in that software.\n\nContinue?	Ta kabel je že preimenovan v »{0}«: morda ga že uporablja druga programska oprema (VoiceMeeter…). Če ga preimenujete v »{1}«, ga boste morali v tej programski opremi znova izbrati.\n\nŽelite nadaljevati?
+The recording device "{0}" will be renamed "{1}".\n\nIt will show under this name in the audio inputs of WSJT-X, JTDX, fldigi… (restart them). Windows may ask for administrator permission.\n\nContinue?	Snemalna naprava »{0}« bo preimenovana v »{1}«.\n\nPod tem imenom bo prikazana med zvočnimi vhodi WSJT-X, JTDX, fldigi… (znova jih zaženite). Windows lahko zahteva skrbniško dovoljenje.\n\nŽelite nadaljevati?
+Done: the audio input is now called "{0}". Restart WSJT-X to see it.	Končano: zvočni vhod se zdaj imenuje »{0}«. Znova zaženite WSJT-X, da ga boste videli.
+Renaming failed ({0}).\n\nBy hand: Sound control panel › Recording tab › "{1}" › Properties › name.	Preimenovanje ni uspelo ({0}).\n\nRočno: Nadzorna plošča Zvok › zavihek Snemanje › »{1}« › Lastnosti › ime.
+SDRLINK cable: WebSDR audio sent to "{0}"	Kabel SDRLINK: zvok WebSDR se pošilja v »{0}«
+SDRLINK cable: "{0}": {1}	Kabel SDRLINK: »{0}«: {1}
+ExpertSDR is running but does not answer on TCI port {0}: right-click "WebSDR volume" to change the port.	ExpertSDR teče, vendar se ne odziva na vratih TCI {0}: za spremembo vrat desno kliknite »Glasnost WebSDR«.
+SDRLink cannot mute ExpertSDR: ExpertSDR does not play through Windows sound (audio comes out of the radio or through ASIO), and its TCI server does not answer on port {0}.\n\nIn ExpertSDR, enable the TCI server (Options > TCI). If its port is not {0}, right-click Mute ExpertSDR to set it.	SDRLink ne more utišati programa ExpertSDR: ExpertSDR ne predvaja zvoka prek sistema Windows (zvok prihaja iz radijske postaje ali prek ASIO), njegov strežnik TCI pa se ne odziva na vratih {0}.\n\nV programu ExpertSDR vklopite strežnik TCI (Options > TCI). Če njegova vrata niso {0}, jih nastavite z desnim klikom na »Utišaj ExpertSDR«.
+"{0}" added to "{1}".	»{0}« dodano v »{1}«.
+This page is not in "{0}".	Te strani ni v »{0}«.
+Remove "{0}" from "{1}"?	Odstranim »{0}« iz »{1}«?
+Unexpected error, written to the log: {0}	Nepričakovana napaka, zapisana v dnevnik: {0}
+Memory "{0}" added to "{1}".	Pomnilnik »{0}« dodan v »{1}«.
+Memory "{0}": {1} kHz	Pomnilnik »{0}«: {1} kHz
+at {0} kHz	od {0} kHz
+from the start ({0} kHz): current frequency out of range	od začetka ({0} kHz): trenutna frekvenca je zunaj območja
+at memory {0}	od pomnilnika {0}
+from the start ({0}): current frequency not in the memories	od začetka ({0}): trenutne frekvence ni v pomnilnikih
+click in the page, stopped on {0} kHz	klik na stran, ustavljeno na {0} kHz
+Scan stopped: {0}	Iskanje ustavljeno: {0}
+Scan: {0}	Iskanje: {0}
+Cannot record: {0}	Snemanje ni mogoče: {0}
+Rig sound card "{0}" not available ({1}): recording the speakers	Zvočna kartica postaje »{0}« ni na voljo ({1}): snemanje zvočnikov
+Recording the sound of "{0}" (click REC to stop)	Snemanje zvoka iz »{0}« (za ustavitev kliknite REC)
+{0} (not connected)	{0} (ni priključena)
+REC: "{0}" will be recorded when only the rig is heard	REC: »{0}« bo posneta, ko se posluša samo postaja
+Writing "{0}": {1}%	Zapisovanje »{0}«: {1} %
+Recording saved: "{0}"	Posnetek shranjen: »{0}«
+Last {0} messages (click: hide or show this kind of message again, ✓ = hidden)	Zadnjih {0} sporočil (klik: skrij ali znova prikaži to vrsto sporočila, ✓ = skrito)
+Show all hidden messages again ({0})	Znova prikaži vsa skrita sporočila ({0})
+A new version of SDRLink is available: V{0}	Na voljo je nova različica SDRLink: V{0}
+Version in use: V{0}	Uporabljena različica: V{0}
+Latest published version: V{0}	Zadnja objavljena različica: V{0}
+Version {0} page (download, what's new):	Stran različice {0} (prenos, novosti):
+Interface:	Vmesnik:
+Brand:	Znamka:
+Model:	Model:
+Port:	Vrata:
+Baud rate:	Hitrost:
+Stop bits:	Stop biti:
+CI-V address (hex):	Naslov CI-V (hex):
+OmniRig rig:	Postaja OmniRig:
+Host:	Gostitelj:
+TX detection (HRD):	Zaznavanje TX (HRD):
+Hamlib model no.:	Št. modela Hamlib:
+Language:	Jezik:
+Sync:	Sinhr.:
+WebSDR offset (Hz):	Zamik WebSDR (Hz):
+restore after (ms):	obnovi po (ms):
+kHz:	kHz:
+Step:	Korak:
+WebSDR:	WebSDR:
+WebSDR volume:	Glasnost WebSDR:
+TRX volume:	Glasnost TRX:
+ExpertSDR volume:	Glasnost ExpertSDR:
+HDSDR volume:	Glasnost HDSDR:
+Open log	Odpri dnevnik
+Text size…	Velikost besedila…
+Import/Export ▾	Uvoz/Izvoz ▾
+…	…
+Download Hamlib…	Prenesi Hamlib…
+SDRLINK cable ▾	Kabel SDRLINK ▾
+Scan setup	Nastavitve iskanja
+▶ Scan	▶ Iskanje
+QSY	QSY
+Save	Shrani
+Memories	Pomnilniki
+▾	▾
+Go	Pojdi
+◀ Back	◀ Nazaj
+Reload	Znova naloži
+★ Add to favorites	★ Dodaj med priljubljene
+Remove from favorites	Odstrani iz priljubljenih
+Manage favorites…	Upravljaj priljubljene…
+Find WebSDRs…	Poišči WebSDR…
+Mute WebSDR	Utišaj WebSDR
+Mute TRX	Utišaj TRX
+⇄	⇄
+Mute ExpertSDR	Utišaj ExpertSDR
+Mute HDSDR	Utišaj HDSDR
+Auto-connect at startup	Samodejno poveži ob zagonu
+Dark mode	Temni način
+Check for updates	Preveri posodobitve
+RTS	RTS
+DTR	DTR
+Start rigctld:	Zaženi rigctld:
+Sync mode	Sinhroniziraj način
+Mute WebSDR while transmitting	Utišaj WebSDR med oddajanjem
+Auto notch (DNF)	Samodejni notch (DNF)
+Reduced view	Zmanjšan prikaz
+Mini view	Mini prikaz
+Always on top	Vedno na vrhu
+PTT view	PTT prikaz
+COM port (direct CAT)	Vrata COM (neposredni CAT)
+OmniRig	OmniRig
+TCI	TCI
+Ham Radio Deluxe	Ham Radio Deluxe
+Hamlib (rigctld)	Hamlib (rigctld)
+MOX/TX/PTT buttons	Gumbi MOX/TX/PTT
+MOX/VOX/TX/PTT buttons	Gumbi MOX/VOX/TX/PTT
+Both ways	Obojesmerno
+Rig → WebSDR	TRX → WebSDR
+WebSDR → Rig	WebSDR → TRX
+100 Hz	100 Hz
+250 Hz	250 Hz
+500 Hz	500 Hz
+1 kHz	1 kHz
+2.5 kHz	2,5 kHz
+5 kHz	5 kHz
+10 kHz	10 kHz
+Frequency (kHz):	Frekvenca (kHz):
+Mode:	Način:
+(mode unchanged)	(način nespremenjen)
+Edit…	Uredi…
+Frequency (kHz)	Frekvenca (kHz)
+Mode	Način
+Select a memory first.	Najprej izberite pomnilnik.
+Edit memory	Uredi pomnilnik
+{0} memory(ies). Click a memory to go there.	{0} pomnilnik(ov). Kliknite pomnilnik, da se nastavite nanj.
+Tuned to "{0}" ({1} kHz).	Nastavljeno na »{0}« ({1} kHz).
+Remove the memory "{0}"?	Odstranim pomnilnik »{0}«?
+Delete the list "{0}" and its {1} memory(ies)?	Izbrišem seznam »{0}« in njegovih {1} pomnilnikov?
+OmniRig is not installed (OmniRig.OmniRigX not found).	OmniRig ni nameščen (OmniRig.OmniRigX ni bil najden).
+Dark mode colour	Barva temnega načina
+Light mode colour	Barva svetlega načina
+SDRLink needs Microsoft .NET Framework 4.6.2 or later (4.8 recommended).\nIt is not installed on this PC.\n\nDownload and install .NET Framework 4.8 now?\n(a restart may be required, then start SDRLink again)	SDRLink potrebuje Microsoft .NET Framework 4.6.2 ali novejši (priporočeno 4.8).\nNa tem računalniku ni nameščen.\n\nŽelite zdaj prenesti in namestiti .NET Framework 4.8?\n(morda bo potreben ponovni zagon, nato znova zaženite SDRLink)
+SDRLink - missing component	SDRLink - manjkajoča komponenta
+SDRLink needs the Microsoft Edge WebView2 Runtime to display WebSDRs.\nIt is not installed on this PC.\n\nDownload and install WebView2 now? (free, about 2 MB)	SDRLink za prikaz WebSDR potrebuje Microsoft Edge WebView2 Runtime.\nNa tem računalniku ni nameščen.\n\nŽelite zdaj prenesti in namestiti WebView2? (brezplačno, približno 2 MB)
+Download or installation failed:\n	Prenos ali namestitev ni uspela:\n
+\n\nThe official download page will open:\n	\n\nOdprla se bo uradna stran za prenos:\n
+the audio output does not answer	zvočni izhod se ne odziva
+recording too long for the WAV format (4 GB at most)	posnetek je predolg za format WAV (največ 4 GB)
+Save the recording	Shrani posnetek
+Folder:	Mapa:
+Format:	Oblika:
+Browse…	Prebrskaj…
+Save file	Shrani
+Delete	Izbriši
+Delete this recording without saving it?	Želite izbrisati ta posnetek, ne da bi ga shranili?
+compressed, plays everywhere	stisnjeno, predvaja se povsod
+lossless, large file	brez izgub, velika datoteka
+lossless, compressed	brez izgub, stisnjeno
+Folder where the recording is saved	Mapa, v katero se shrani posnetek
+Enter a name for the file.	Vnesite ime datoteke.
+Cannot create the folder: 	Mape ni mogoče ustvariti: 
+unsupported audio format ({0} bits, {1} Hz)	nepodprta oblika zvoka ({0} bitov, {1} Hz)
+Windows MP3 encoder not available (0x{0:X8}): choose WAV or FLAC	Kodirnik MP3 sistema Windows ni na voljo (0x{0:X8}): izberite WAV ali FLAC
+Recording length: {0}	Dolžina posnetka: {0}
+"{0}" already exists. Replace it?	»{0}« že obstaja. Ga želite zamenjati?
+Full reset (all settings, memories and colours are lost)	Popolna ponastavitev (izgubijo se vse nastavitve, pomnilniki in barve)
+SDRLink goes back to how it was when first installed: starting WebSDR favorites, no memory, no scan, original colours, browser data deleted.	SDRLink postane kot ob prvi namestitvi: začetne priljubljene WebSDR, brez pomnilnikov, brez iskanja, prvotne barve, izbrisani podatki brskalnika.
+Partial reset:	Delna ponastavitev:
+Colours (buttons, REC, palette)	Barve (gumbi, REC, paleta)
+WebSDR (favorites and favorite lists, back to the starting ones)	WebSDR (priljubljene in seznami priljubljenih, vrnjeni na začetne)
+Configuration (rig, interface, sync, audio, display, language, name…)	Konfiguracija (postaja, vmesnik, sinhronizacija, zvok, prikaz, jezik, ime…)
+Built-in browser data (cache, cookies, settings kept by the WebSDR sites)	Podatki vgrajenega brskalnika (predpomnilnik, piškotki, nastavitve, ki jih hranijo strani WebSDR)
+Worth trying if the WebSDR pages no longer show (empty window, as if there were no Internet).	Vredno poskusiti, če se strani WebSDR ne prikazujejo več (prazno okno, kot brez interneta).
+Reset	Ponastavi
+SDRLink will then restart. The current settings are kept in {0} (Import/Export can load them back). SDRLink updates never reset anything.	SDRLink se bo nato znova zagnal. Trenutne nastavitve se hranijo v {0} (Uvoz/izvoz jih lahko znova naloži). Posodobitve SDRLink nikoli ničesar ne ponastavijo.
+Connecting...	Povezovanje...
+Connected, waiting for the rig...	Povezano, čakanje na postajo...
+Rig online	Postaja povezana
+The rig does not answer (check port, baud rate, CI-V address, CAT menu)	Postaja se ne odziva (preverite vrata, hitrost, naslov CI-V, meni CAT)
+Error: 	Napaka: 
+Profile:	Profil:
+Rename	Preimenuj
+Scan type:	Vrsta iskanja:
+Frequencies	Frekvence
+Start (kHz):	Začetek (kHz):
+End (kHz):	Konec (kHz):
+Time on each frequency:	Čas na vsaki frekvenci:
+Skipped ranges (from … to … kHz):	Izpuščena območja (od … do … kHz):
++ Skipped range	+ Izpuščeno območje
+Memories to scan:	Pomnilniki za iskanje:
+Time on each memory:	Čas na vsakem pomnilniku:
+(no memory: Memories button)	(ni pomnilnikov: gumb Pomnilniki)
+Start scan	Začni iskanje
+from	od
+to	do
+First type a profile name in the "Profile" box.	Najprej vpišite ime profila v polje »Profil«.
+First choose a profile in the list, then type its new name in the box and click Rename.	Najprej na seznamu izberite profil, nato v polje vpišite njegovo novo ime in kliknite Preimenuj.
+Choose in the list the profile to delete.	Na seznamu izberite profil, ki ga želite izbrisati.
+Enter different start and end frequencies, in kHz (e.g. 7000 and 7200).	Vnesite različni začetno in končno frekvenco v kHz (npr. 7000 in 7200).
+All frequencies from start to end are in skipped ranges.	Vse frekvence od začetka do konca so v izpuščenih območjih.
+Check at least one memory to scan.	Označite vsaj en pomnilnik za iskanje.
+memories: {0}, {1}	pomnilniki: {0}, {1}
+skipped ranges: {0}	izpuščena območja: {0}
+{0} s	{0} s
+{0} min	{0} min
+Replace the profile "{0}" with the settings shown?	Zamenjam profil »{0}« s prikazanimi nastavitvami?
+{0} profiles at most: delete one first.	Največ {0} profilov: najprej izbrišite enega.
+The profile "{0}" already exists.	Profil »{0}« že obstaja.
+Delete the profile "{0}"?	Izbrišem profil »{0}«?
+Skipped range no. {0}: enter two frequencies in kHz (e.g. 7097 and 7103).	Izpuščeno območje št. {0}: vnesite dve frekvenci v kHz (npr. 7097 in 7103).
+No TCI server at 	Ni strežnika TCI na 
+TCI connection lost	Povezava TCI izgubljena
+unavailable	ni na voljo
+unexpected format	nepričakovana oblika
+Find WebSDRs (France and neighbouring countries)	Poišči WebSDR (Francija in sosednje države)
+All	Vse
+Max distance from the centre of France (km):	Najv. razdalja od središča Francije (km):
+Filter:	Filter:
+Type:	Vrsta:
+Location	Lokacija
+Country	Država
+Users	Upor.
+Add checked to favorites	Dodaj označene med priljubljene
+Refresh	Osveži
+Searching directories (websdr.org, KiwiSDR, ReceiverBook)…	Iskanje po imenikih (websdr.org, KiwiSDR, ReceiverBook)…
+Please select a receiver in the list first.	Najprej izberite sprejemnik na seznamu.
+Please check the receivers to add first.	Najprej označite sprejemnike, ki jih želite dodati.
+Add to favorites	Dodaj med priljubljene
+{0} receiver(s) shown, {1} checked, {2} already in favorites hidden   —   sources: 	Prikazani sprejemniki: {0}, označeni: {1}, skrite (že med priljubljenimi): {2}   —   viri: 
+{0} favorite(s) added to "{1}". You can rename them in "Manage favorites…".	Dodane priljubljene: {0} (seznam »{1}«). Preimenujete jih lahko v »Upravljaj priljubljene…«.
+Profile name	Ime profila
+Noise reducer (DNR)	Zmanjševalnik šuma (DNR)
+Check at startup	Preveri ob zagonu
+Name or callsign for WebSDRs	Ime ali klicni znak za WebSDR
+Import: this file does not contain SDRLink or PhoneSDRLink settings	Uvoz: ta datoteka ne vsebuje nastavitev SDRLink ali PhoneSDRLink
+Configuration (display, language, name…)	Konfiguracija (prikaz, jezik, ime…)
+Favorites, memories and scan profiles already in the app:	Priljubljene, pomnilniki in profili iskanja, ki so že v aplikaciji:
+Full reset (all settings, favorites and memories are lost)	Popolna ponastavitev (vse nastavitve, priljubljene in pomnilniki bodo izgubljeni)
+Full reset: all settings, favorites, memories and scans will be lost.	Popolna ponastavitev: vse nastavitve, priljubljene, pomnilniki in iskanja bodo izgubljeni.
+⚠ Warning	⚠ Opozorilo
+Continue?	Nadaljujem?
+WebSDR address	Naslov WebSDR
+Check a single favorite.	Označite samo eno priljubljeno.
+Tick to add to favorites; long-press a receiver to listen to it.	Označite za dodajanje med priljubljene; dolgo pritisnite sprejemnik, da ga poslušate.
+◀ swipe: − frequency | + frequency ▶	◀ podrsajte: − frekvenca | + frekvenca ▶
+🔇 Muted	🔇 Utišano
+The page crashed: reloading	Stran se je sesula: ponovno nalaganje
+Phone call: WebSDR sound muted	Telefonski klic: zvok WebSDR utišan
+PhoneSDRLink: updates	PhoneSDRLink: posodobitve
+You are using the latest version.	Uporabljate najnovejšo različico.
+Sort by:	Razvrsti po:
+🔒 Locked: press Lock to change	🔒 Zaklenjeno: za spremembe pritisnite Ključavnico
+Mute	Utišaj
+INIT: restarting the WebSDR	INIT: ponovni zagon WebSDR
+Lock	Ključavnica
+This page cannot be displayed in this app	Te strani v tej aplikaciji ni mogoče prikazati
+Keep the screen on	Ne ugasni zaslona
+Spectrum zoom (1 kHz per mm)	Povečava spektra (1 kHz na mm)
+Cannot record: no audio	Snemanje ni mogoče: ni zvoka
+Cannot record: 	Snemanje ni mogoče:
+The recordings are in Music/PhoneSDRLink	Posnetki so v mapi Glasba/PhoneSDRLink
+Listening to "{0}"	Poslušate »{0}«
+{0} minutes	{0} minut
+Cancel the timer	Prekliči časovnik
+Other duration (minutes)…	Drugo trajanje (minute)…
+Cut the sound and close the application in:	Utišaj zvok in zapri aplikacijo čez:
+Duration in minutes	Trajanje v minutah
+Invalid duration (1 to 1440 minutes).	Neveljavno trajanje (od 1 do 1440 minut).
+At the same time as the sound ({0} min)	Hkrati z zvokom ({0} min)
+{0} min (after the sound is cut)	{0} min (po utišanju zvoka)
+The recording in progress stops in:	Snemanje v teku se ustavi čez:
+Stop the recording in (minutes)	Ustavi snemanje čez (minute)
+The sound will be cut and the application closed in {0} min	Zvok bo utišan in aplikacija zaprta čez {0} min
+(recording stopped in {0} min)	(snemanje se ustavi čez {0} min)
+Timer cancelled	Časovnik preklican
+Sound cut; the application will close when the recording ends	Zvok utišan; aplikacija se bo zaprla ob koncu snemanja
+Cannot set the bandwidth: no active WebSDR	Pasovne širine ni mogoče nastaviti: ni aktivnega WebSDR
+WebSDR default filter	Privzeti filter WebSDR
+Other value (kHz)…	Druga vrednost (kHz)…
+Signal bandwidth:	Pasovna širina signala:
+Bandwidth in kHz (0.3 to 12)	Pasovna širina v kHz (od 0,3 do 12)
+Invalid value (0.3 to 12 kHz).	Neveljavna vrednost (od 0,3 do 12 kHz).
+Bandwidth: WebSDR default filter	Pasovna širina: privzeti filter WebSDR
+Bandwidth: {0}	Pasovna širina: {0}
+The recording continues on the new WebSDR	Snemanje se nadaljuje na novem WebSDR
+Check for updates at startup	Ob zagonu preveri posodobitve
+PhoneSDRLink V{0} is available (you are using V{1}).	PhoneSDRLink V{0} je na voljo (uporabljate V{1}).
+Update available	Posodobitev je na voljo
+Download and install now? Android will ask for confirmation.	Prenesem in namestim zdaj? Android bo zahteval potrditev.
+Install	Namesti
+Open the download page?	Odprem stran za prenos?
+Downloading the update…	Prenašanje posodobitve …
+Update failed: opening the download page	Posodobitev ni uspela: odpira se stran za prenos
+Update installation cancelled or failed	Namestitev posodobitve je bila preklicana ali ni uspela
+Search the list…	Iskanje po seznamu…
+Bandwidth in kHz (0.1 to 15)	Pasovna širina v kHz (0,1 do 15)
+Invalid value (0.1 to 15 kHz).	Neveljavna vrednost (0,1 do 15 kHz).
+Automatic WebSDR reset	Samodejna ponastavitev WebSDR
+Reloads the WebSDR if the sound has been lost for 30 s (unless volume is zero or muted).	Znova naloži WebSDR, če zvoka ni 30 s (razen pri glasnosti nič ali utišanju).
+No sound for 30 s: the WebSDR is reloaded.	Brez zvoka 30 s: WebSDR se znova naloži.
+Main screen colours:	Barve glavnega zaslona:
+Button background	Ozadje gumbov
+Button text	Besedilo gumbov
+Frequency text	Besedilo frekvence
+Frequency background	Ozadje frekvence
+Tuning bar foreground	Ospredje nastavitvene vrstice
+Tuning bar background	Ozadje nastavitvene vrstice
+Default colours	Privzete barve
+Choose a colour	Izberite barvo
+Same colour as its counterpart (text would vanish): pick another one	Enaka barva kot nasprotni element (besedilo bi izginilo): izberite drugo
+Colours	Barve
+Colours…	Barve…
+General background	Splošno ozadje
+Custom colour (RGB)	Barva po meri (RGB)
+G	G
+Headset button: stop the scan	Gumb slušalk: ustavi iskanje
+Pressing the earphone or headset button stops the scan; pressing again resumes it.	Pritisk gumba slušalk ustavi iskanje; ponovni pritisk ga nadaljuje.
+headset button	gumb slušalk
+Back one step: {0}	Korak nazaj: {0}
+Headset buttons (stop / start the scan)	Gumbi slušalk (ustavitev / zagon iskanja)
+Earphone or headset button: stops the scan, then starts it again; a double press while it is stopped goes back one step. Unticked: the headset buttons are ignored.	Gumb slušalk: ustavi iskanje in ga znova zažene; dvojni pritisk med ustavitvijo gre en korak nazaj. Brez kljukice: gumbi slušalk so prezrti.
+Quit the app	Izhod iz aplikacije
+Quit PhoneSDRLink? The sound and the scan stop.	Zapreti PhoneSDRLink? Zvok in iskanje se ustavita.
+Quit	Izhod
+FT8 / FreeDV decoder…	Dekoder FT8 / FreeDV…
+Decoder	Dekoder
+Analyses the WebSDR sound continuously, even when muted. FT8: USB or DATA mode, on an FT8 frequency (7.074, 14.074 MHz…); the phone clock must be accurate. FreeDV RADE: USB mode, on a RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	Zvok WebSDR se nenehno analizira, tudi ko je utišan. FT8: način USB ali DATA, na frekvenci FT8 (7.074, 14.074 MHz…); ura telefona mora biti točna. FreeDV RADE: način USB, na signalu RADE (14.236 MHz…); dekodiran govor nadomesti zvok WebSDR.
+UTC time · DT (s) · audio frequency (Hz) · message	Čas UTC · DT (s) · zvočna frekvenca (Hz) · sporočilo
+Starting…	Zagon…
+FT8: listening	FT8: posluša
+Decoder not available on this phone	Dekoder na tem telefonu ni na voljo
+Decoder stopped	Dekoder ustavljen
+No sound to decode in this page	Na tej strani ni zvoka za dekodiranje
+FreeDV RADE needs a 64-bit phone	FreeDV RADE zahteva 64-bitni telefon
+in sync (SNR {0} dB)	sinhronizirano (SNR {0} dB)
+signal lost	signal izgubljen
+in sync	sinhronizirano
+offset	odmik
+searching for the signal…	iskanje signala…
+FT8: {0} slots, {1} messages, delay {2} s	FT8: {0} ciklov, {1} sporočil, zakasnitev {2} s
+Stop	Ustavi
+FT8 / FT4 / CW / RTTY / FreeDV decoder…	Dekoder FT8 / FT4 / CW / RTTY / FreeDV…
+Decoder colours (the two FT8 / FT4 periods):	Barve dekoderja (dve obdobji FT8 / FT4):
+Decoder: period 1	Dekoder: obdobje 1
+Decoder: period 2	Dekoder: obdobje 2
+The WebSDR sound is analysed continuously, even when muted. FT8 / FT4: USB or DATA mode, on an FT8 or FT4 frequency (7.074 / 7.0475, 14.074 / 14.080 MHz…); the phone clock must be accurate. CW: CW or USB mode, on a CW signal. RTTY: USB or LSB mode (at least 500 Hz bandwidth), on an RTTY signal (14.080 to 14.099 MHz…). FreeDV RADE: USB mode, on a RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	Zvok WebSDR se nenehno analizira, tudi ko je utišan. FT8 / FT4: način USB ali DATA, na frekvenci FT8 ali FT4 (7.074 / 7.0475, 14.074 / 14.080 MHz…); ura telefona mora biti točna. CW: način CW ali USB, na signalu CW. RTTY: način USB ali LSB (najmanj 500 Hz pasovne širine), na signalu RTTY (14.080 do 14.099 MHz…). FreeDV RADE: način USB, na signalu RADE (14.236 MHz…); dekodiran govor nadomesti zvok WebSDR.
+UTC time · DT (s) · audio frequency (Hz) · message (FT8, FT4); UTC time · text (CW, RTTY)	Čas UTC · DT (s) · zvočna frekvenca (Hz) · sporočilo (FT8, FT4); čas UTC · besedilo (CW, RTTY)
+Show the latest messages on the main screen	Prikaži zadnja sporočila na glavnem zaslonu
+{3}: {0} slots, {1} messages, delay {2} s	{3}: {0} ciklov, {1} sporočil, zakasnitev {2} s
+listening	posluša
+reversed	obrnjeno
+Settings (SET)…	Nastavitve (SET)…
+CW settings (applied immediately):	Nastavitve CW (uporabijo se takoj):
+Automatic tone	Samodejni ton
+Automatic speed	Samodejna hitrost
+Tone: {0} Hz	Ton: {0} Hz
+Filter: {0} Hz	Filter: {0} Hz
+Speed: {0} WPM	Hitrost: {0} WPM
+Detection threshold: {0} %	Prag zaznave: {0} %
+Squelch (signal / noise): ×{0}	Squelch (signal / šum): ×{0}
+Letter gap: {0} dots	Razmik med črkami: {0} pik
+Word gap: {0} dots	Razmik med besedami: {0} pik
+Default values	Privzete vrednosti
+Filter follows the speed	Filter sledi hitrosti
+Drift tracking (AFC)	Sledenje odmiku (AFC)
+AGC (fading): {0}	AGC (fading): {0}
+slow	počasen
+medium	srednji
+fast	hiter
+RTTY settings (applied immediately):	Nastavitve RTTY (uporabijo se takoj):
+Speed (baud rate)	Hitrost (baud)
+Shift between the two tones	Razmik med dvema tonoma
+Polarity	Polariteta
+Automatic	Samodejno
+Normal (mark = low tone)	Običajna (mark = nizek ton)
+Reversed	Obrnjena
+Automatic frequency	Samodejna frekvenca
+Low tone: {0} Hz	Nizek ton: {0} Hz
+A space returns to letters (UOS)	Presledek vrne na črke (UOS)
+Normal listening all the time; as soon as FreeDV RADE frames are decoded, the sound switches to the decoded speech. Suspended while another decoder is active, resumed as soon as it stops.	Stalno običajno poslušanje; takoj ko se dekodirajo okvirji FreeDV RADE, se zvok preklopi na dekodiran govor. Začasno ustavljeno, medtem ko je aktiven drug dekoder, in nadaljevano, ko se ta ustavi.
+Audio frequency: {0} Hz	Zvočna frekvenca: {0} Hz
+Automatic frequency (strongest signal)	Samodejna frekvenca (najmočnejši signal)
+Bottom of the screen	Spodnji del zaslona
+Cut the sound in:	Izklopi zvok čez:
+FT8 / FT4 / CW / RTTY / PSK31 / SSTV / FreeDV decoder…	Dekoder FT8 / FT4 / CW / RTTY / PSK31 / SSTV / FreeDV…
+Folder: Android/data/fr.f5pbg.phonesdrlink/files/Pictures/SSTV	Mapa: Android/data/fr.f5pbg.phonesdrlink/files/Pictures/SSTV
+No application can open the folder: look in Pictures › PhoneSDRLink	Nobena aplikacija ne more odpreti mape: poglejte v Pictures › PhoneSDRLink
+Open the folder of saved pictures	Odpri mapo shranjenih slik
+PSK31 settings (applied immediately):	Nastavitve PSK31 (uveljavljene takoj):
+SSTV image saved: 	Slika SSTV shranjena:
+Save the pictures automatically (Pictures › PhoneSDRLink)	Slike shranjuj samodejno (Pictures › PhoneSDRLink)
+Speed	Hitrost
+Squelch (phase coherence): {0} %	Squelch (fazna koherenca): {0} %
+The recording in progress stops and the application closes in:	Snemanje v teku se ustavi in aplikacija se zapre čez:
+The sound will be cut in {0} min; the recording will stop and the application close in {1} min	Zvok bo izklopljen čez {0} min; snemanje se bo ustavilo in aplikacija se bo zaprla čez {1} min
+Top of the screen	Zgornji del zaslona
+Tuning bar	Vrstica za uglaševanje
+UTC time · DT (s) · audio frequency (Hz) · message (FT8, FT4); UTC time · text (CW, RTTY, PSK31); UTC time · picture mode (SSTV)	Čas UTC · DT (s) · zvočna frekvenca (Hz) · sporočilo (FT8, FT4); čas UTC · besedilo (CW, RTTY, PSK31); čas UTC · način slike (SSTV)
+could not save	shranjevanje ni uspelo
+image complete	slika popolna
+image saved: 	slika shranjena:
+listening at %.0f Hz	poslušanje na %.0f Hz
+searching for a signal…	iskanje signala…
+signal at %.0f Hz	signal na %.0f Hz
+too short, not saved	prekratko, ni shranjeno
+unsupported mode (VIS %d)	nepodprt način (VIS %d)
+The WebSDR sound is analysed continuously, even when muted. FT8 / FT4: USB or DATA mode, on an FT8 or FT4 frequency (7.074 / 7.0475, 14.074 / 14.080 MHz…); the phone clock must be accurate. CW: CW or USB mode, on a CW signal. RTTY: USB or LSB mode (at least 500 Hz bandwidth), on an RTTY signal (14.080 to 14.099 MHz…). PSK31: USB mode, on a PSK31 signal (14.070, 7.035, 3.580 MHz…), the audio frequency is found automatically. SSTV: USB mode (at least 2.4 kHz bandwidth), on an SSTV frequency (14.230, 7.033, 3.730 MHz…); the mode is recognised automatically, the picture is shown and saved when it ends. FreeDV RADE: USB mode, on a RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	Zvok WebSDR se neprestano analizira, tudi ko je utišan. FT8 / FT4: način USB ali DATA, na frekvenci FT8 ali FT4 (7,074 / 7,0475, 14,074 / 14,080 MHz…); ura telefona mora biti točna. CW: način CW ali USB, na signalu CW. RTTY: način USB ali LSB (pasovna širina vsaj 500 Hz), na signalu RTTY (14,080 do 14,099 MHz…). PSK31: način USB, na signalu PSK31 (14,070, 7,035, 3,580 MHz…), zvočna frekvenca se najde samodejno. SSTV: način USB (pasovna širina vsaj 2,4 kHz), na frekvenci SSTV (14,230, 7,033, 3,730 MHz…); način se prepozna samodejno, slika se prikaže in ob koncu shrani. FreeDV RADE: način USB, na signalu RADE (14,236 MHz…); dekodirani govor nadomesti zvok WebSDR.
+CW or USB mode, on a CW signal. Settings (tone, filter, speed, thresholds…) under the text.	Način CW ali USB, na signalu CW. Nastavitve (ton, filter, hitrost, pragovi…) pod besedilom.
+Received text (reception frame): it will appear here.	Prejeto besedilo (okvir sprejema): prikazalo se bo tukaj.
+The WebSDR sound is analysed continuously, even when muted.	Zvok WebSDR se nenehno analizira, tudi ko je utišan.
+USB mode (at least 2.4 kHz bandwidth), on an SSTV frequency (14.230, 7.033, 3.730 MHz…); the picture mode is recognised automatically, the picture builds up line by line and is saved when it ends.	Način USB (pasovna širina vsaj 2,4 kHz), na frekvenci SSTV (14.230, 7.033, 3.730 MHz…); način slike se prepozna samodejno, slika se gradi vrstico za vrstico in se shrani ob koncu.
+USB mode, on a FreeDV RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	Način USB, na signalu FreeDV RADE (14.236 MHz…); dekodiran govor nadomesti zvok WebSDR.
+USB mode, on a JT9 frequency (14.078, 7.078, 3.578 MHz…). 1-minute slots; the phone clock must be accurate.	Način USB, na frekvenci JT9 (14.078, 7.078, 3.578 MHz…). Časovne reže po 1 minuto; ura telefona mora biti točna.
+USB mode, on a PSK31 signal (14.070, 7.035, 3.580 MHz…); the audio frequency is found automatically (or set by hand). PSK63 possible.	Način USB, na signalu PSK31 (14.070, 7.035, 3.580 MHz…); zvočna frekvenca se najde samodejno (ali nastavi ročno). PSK63 mogoč.
+USB mode, on a WSPR frequency (14.0956, 7.0386, 10.1387 MHz…: carrier frequency + 1500 Hz). 2-minute slots; the phone clock must be accurate; first results at the end of the first slot.	Način USB, na frekvenci WSPR (14.0956, 7.0386, 10.1387 MHz…: frekvenca nosilca + 1500 Hz). Časovne reže po 2 minuti; ura telefona mora biti točna; prvi rezultati ob koncu prve reže.
+USB or DATA mode, on an FT8 (7.074, 14.074 MHz…) or FT4 (7.0475, 14.080 MHz…) frequency. The phone clock must be accurate.	Način USB ali DATA, na frekvenci FT8 (7.074, 14.074 MHz…) ali FT4 (7.0475, 14.080 MHz…). Ura telefona mora biti točna.
+USB or LSB mode (at least 500 Hz bandwidth), on an RTTY signal (14.080 to 14.099 MHz…). Settings under the text.	Način USB ali LSB (pasovna širina vsaj 500 Hz), na signalu RTTY (od 14.080 do 14.099 MHz…). Nastavitve pod besedilom.
+UTC time · DT (s) · audio frequency (Hz) · message. The two periods (even and odd) are shown in two colours.	Čas UTC · DT (s) · zvočna frekvenca (Hz) · sporočilo. Obe periodi (sodo in liho) sta prikazani v dveh barvah.
+UTC time · SNR (dB) · DT (s) · audio frequency (Hz) · callsign, locator, power (dBm).	Čas UTC · SNR (dB) · DT (s) · zvočna frekvenca (Hz) · klicni znak, lokator, moč (dBm).
+UTC time · SNR (dB) · DT (s) · audio frequency (Hz) · message.	Čas UTC · SNR (dB) · DT (s) · zvočna frekvenca (Hz) · sporočilo.
+UTC time · picture mode.	Čas UTC · način slike.
+UTC time · text.	Čas UTC · besedilo.
+FT8 / FT4 / WSPR / JT9 / CW / RTTY / PSK31 / SSTV / FreeDV decoder…	Dekoder FT8 / FT4 / WSPR / JT9 / CW / RTTY / PSK31 / SSTV / FreeDV…
+(original position)	(izvirni položaj)
+Asks the WebSDR for a larger audio output buffer: more latency, in the hope of removing small dropouts. The WebSDR is reloaded when the value is changed.	Od WebSDR zahteva večji izhodni zvočni medpomnilnik: večja zakasnitev v upanju, da se odpravijo majhne prekinitve zvoka. WebSDR se ponovno naloži, ko se vrednost spremeni.
+Audio buffer: {0} ms; reloading the WebSDR	Zvočni medpomnilnik: {0} ms; ponovno nalaganje WebSDR
+Bottom left	Spodaj levo
+Bottom right	Spodaj desno
+Copy "{0}" to ▸	Kopiraj "{0}" v ▸
+Digital modes	Digitalne vrste dela
+Extra audio buffer (test)	Dodaten zvočni medpomnilnik (test)
+IARU Region 1 (Europe, Africa)	IARU Regija 1 (Evropa, Afrika)
+IARU Region 2 (Americas)	IARU Regija 2 (Amerika)
+IARU Region 3 (Asia-Pacific)	IARU Regija 3 (Azija in Pacifik)
+INIT + − buttons	Gumbi INIT + −
+None (original setting)	Brez (izvirna nastavitev)
+Top left	Zgoraj levo
+Top right	Zgoraj desno
+Usual {0} frequencies, {1}: they follow the decoder mode. Click to go there (long press: copy to a list).	Običajne frekvence {0}, {1}: sledijo načinu dekoderja. Kliknite za skok tja (dolg pritisk: kopiraj na seznam).
+horizontal	vodoravno
+vertical	navpično
+Active digital mode (frequency box)	Aktivni digitalni način (polje frekvence)
+Detection threshold (applied immediately):	Prag zaznavanja (uporabi se takoj):
+normal (original)	običajno (izvirno)
+slightly more sensitive	nekoliko bolj občutljivo
+sensitive	občutljivo
+very sensitive	zelo občutljivo
+maximum (risk of false detections)	največje (tveganje lažnih zaznav)
+Weak-signal sensitivity: {0}	Občutljivost za šibke signale: {0}
+The higher the value, the more the start code, the sync pulses and the lines are accepted with little signal.	Višja kot je vrednost, lažje se pri šibkem signalu sprejmejo začetna koda, sinhronizacijski impulzi in vrstice.
+— signal found again, line	— signal ponovno najden, vrstica
+— start missing, picked up in progress	— začetek manjka, zajeto med potekom
+Sensitivity	Občutljivost
+Data loss	Izguba podatkov
+Sensitivity (1 to 10): the higher the number, the weaker the signals the decoder accepts (start code, sync pulses, lines), at the risk of a few false detections. Data loss (1 to 10): how long the decoder keeps going with a picture when the signal disappears (3 s at 1, 12 s at 4, 120 s at 10); if the signal comes back in that time, the picture resumes at the right line and the lost lines stay grey; after that time the picture is saved as it is and the decoder listens again (it then finds the mode by itself).	Občutljivost (od 1 do 10): večja ko je številka, šibkejše signale dekoder sprejme (začetna koda, sinhronizacijski impulzi, vrstice), s tveganjem nekaj napačnih zaznav. Izguba podatkov (od 1 do 10): kako dolgo dekoder nadaljuje s sliko, ko signal izgine (3 s pri 1, 12 s pri 4, 120 s pri 10); če se signal v tem času vrne, se slika nadaljuje na pravilni vrstici, izgubljene vrstice pa ostanejo sive; po tem času se slika shrani, kakršna je, in dekoder spet posluša (nato sam najde način).
+Sensitivity (1 to 10): the higher the number, the weaker the signals the decoder accepts (start code, sync pulses, lines), at the risk of a few false detections.	Občutljivost (1 do 10): višja ko je številka, šibkejše signale sprejme dekoder (začetna koda, sinhronizacijski impulzi, vrstice), s tveganjem nekaj napačnih zaznav.
+Data loss (1 to 10): how long the decoder keeps going with a picture when the signal disappears (3 s at 1, 12 s at 4, 120 s at 10). If the signal comes back in that time, the picture resumes at the right line and the lost lines stay grey. After that time the picture is saved as it is and the decoder listens again (it then finds the mode by itself).	Izguba podatkov (1 do 10): kako dolgo dekoder nadaljuje s sliko, ko signal izgine (3 s pri 1, 12 s pri 4, 120 s pri 10). Če se signal v tem času vrne, se slika nadaljuje na pravi vrstici, izgubljene vrstice pa ostanejo sive. Po tem času se slika shrani takšna, kot je, dekoder pa spet posluša (način nato najde sam).
+USB mode, on a FreeDV RADE V2 signal (FreeDV 3.0). Warning: V2 is still in development (waveform and neural networks may change, not compatible with FreeDV 2.x's V1): this version uses a snapshot of the sources of 6 November 2026 and may not decode future V2 signals. The decoded speech replaces the WebSDR sound.	Način USB, na signalu FreeDV RADE V2 (FreeDV 3.0). Opozorilo: V2 je še v razvoju (oblika valovanja in nevronske mreže se lahko spremenijo, ni združljiv z V1 iz FreeDV 2.x): ta različica uporablja posnetek izvorne kode z dne 6. novembra 2026 in morda ne bo dekodirala prihodnjih signalov V2. Dekodirani govor nadomesti zvok WebSDR.
+Slow (30 s)	Počasi (30 s)
+Normal (15 s)	Običajno (15 s)
+Fast (10 s)	Hitro (10 s)
+USB mode, on a JS8Call frequency (14.078, 7.078, 3.578 MHz…). Receive only: heartbeat frames, directed messages, free text. Choose the transmitter's speed (the Speed list under the text): Slow (30 s slots), Normal (15 s), Fast (10 s), Turbo (6 s), Ultra (4 s); it must be the same as the station you listen to. The phone clock must be accurate.	Način USB, na frekvenci JS8Call (14.078, 7.078, 3.578 MHz…). Samo sprejem: okvirji heartbeat, naslovljena sporočila, prosto besedilo. Izberite hitrost oddajnika (seznam Hitrost pod besedilom): Počasi (reže po 30 s), Običajno (15 s), Hitro (10 s), Turbo (6 s), Ultra (4 s); biti mora enaka kot pri postaji, ki jo poslušate. Ura telefona mora biti točna.
+UTC time · SNR (dB) · DT (s) · audio frequency (Hz) · frame (sender callsign: addressee or command, text). The two periods (even and odd) are shown in two colours.	Čas UTC · SNR (dB) · DT (s) · zvočna frekvenca (Hz) · okvir (klicni znak pošiljatelja: naslovnik ali ukaz, besedilo). Obdobji (sodo in liho) sta prikazani v dveh barvah.
+Highlight	Poudarjanje
+USB or DATA mode, on an FT2 frequency (3.578, 7.052, 14.084 MHz…). FT2 is FT4 at double speed: 3.75 s slots, 2.5 s messages, 170 Hz wide. The phone clock must be accurate. Reception only; weak signals decode less well than in FT4 (shorter symbols).	Način USB ali DATA, na frekvenci FT2 (3.578, 7.052, 14.084 MHz…). FT2 je FT4 z dvojno hitrostjo: reže po 3.75 s, sporočila po 2.5 s, širina 170 Hz. Ura telefona mora biti točna. Samo sprejem; šibke signale dekodira slabše kot FT4 (krajši simboli).
+Validate	Potrdi
+Back	Nazaj
+Highlight: callsigns or texts to spot, separated by commas	Poudarjanje: klicni znaki ali besedila za opaziti, ločena z vejicami
+Finger ring: delay between two wheel strokes to accelerate	Prstan: zakasnitev med dvema premikoma kolesca za pospešitev
+Two wheel strokes in the same direction closer together than this delay start the fast scroll; otherwise each stroke is a single step.	Dva premika kolesca v isto smer, ki sta bliže drug drugemu od te zakasnitve, sprožita hitro pomikanje; sicer je vsak premik en sam korak.
+Headset / Wheel	Slušalke / Kolesce
+Finger ring: speed of the fast scroll (100 % = original speed)	Prstan: hitrost hitrega pomikanja (100 % = prvotna hitrost)
+Speed reached when several wheel strokes follow each other: from almost zero (10 %) to 150 %; 100 % is the original speed.	Hitrost, dosežena, ko si zaporedoma sledi več sunkov kolesca: od skoraj nič (10 %) do 150 %; 100 % je prvotna hitrost.
+Reception buffer	Sprejemni medpomnilnik
+Auto frequency change for digital modes	Samodejna sprememba frekvence za digitalne načine
+When a decoder is started, tunes to the nearest frequency (and mode) of that decoder's "Digital modes" list.	Ob zagonu dekodirnika se nastavi na najbližjo frekvenco (in način) s seznama »Digitalni načini« tega dekodirnika.
+USB mode, on an Olivia signal (calling 8/250: 14.0729, 7.0729, 3.5729 MHz…; 16/500 and 32/1000 a little higher, around 14.075 and 14.106 MHz). Set the transmitter's number of tones and bandwidth (lists under the text): they must be the same as its own; common formats: 8/250, 16/500, 32/1000. The signal's centre is found automatically in the spectrum (or fixed by hand). The text appears in blocks, a few seconds after synchronisation; the signal can even be well below the noise. Receive only.	Način USB, na signalu Olivia (klic 8/250: 14.0729, 7.0729, 3.5729 MHz…; 16/500 in 32/1000 malo višje, okoli 14.075 in 14.106 MHz). Nastavite število tonov in pasovno širino oddajnika (seznama pod besedilom): biti morata enaka njegovima; običajni formati: 8/250, 16/500, 32/1000. Središče signala se samodejno najde v spektru (ali pa ga določite ročno). Besedilo se prikazuje v blokih, nekaj sekund po sinhronizaciji; signal je lahko tudi precej pod ravnjo šuma. Samo sprejem.
+UTC time · text. Above the text, the status line shows the synchronisation, the signal-to-noise ratio and the frequency offset.	Čas UTC · besedilo. Nad besedilom vrstica stanja prikazuje sinhronizacijo, razmerje signal/šum in frekvenčni odmik.
+USB mode, on a Contestia signal (an Olivia variant with 6-bit characters: 3.5825, 7.0425, 14.0725 MHz…). Set the transmitter's number of tones and bandwidth (lists under the text): common formats 8/250, 16/500, 32/1000. The signal's centre is found automatically in the spectrum (or fixed by hand). Receive only.	Način USB, na signalu Contestia (različica Olivie s 6-bitnimi znaki: 3.5825, 7.0425, 14.0725 MHz…). Nastavite število tonov in pasovno širino oddajnika (seznama pod besedilom): običajni formati 8/250, 16/500, 32/1000. Središče signala se samodejno najde v spektru (ali pa ga določite ročno). Samo sprejem.
+USB mode, on a Hellschreiber signal (Feld Hell: 14.063, 7.046, 3.592 MHz…; FM Hell 105: 3.585, 7.0695, 10.1425 MHz…). Choose the transmitter's variant in the list under the picture: Feld Hell, Slow Hell, Hell X5, Hell X9, FM Hell 105, FM Hell 245 or Hell 80. The text is not decoded into letters: it is written as a picture that you read by eye, like on the original machine (14-dot lines scrolling up). The frequency is found automatically in the spectrum; the dot rows line up by themselves. Receive only.	Način USB, na signalu Hellschreiber (Feld Hell: 14.063, 7.046, 3.592 MHz…; FM Hell 105: 3.585, 7.0695, 10.1425 MHz…). Izberite različico oddajnika na seznamu pod sliko: Feld Hell, Slow Hell, Hell X5, Hell X9, FM Hell 105, FM Hell 245 ali Hell 80. Besedilo se ne dekodira v črke: zapiše se kot slika, ki jo preberete z očmi, kot na izvirnem stroju (vrstice s 14 pikami, ki se pomikajo navzgor). Frekvenca se samodejno najde v spektru; vrste pik se poravnajo same. Samo sprejem.
+Picture: the letters are written from left to right and the line wraps at its end. If the text looks slanted, the two stations' clocks differ slightly: tracking catches up by itself.	Slika: črke se pišejo od leve proti desni, na koncu se vrstica nadaljuje v naslednji. Če se besedilo zdi nagnjeno, se uri obeh postaj malo razlikujeta: sledenje se samo popravi.
+{0} settings (applied immediately):	Nastavitve {0} (uveljavijo se takoj):
+Speed: about {0} characters per second ({1} tones over {2} Hz)	Hitrost: približno {0} znakov na sekundo ({1} tonov na {2} Hz)
+Number of tones	Število tonov
+Signal bandwidth	Pasovna širina signala
+Automatic signal centre	Samodejno središče signala
+Signal centre: {0} Hz	Središče signala: {0} Hz
+Reversed signal (opposite sideband)	Obrnjen signal (nasprotni stranski pas)
+Frequency search margin: ± {0} tones	Meja iskanja frekvence: ± {0} tonov
+Synchronisation integration: {0}	Integracija sinhronizacije: {0}
+Synchronisation threshold (signal / noise): ×{0}	Prag sinhronizacije (signal / šum): ×{0}
+Hell settings (applied immediately):	Nastavitve Hell (uveljavijo se takoj):
+Transmitter variant	Različica oddajnika
+Squelch: {0}	Squelch: {0}
+none	brez
+Swap the tones (FM Hell 105 / 245, Hell 80)	Zamenjaj tone (FM Hell 105 / 245, Hell 80)
+Clear the screen	Počisti zaslon
+Save the picture	Shrani sliko
+Nothing to save	Ni česa shraniti
+Could not save	Shranjevanje ni uspelo
+Picture saved: 	Slika shranjena: 
+Olivia: settings refused	Olivia: nastavitve zavrnjene
+listening at %d Hz	poslušanje pri %d Hz
+in sync, S/N %.0f dB, offset %+.0f Hz, centre %d Hz	sinhronizirano, S/N %.0f dB, odmik %+.0f Hz, središče %d Hz
+searching for a signal… (centre %d Hz)	iskanje signala… (središče %d Hz)
+receiving at %.0f Hz (S/N %.0f dB)	sprejem pri %.0f Hz (S/N %.0f dB)
+searching for a signal… (%.0f Hz)	iskanje signala… (%.0f Hz)
+Stored: 	Shranjeno: 
+Delete from the "Mem" list?	Izbrisati s seznama "Mem"?
+Empty list: "Store" or the automatic storing fills it.	Prazen seznam: polnita ga "Store" ali samodejno shranjevanje.
+Long press a line to delete it.	Dolg pritisk na vrstico: izbriši.
+Decoder button (SET)	Gumb Dekoder (SET)
+Store in "Memories" ▸	Shrani v "Memories" ▸
+Delete from the "Mem" list	Izbriši s seznama "Mem"
+Long press a line: store it in "Memories" or delete it.	Dolg pritisk na vrstico: shrani v "Memories" ali izbriši.
+waiting for a signal…	čakanje na signal…
+looking for the phasing…	iskanje fazanja…
+picture: %d lines (%d:%02d)	slika: %d vrstic (%d:%02d)
+phasing: %d lines	fazanje: %d vrstic
+USB mode, on a weather-fax station (carrier frequency − 1.9 kHz; the "Digital modes" list gives the right value). Choose the lines per minute (120 for most stations). The decoder waits for the phasing, then locks the line start and corrects the slant by itself; the picture is saved when it ends (stop tone or signal lost). Arriving in the middle of a picture: "Start the picture now". Receive only.	Način USB, na postaji vremenskega faksa (frekvenca nosilca − 1,9 kHz; seznam "Digital modes" poda pravo vrednost). Izberite število vrstic na minuto (120 pri večini postaj). Dekoder počaka na fazanje, sam ujame začetek vrstice in popravi nagib; slika se na koncu shrani (končni ton ali izguba signala). Če pridete sredi slike: "Začni sliko zdaj". Samo sprejem.
+UTC time · picture events. The picture stays visible under the status line.	Čas UTC · dogodki slike. Slika ostane vidna pod vrstico stanja.
+Lines per minute	Vrstic na minuto
+Reverse (LSB reception, or negative fax)	Obrni (sprejem v LSB ali negativni faks)
+Start the picture now	Začni sliko zdaj
+End the picture	Končaj sliko
+Tolerant phasing detection	Prizanesljivo zaznavanje fazanja
+A little	Malo
+A lot	Veliko
+Trigger on the 300 Hz start tone	Začetek na uvodni ton 300 Hz
+Re-align a picture joined midway	Ponovno poravnaj sliko, ujeto sredi prenosa
+Black frame	Črn okvir
+White margin	Bel rob
+start tone heard: looking for the phasing…	slišan uvodni ton: iskanje fazanja…
+Settings…	Parametri…
+Settings	Parametri
+Share the frequency	Deli frekvenco
+No WebSDR to share	Ni WebSDR za deljenje
+Invalid share link	Neveljavna povezava za deljenje
+Shared frequency	Deljena frekvenca
+Open {0} on {1}?	Odprem {0} na {1}?
+{0} on {1}	{0} na {1}
+Update now	Posodobi zdaj
+The update downloads and installs by itself; Android may ask for a final confirmation.	Posodobitev se prenese in namesti sama; Android lahko zahteva zadnjo potrditev.
+Downloading… {0}%	Prenašanje… {0} %
+Downloading…	Prenašanje…
+Installing… confirm in the Android window if it appears.	Nameščanje… potrdite v oknu Androida, če se prikaže.
+Update failed. Check the connection and try again.	Posodobitev ni uspela. Preverite povezavo in poskusite znova.
+Installation cancelled or failed. You can try again.	Namestitev je bila preklicana ali ni uspela. Poskusite lahko znova.
+Max distance from the current position (km):	Najv. razdalja od trenutnega položaja (km):
+Find WebSDRs	Poišči WebSDR
+Power saving mode	Varčevalni način
+Limits the WebSDR spectrum and waterfall animation to about 20 frames per second instead of 60: the processor and graphics chip work less, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected. Useful on 4G, on battery or when the phone gets hot; the spectrum is slightly less smooth.	Omeji animacijo spektra in slapa WebSDR na približno 20 sličic na sekundo namesto 60: procesor in grafični čip delata manj, telefon se manj segreva, baterija pa zdrži dlje. Zvok in dekoderji niso prizadeti. Uporabno v 4G, na bateriji ali ko se telefon segreva; spekter je nekoliko manj tekoč.
+Detects steady whistles (carriers) in the sound and attenuates them automatically. The level, from 1 (original setting) to 10, increases the number of whistles handled and the strength of the action. Not applied in CW or in digital modes (DATA, decoders).	Zazna stalne piske (nosilce) v zvoku in jih samodejno zaduši. Raven od 1 (izvirna nastavitev) do 10 povečuje število obdelanih piskov in moč delovanja. Ne uporablja se v CW ali v digitalnih načinih (DATA, dekoderji).
+Attenuates the background hiss when there is no useful signal. The level, from 1 (light) to 10 (strong), sets the strength of the reduction; a high level can make voices sound slightly metallic. Not applied while a digital decoder is running.	Duši šum ozadja, kadar ni uporabnega signala. Raven od 1 (rahlo) do 10 (močno) določa moč zmanjšanja; visoka raven lahko naredi glas nekoliko kovinski. Ne uporablja se, medtem ko deluje digitalni dekoder.
+Time without sound before the reload	Čas brez zvoka pred ponovnim nalaganjem
+Reloads the WebSDR when the sound has been lost for the chosen time (10 to 60 s), for example after a server drop or a WebSDR time-out. Three attempts in a row at most.	Znova naloži WebSDR, ko zvoka ni izbrani čas (od 10 do 60 s), na primer po izpadu strežnika ali izteku časovne omejitve WebSDR. Največ trije poskusi zapored.
+No sound for {0} s: the WebSDR is reloaded.	Brez zvoka {0} s: WebSDR se znova nalaga.
+Setting button colours:	Barve gumbov nastavitev:
+Active button (function on)	Aktivni gumb (funkcija vklopljena)
+Busy button (scan, REC, search…)	Gumb v teku (skeniranje, REC, iskanje…)
+CPU / RAM resources	Viri procesorja / RAM
+Live measurements, only while this window is open.	Meritve v živo, samo dokler je to okno odprto.
+The WebSDR page process (WebView) is separate: the application cannot measure it.	Proces strani WebSDR (WebView) je ločen: aplikacija ga ne more meriti.
+⚠ Warning: permanent FreeDV decoding noticeably raises the processor load (about 10 to 25 % of one core on a OnePlus Nord smartphone) and can make the phone hot and drain the battery.	⚠ Pozor: stalno dekodiranje FreeDV opazno poveča obremenitev procesorja (na pametnem telefonu OnePlus Nord približno 10 do 25 % enega jedra) in lahko segreje telefon ter izprazni baterijo.
+To check the load: SET › CPU / RAM resources.	Obremenitev preverite v: SET › Viri procesorja / RAM.
+Volume per WebSDR	Glasnost za vsak WebSDR
+The volume set with the phone keys is remembered for the displayed WebSDR, if it is in your favorites. When you come back to this WebSDR, the phone volume is set back to that level automatically; a WebSDR without a remembered level keeps the current volume. The level is saved with the favorites: it is exported and imported with them.	Glasnost, nastavljena s tipkami telefona, se zapomni za prikazani WebSDR, če je med priljubljenimi. Ko se vrnete na ta WebSDR, se glasnost telefona sama povrne na to raven; WebSDR brez zapomnjene ravni obdrži trenutno glasnost. Raven se shrani s priljubljenimi: izvozi in uvozi se z njimi.
+phone button	tipka telefona
+Voice command of the scan	Glasovni ukaz skeniranja
+During a scan, the microphone listens for four words: "stop" pauses the scan, "start" resumes it, "plus un" moves one step of the tuning bar forward and "moins un" one step back. Recognition runs inside the phone, without Internet. The microphone is open only during a scan (and for 5 minutes after it is paused), with the application on screen. It also hears the loudspeaker: with a headset, reliability is much better. Listening raises the processor and memory load.	Med skeniranjem mikrofon posluša štiri besede: „stop“ ustavi skeniranje, „start“ ga nadaljuje, „plus un“ se premakne za en korak skale naprej, „moins un“ pa za en korak nazaj. Prepoznavanje poteka v telefonu, brez interneta. Mikrofon je odprt samo med skeniranjem (in 5 minut po njegovi ustavitvi), ko je aplikacija na zaslonu. Sliši tudi zvočnik: s slušalkami je zanesljivost veliko boljša. Poslušanje poveča obremenitev procesorja in pomnilnika.
+Voice model: installed.	Glasovni model: nameščen.
+Voice model: not downloaded.	Glasovni model: ni prenesen.
+Delete the voice model	Izbriši glasovni model
+Download the voice model (40 MB)	Prenesi glasovni model (40 MB)
+Download the voice model first.	Najprej prenesite glasovni model.
+Microphone access refused.	Dostop do mikrofona zavrnjen.
+Voice model downloaded.	Glasovni model prenesen.
+Download failed. Check the connection and try again.	Prenos ni uspel. Preverite povezavo in poskusite znova.
+voice command	glasovni ukaz
+Voice command: "{0}"	Glasovni ukaz: „{0}“
+Reset the voice model	Ponastavi glasovni model
+The voice model follows the application language, with the orders in that language (in French: stop, start, plus un, moins un). Languages without a voice model use English (stop, start, plus one, minus one). If you change the language, use "Reset the voice model".	Glasovni model sledi jeziku aplikacije, ukazi pa so v tem jeziku (v francoščini: stop, start, plus un, moins un). Jeziki brez glasovnega modela uporabljajo angleščino (stop, start, plus one, minus one). Če zamenjate jezik, uporabite „Ponastavi glasovni model“.
+Noise reducer type	Vrsta zmanjševalnika šuma
+Light (phone)	Lahek (telefon)
+Classic	Klasičen
+Improved (MMSE-LSA)	Izboljšan (MMSE-LSA)
+AI (RNNoise)	UI (RNNoise)
+Types: light (browser filters, easiest on the phone), classic (spectral filter), improved (MMSE-LSA, less distorted voice) and AI (RNNoise neural network, the noise can almost vanish between words, uses more processor). Each type keeps its own level.	Vrste: lahek (filtri brskalnika, telefon najmanj obremenjuje), klasičen (spektralni filter), izboljšan (MMSE-LSA, manj popačen glas) in UI (nevronska mreža RNNoise, šum lahko med besedami skoraj izgine, porabi več procesorja). Vsaka vrsta ohrani svojo raven.
+Notch type	Vrsta notcha
+Adaptive (LMS)	Prilagodljiv (LMS)
+Spectral (FFT)	Spektralni (FFT)
+Types: classic (browser notch filters that follow the detected whistles), adaptive (a filter learns and continuously subtracts steady whistles; it follows drifting ones), spectral (FFT analysis: steady lines are brought down to the level of their neighbours). Each type keeps its own level; the higher it is, the faster and stronger the DNF acts, with a risk of touching the voice.	Vrste: klasičen (notch filtri brskalnika, ki sledijo zaznane žvižge), prilagodljiv (filter se uči in sproti odšteva stabilne žvižge; sledi tudi tistim, ki se premikajo), spektralni (analiza FFT: stabilne črte se znižajo na raven sosednjih). Vsaka vrsta ohrani svojo raven; višja ko je, hitreje in močneje deluje DNF, s tveganjem, da prizadene glas.
+Scan of the {0} m band	Skeniranje pasu {0} m
+No sound after the screen woke up: the WebSDR is reloaded.	Po prebujenju zaslona ni zvoka: WebSDR se znova naloži.
++ Range	+ Območje
+Skipped ranges (kHz):	Preskočena območja (kHz):
+Pause on signal	Premor ob signalu
+pause on signal {0}	premor ob signalu {0}
+Scan paused on {0}: signal {1} dB, resumes in {2}	Iskanje v premoru na {0}: signal {1} dB, nadaljuje čez {2}
+Signal threshold (S/N):	Prag signala (S/N):
+Steps back:	Korakov nazaj:
+Scan of the extended 27 MHz band	Skeniranje razširjenega pasu 27 MHz
+Flat	Raven
+Clear voice (presence)	Jasen glas (prisotnost)
+Bass cut	Rez basov
+Warm	Topel
+Softened treble	Omiljeni visoki toni
+DX (boosted midrange)	DX (poudarjene sredine)
+Equalizer on	Izenačevalnik vklopljen
+Preset…	Prednastavitev…
+10-band equalizer — PhoneSDRLink	10-pasovni izenačevalnik — PhoneSDRLink
+(-10 slow, 0 normal, 10 fast)	(-10 počasi, 0 običajno, 10 hitro)
+(the other one takes over if needed)	(po potrebi prevzame drugi)
+1. Create a free key (Google account): open the page below, "Create API key", then copy the key.	1. Ustvarite brezplačni ključ (račun Google): odprite spodnjo stran, »Create API key«, nato kopirajte ključ.
+2. Paste the key here:	2. Sem prilepite ključ:
+Automatic (translation language)	Samodejno (jezik prevoda)
+Clear	Počisti
+Gemini model:	Model Gemini:
+key accepted ✓	ključ sprejet ✓
+key refused by Google	Google je zavrnil ključ
+listening…	poslušam…
+model "{0}" unknown to Google	model »{0}« Googlu ni znan
+Mute received audio while reading	Utišaj sprejeti zvok med branjem
+no answer from Google (Internet connection?)	Google ne odgovarja (internetna povezava?)
+paste the key first	najprej prilepite ključ
+Read the translation aloud	Prevod beri na glas
+Show	Prikaži
+Speed:	Hitrost:
+Test the key	Preizkusi ključ
+testing…	preizkušam…
+Translate into:	Prevedi v:
+translating…	prevajam…
+Translation	Prevod
+Translation off	Prevod izklopljen
+Translation on	Prevod vklopljen
+Translation on (into: {0})	Prevod vklopljen (v: {0})
+Translation: {0}	Prevod: {0}
+Translation: Google answered {0}	Prevod: Google je odgovoril {0}
+Translation: Google daily quota reached, nothing more is sent; resumes around {0}	Prevod: dosežena dnevna kvota Google, nič več se ne pošilja; nadaljevanje okoli {0}
+Translation: Google free quota reached, new try in 1 minute	Prevod: dosežena brezplačna kvota Google, nov poskus čez 1 minuto
+Translation: Google servers overloaded (not a quota problem), new try in a few seconds	Prevod: Googlovi strežniki preobremenjeni (ne gre za kvoto), nov poskus čez nekaj sekund
+Translation: no answer from Google (Internet connection?)	Prevod: Google ne odgovarja (internetna povezava?)
+Voice:	Glas:
+No sound to translate in this page	Na tej strani ni zvoka za prevajanje
+Paste	Prilepi
+Paste the free Google key first.	Najprej prilepite brezplačni ključ Google.
+The speech received from the WebSDR is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	Govor, prejet iz WebSDR, Google Gemini prepiše in prevede, brezplačno z osebnim ključem (dnevna kvota). Prejeti zvok se med prevajanjem pošilja Googlu. Dolg pritisk na SET zažene ali ustavi prevajanje. Dober rezultat pri močnem in čistem signalu; pri šibkem signalu prepoznavanje dela napake.
+Translation: Google key refused (SET > Translation)	Prevod: ključ Google je bil zavrnjen (SET > Prevod)
+Translation: no "{0}" voice in the phone (Settings > Language > Text-to-speech)	Prevod: v telefonu ni glasu „{0}“ (Nastavitve > Jezik > Pretvorba besedila v govor)
+Translation: phone speech synthesis unavailable	Prevod: govorna sinteza telefona ni na voljo
+FM squelch…	FM squelch…
+FM squelch	FM squelch
+In FM the sound is muted while the signal is too weak (hiss only). Set the slider just above the level measured when nobody is transmitting. 0 = no squelch. Only works in FM.	V FM se zvok utiša, dokler je signal prešibak (samo šum). Drsnik nastavite tik nad raven, izmerjeno, ko nihče ne oddaja. 0 = brez squelcha. Deluje samo v FM.
+off	izklopljeno
+Received signal: {0}	Sprejeti signal: {0}
+Received signal: no sound measured	Sprejeti signal: zvok ni izmerjen
+The current mode is not FM: the squelch only works in FM.	Trenutni način ni FM: squelch deluje samo v FM.
+Level limiter	Omejevalnik ravni
+Threshold: {0} dB	Prag: {0} dB
+Release time	Čas vračanja
+Brings sound peaks below the threshold without changing the level of weak signals. Useful when a strong signal cuts or chops the sound on a Bluetooth headset. The lower the threshold (-20 dB), the stronger the limiting; -10 dB is a good start. A long release sounds smoother, a short one follows speech better.	Zadrži vrhove zvoka pod pragom, ne da bi spremenil raven šibkih signalov. Uporabno, ko močan signal prekinja ali sesekljava zvok v slušalkah Bluetooth. Nižji ko je prag (-20 dB), močnejša je omejitev; -10 dB je dober začetek. Dolgo vračanje zveni mehkeje, kratko bolje sledi govoru.
+Open Sony Headphones Connect	Odpri Sony Headphones Connect
+Phone Bluetooth settings	Nastavitve Bluetooth telefona
+Phone sound effects	Zvočni učinki telefona
+Sony Headphones Connect is not installed	Sony Headphones Connect ni nameščena
+These settings cannot be changed from PhoneSDRLink (the headset only accepts Sony's app): the buttons above open them directly. If the sound cuts on strong signals, try in Headphones Connect: System › Connection quality = "Prioritize stable connection"; Sound › DSEE Extreme = Off; Multipoint connection = Off if a PC or another device is paired; Adaptive Sound Control and Speak-to-Chat = Off. On the phone: Sound effects (Dolby / Dirac) = Off. The level limiter in SET can also help.	Teh nastavitev ni mogoče spremeniti iz PhoneSDRLink (slušalke sprejmejo samo Sonyjevo aplikacijo): gumbi zgoraj jih odprejo neposredno. Če se zvok pri močnih signalih prekinja, poskusite v Headphones Connect: Sistem › Kakovost povezave = stabilna povezava; Zvok › DSEE Extreme = Izklopljeno; Multipoint = Izklopljeno, če je seznanjen računalnik ali druga naprava; Adaptive Sound Control in Speak-to-Chat = Izklopljeno. V telefonu: zvočni učinki (Dolby / Dirac) = Izklopljeno. Pomaga lahko tudi omejevalnik ravni v SET.
+Cut below 50 Hz (high-pass filter)	Odreži pod 50 Hz (visokopropustni filter)
+Control listening (diagnostic)	Kontrolno poslušanje (diagnostika)
+DNF/DNR on an http page: processed on the page's main thread, the sound may degrade (echo, dropouts). Turn the DNF/DNR off in SET if needed.	DNF/DNR na strani http: obdelava v glavni niti strani, zvok se lahko poslabša (odmev, izpadi). Po potrebi izklopite DNF/DNR v SET.
+Recent apps (stop)	Nedavne aplikacije (ustavi)
+Free memory: {0} MB of {1} MB	Prosti pomnilnik: {0} MB od {1} MB
+Android does not let an app see all running apps: the list shows the apps used in the last 12 hours. A tap stops their background processes; a long press opens their info page, where "Force stop" is possible. An app with a foreground service (music, call, tracking) is not stopped by a tap.	Android ne dovoli aplikaciji, da vidi vse zagnane aplikacije: seznam kaže tiste, uporabljene v zadnjih 12 urah. Dotik ustavi njihove procese v ozadju; dolg pritisk odpre njihovo stran, kjer je mogoče „Prisilno ustavi“. Aplikacije s storitvijo v ospredju (glasba, klic, sledenje) dotik ne ustavi.
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneSDRLink in the list and allow it, then come back here.	Za seznam nedavnih aplikacij Android zahteva dovoljenje „Dostop do podatkov o uporabi“: pritisnite gumb, izberite PhoneSDRLink, dovolite in se vrnite sem.
+Allow access (Settings)	Dovoli dostop (Nastavitve)
+Also show system apps	Pokaži tudi sistemske aplikacije
+No recent app	Ni nedavnih aplikacij
+{0} ago	pred {0}
+Stop requested: {0}	Zahtevana ustavitev: {0}
+Hide	Skrij
+Show	Pokaži
+Translator	Prevajalnik
+Equalizer	Izenačevalnik
+stop requested at {0}	ustavitev zahtevana ob {0}

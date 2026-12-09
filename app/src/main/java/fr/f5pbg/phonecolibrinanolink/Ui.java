@@ -48,6 +48,7 @@ final class Ui {
     static int barBg() { return cBarBg != 0 ? cBarBg : btn(); }
     static int barFgTicks() { return cBarFg != 0 ? cBarFg : sub(); }
     static int barFgText() { return cBarFg != 0 ? cBarFg : fg(); }
+    static void loadColors(Store s) { cBtnBg = s.colBtnBg; cBtnTx = s.colBtnTx; cFreqTx = s.colFreqTx; cFreqBg = s.colFreqBg; cBarFg = s.colBarFg; cBarBg = s.colBarBg; cBg = s.colBg; cFt8A = s.colFt8A; cFt8B = s.colFt8B; cDec = s.colDec; cDecBtn = s.colDecBtn; cOn = s.colOn; cDanger = s.colDanger; }
     static int accent() { return dark ? 0xFF4FC3F7 : 0xFF0B5FA5; }
     static int on() { return cOn != 0 ? cOn : 0xFF2E7D32; }   // vert : fonction active
     static int danger() { return cDanger != 0 ? cDanger : 0xFFC62828; }   // rouge : action en cours
@@ -155,7 +156,9 @@ final class Ui {
         e.setHintTextColor(sub());
         e.setInputType(inputType);
         e.setSingleLine(true);
-        if ((inputType & android.text.InputType.TYPE_MASK_VARIATION) == android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD) e.setTransformationMethod(android.text.method.PasswordTransformationMethod.getInstance());   // setSingleLine efface le masquage
+        if ((inputType & android.text.InputType.TYPE_MASK_VARIATION) == android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD) e.setTransformationMethod(new android.text.method.PasswordTransformationMethod() {   // setSingleLine efface le masquage
+            @Override public void onTextChanged(CharSequence s, int start, int before, int count) { }   // pas d affichage bref du dernier caractere tape
+        });
         if (big) e.setTextSize(32);
         return e;
     }
@@ -311,5 +314,20 @@ final class Ui {
             col.addView(b, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 0, c, 3));
         }
         d.show();
+    }
+
+    // ---------- repris de DlgSettings de PhoneSDRLink (fenêtres reprises : traduction, applications récentes…) ----------
+    static CheckBox toggle(Context a, String text, boolean on, android.widget.CompoundButton.OnCheckedChangeListener l) {
+        CheckBox c = check(a, text, on);
+        c.setPadding(c.getPaddingLeft(), dp(a, 10), 0, dp(a, 10));
+        c.setOnCheckedChangeListener(l);
+        return c;
+    }
+
+    static Button add(LinearLayout col, Context a, String text, View.OnClickListener l) {
+        Button b = button(a, text, l);
+        b.setGravity(Gravity.START | Gravity.CENTER_VERTICAL);
+        col.addView(b, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 0, a, 3));
+        return b;
     }
 }

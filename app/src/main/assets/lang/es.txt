@@ -1,0 +1,897 @@
+sound card not found	tarjeta de sonido no encontrada
+sound card unplugged or disabled	tarjeta de sonido desconectada o desactivada
+output not found	salida no encontrada
+output already used in exclusive mode by another program	salida ya usada en modo exclusivo por otro programa
+cannot open, error 	no se puede abrir, error 
+Name:	Nombre:
+Address:	Dirección:
+Cancel	Cancelar
+List:	Lista:
+Please enter a name and an address.	Indique un nombre y una dirección.
+Save to list:	Guardar en la lista:
+Rename list	Cambiar nombre de lista
+Favorite manager	Gestor de favoritos
+Add favorite…	Añadir favorito…
+Import…	Importar…
+Export…	Exportar…
+Selected / checked items	Elementos seleccionados / marcados
+Remove…	Eliminar…
+Rename…	Cambiar nombre…
+Move up	Subir
+Move down	Bajar
+Check	Verificar
+Check favorites	Verificar favoritos
+Check all	Marcar todo
+Uncheck all	Desmarcar todo
+Move to ▸	Mover a ▸
+New list	Nueva lista
+Delete list…	Eliminar la lista…
+(right-click the list to rename it)	(clic derecho en la lista para cambiarle el nombre)
+Name	Nombre
+Address	Dirección
+Status	Estado
+List	Lista
+Listen to selection	Escuchar selección
+Open	Abrir
+Close	Cerrar
+All lists	Todas las listas
+Please select a favorite in the list first.	Seleccione primero un favorito en la lista.
+Add favorite	Añadir favorito
+checking…	verificando…
+OK	Aceptar
+invalid address	dirección no válida
+answers	responde
+not found	no encontrado
+answers (certificate)	responde (certificado)
+no answer	no responde
+unknown host	host desconocido
+connection refused	conexión rechazada
+unreachable	inaccesible
+Import favorites	Importar favoritos
+Favorites (*.csv;*.txt;*.html;*.htm)|*.csv;*.txt;*.html;*.htm|All files (*.*)|*.*	Favoritos (*.csv;*.txt;*.html;*.htm)|*.csv;*.txt;*.html;*.htm|Todos los archivos (*.*)|*.*
+Export favorites	Exportar favoritos
+Firefox / browser bookmarks (*.html)|*.html|CSV, Excel-readable (*.csv)|*.csv|Text (*.txt)|*.txt	Firefox / Marcadores del navegador (*.html)|*.html|CSV, legible en Excel (*.csv)|*.csv|Texto (*.txt)|*.txt
+This WebSDR is already in "{0}".	Este WebSDR ya está en «{0}».
+List {0}	Lista {0}
+Rename "{0}"…	Cambiar nombre de «{0}»…
+List "{0}" added ({1}/{2}).	Lista «{0}» añadida ({1}/{2}).
+Delete the list "{0}" (empty)?	¿Eliminar la lista «{0}» (vacía)?
+Delete the list "{0}" and its {1} favorite(s)?	¿Eliminar la lista «{0}» y sus {1} favorito(s)?
+List "{0}" deleted.	Lista «{0}» eliminada.
+{0} favorite(s) moved to "{1}".	{0} favorito(s) movido(s) a «{1}».
+{0} favorite(s) shown, {1} checked	{0} favorito(s) mostrado(s), {1} marcado(s)
+Remove favorite "{0}"?	¿Eliminar el favorito «{0}»?
+Remove the {0} checked favorites?	¿Eliminar los {0} favoritos marcados?
+Checking {0} address(es)…	Verificando {0} dirección(es)…
+Checking… {0} left	Verificando… quedan {0}
+Check done: {1} duplicate(s) removed, {0} dead link(s) checked. Click "Remove…" to delete them.	Verificación terminada: {1} duplicado(s) eliminado(s), {0} enlace(s) roto(s) marcados. Haga clic en «Eliminar…» para borrarlos.
+{0} favorite(s) imported, {1} already present.	{0} favorito(s) importado(s), {1} ya existente(s).
+{0} favorite(s) exported.	{0} favorito(s) exportado(s).
+rigctld connection closed	Conexión rigctld cerrada
+stopped	detenido
+No rigctld at {0}:{1} (start rigctld, or tick "Start rigctld").	No hay rigctld en {0}:{1} (inicie rigctld o marque «Iniciar rigctld»).
+Invalid HRD answer	Respuesta HRD no válida
+HRD connection closed	Conexión HRD cerrada
+No HRD server at {0}:{1} (enable the IP server in HRD Rig Control).	No hay servidor HRD en {0}:{1} (active el servidor IP en HRD Rig Control).
+Import settings	Importar ajustes
+What should be imported from this file?	¿Qué hay que importar de este archivo?
+Configuration (rig, interface, display, colours, language…)	Configuración (equipo, interfaz, pantalla, colores, idioma…)
+WebSDR (favorites and favorite lists)	WebSDR (favoritos y listas de favoritos)
+Frequency memories	Memorias de frecuencias
+Scan (setting, skipped ranges and scan profiles)	Exploración (ajuste, rangos excluidos y perfiles de exploración)
+ — not in the file	 — no está en el archivo
+Favorites, memories and scan profiles already in SDRLink:	Favoritos, memorias y perfiles de exploración ya presentes en SDRLink:
+keep them and add those of the file (no duplicates)	conservarlos y añadirles los del archivo (sin duplicados)
+delete them and replace them with those of the file	eliminarlos y sustituirlos por los del archivo
+SDRLink will then restart. The current settings are kept in settings.avant-import.ini.	Después SDRLink se reiniciará. Los ajustes actuales se guardan en settings.avant-import.ini.
+Import	Importar
+Cannot open the log: 	No se puede abrir el registro: 
+Export all settings…	Exportar todos los ajustes…
+Import settings…	Importar ajustes…
+Reset the program…	Restablecer el programa…
+Export or import all settings, for the same configuration on another computer (right-click: reset the program, button colour)	Exportar o importar todos los ajustes, para la misma configuración en otro ordenador (clic derecho: restablecer el programa, color del botón)
+Name or callsign given automatically to WebSDRs that ask for one before the audio (KiwiSDR, websdr.org). Click: change it (right-click: button colour)	Nombre o indicativo dado automáticamente a los WebSDR que lo piden antes del audio (KiwiSDR, websdr.org). Clic: cambiarlo (clic derecho: color del botón)
+Right-click: receivers muted while transmitting	Clic derecho: receptores silenciados al transmitir
+Save: no known frequency (rig or WebSDR)	Guardar: ninguna frecuencia conocida (equipo o WebSDR)
+Store the current frequency…	Memorizar la frecuencia actual…
+Switch the audio to the next receiver (right-click: receiver to keep muted)	Pasar el sonido al receptor siguiente (clic derecho: receptor que permanece silenciado)
+Colour when connected	Color al estar conectado
+Colour when disconnected	Color al estar desconectado
+Colour when on	Color activado
+Colour when off	Color desactivado
+Colour when the scan is stopped	Color con el escaneo detenido
+Colour while scanning	Color durante el escaneo
+Colour when receiving	Color en recepción
+Colour when transmitting (PTT on)	Color en transmisión (PTT activado)
+Background colour	Color de fondo
+Text colour	Color del texto
+Colour of the selected mode	Color del modo seleccionado
+Colour of the other modes	Color de los otros modos
+Colour when muted	Color con el sonido silenciado
+Colour when the sound is on	Color con el sonido activo
+Export all SDRLink settings	Exportar todos los ajustes de SDRLink
+SDRLink settings (*.ini)|*.ini	Ajustes de SDRLink (*.ini)|*.ini
+Cannot export the settings: 	No se pueden exportar los ajustes: 
+Import SDRLink settings	Importar ajustes de SDRLink
+Cannot import the settings: 	No se pueden importar los ajustes: 
+Import: this file does not contain SDRLink settings	Importar: este archivo no contiene ajustes de SDRLink
+Full reset: all settings, favorites, memories, scans and colours will be lost.	Restablecimiento total: se perderán todos los ajustes, favoritos, memorias, exploraciones y colores.
+The checked items will be set back as at first installation.	Los elementos marcados volverán a estar como en la primera instalación.
+SDRLink will restart. Continue?	SDRLink se reiniciará. ¿Continuar?
+Reset the program	Restablecer el programa
+Cannot reset: 	No se puede restablecer: 
+Button colour	Color del botón
+RIG	EQUIPO
+Disconnected	Desconectado
+Connect	Conectar
+Disconnect	Desconectar
+Location of rigctld.exe (Hamlib)	Ubicación de rigctld.exe (Hamlib)
+Programs (*.exe)|*.exe	Programas (*.exe)|*.exe
+Please choose a rig model.	Elija un modelo de equipo.
+Invalid CI-V address (e.g. 70 for the IC-7000).	Dirección CI-V no válida (p. ej. 70 para el IC-7000).
+rigctld.exe (Hamlib) was not found. Set its location with the "…" button, or install Hamlib (free).\n\nOpen the Hamlib download page?	No se encontró rigctld.exe (Hamlib). Indique su ubicación con el botón «…» o instale Hamlib (gratuito).\n\n¿Abrir la página de descarga de Hamlib?
+Please choose the rig's COM port.	Elija el puerto COM del equipo.
+Cannot start rigctld: 	No se puede iniciar rigctld: 
+TX safety timeout (PTT button)	Tiempo límite de seguridad TX (botón PTT)
+Off	Desactivado
+PTT: connect the rig first	PTT: conecte primero el equipo
+transmitting	emisión
+Receivers muted while transmitting:	Receptores silenciados al transmitir:
+Rig (Mute TRX)	Equipo (Silenciar TRX)
+Invalid frequency: type a value in kHz, e.g. 7074 or 14074.5	Frecuencia no válida: escriba un valor en kHz, p. ej. 7074 o 14074.5
+Remove this value (pick it in the list first)	Eliminar este valor (elíjalo primero en la lista)
+RIG 	EQUIPO 
+Cannot start WebView2 (Edge):\n	No se puede iniciar WebView2 (Edge):\n
+Name or callsign given to WebSDRs that ask for one (KiwiSDR, websdr.org):	Nombre o indicativo para los WebSDR que lo piden (KiwiSDR, websdr.org):
+The callsign cannot be empty.	El nombre no puede estar vacío.
+A name already typed on a site is kept. To give no name: a non-breaking space (Alt+255).	Se conserva un nombre ya escrito en un sitio. Para no dar ningún nombre: un espacio de no separación (Alt+255).
+Invalid address: 	Dirección no válida: 
+SDRLINK cable: no virtual audio cable found. Install VB-CABLE (free): "SDRLINK cable" button.	Cable SDRLINK: no se encontró ningún cable de audio virtual. Instale VB-CABLE (gratuito): botón «Cable SDRLINK».
+Output receiving the WebSDR audio:	Salida que recibe el audio del WebSDR:
+Name the other end of the cable "SDRLINK" (pick a virtual cable first)	Llamar «SDRLINK» al otro extremo del cable (elija antes un cable virtual)
+Download VB-CABLE (free, vb-audio.com)…	Descargar VB-CABLE (gratuito, vb-audio.com)…
+permission denied	permiso denegado
+error	error
+SDRLINK cable	Cable SDRLINK
+ (off) ▾	 (desact.) ▾
+Mute TRX: connect the rig first	Silenciar TRX: conecte primero el equipo
+Rig volume not available with this rig or interface (OmniRig, HRD, FT-817/818…)	Volumen del equipo no disponible con este equipo o interfaz (OmniRig, HRD, FT-817/818…)
+Mutes ignored by ⇄ (stay muted, two at most):	Silencios que ⇄ ignora (permanecen silenciados, dos como máximo):
+None	Ninguno
+HDSDR does not play through Windows sound (reception stopped, or audio through ASIO): SDRLink cannot mute it.	HDSDR no suena por el sonido de Windows (recepción detenida o sonido por ASIO): SDRLink no puede silenciarlo.
+ExpertSDR TCI port	Puerto TCI de ExpertSDR
+TCI server port (ExpertSDR, Options > TCI):	Puerto del servidor TCI (ExpertSDR, Options > TCI):
+Add memory	Añadir memoria
+Resume the scan	Reanudar la exploración
+Current "Scan setup" setting	Ajuste actual de «Configurar exploración»
+No scan while transmitting	No se puede explorar durante la emisión
+Scan: set the start and end frequencies in "Scan setup"	Exploración: indique las frecuencias de inicio y fin en «Configurar exploración»
+Scan: all frequencies are in skipped ranges ("Scan setup")	Exploración: todas las frecuencias están en rangos excluidos («Configurar exploración»)
+Scan: check memories in "Scan setup"	Exploración: marque memorias en «Configurar exploración»
+frequencies not set	frecuencias sin ajustar
+all frequencies are in skipped ranges	todas las frecuencias están en rangos excluidos
+no memory checked	ninguna memoria marcada
+Scan stopped	Exploración detenida
+■ Stop scan	■ Detener la exploración
+Rig sound card, recorded when Mute WebSDR, Mute ExpertSDR and Mute HDSDR are on:	Tarjeta de sonido del equipo, grabada cuando Mute WebSDR, Mute ExpertSDR y Mute HDSDR están activos:
+None (always the speakers)	Ninguna (siempre los altavoces)
+REC button width	Ancho del botón REC
+Narrow	Estrecho
+Wide	Ancho
+REC button colour	Color del botón REC
+Navy blue (default)	Azul marino (predeterminado)
+Navy blue	Azul marino
+Blue	Azul
+Sky blue	Azul cielo
+Teal	Verde azulado
+Green	Verde
+Red	Rojo
+Burgundy	Burdeos
+Purple	Violeta
+Pink	Rosa
+Brown	Marrón
+Grey	Gris
+Black	Negro
+Yellow	Amarillo
+Orange	Naranja
+White	Blanco
+Default	Predeterminado
+Other colour…	Otro color…
+REC: recording the speakers	REC: grabación de los altavoces
+Empty recording: nothing to save	Grabación vacía: nada que guardar
+Recording deleted	Grabación eliminada
+The file could not be written: 	No se pudo escribir el archivo: 
+Stop recording and save the sound	Detener la grabación y guardar el sonido
+Record the sound heard in the speakers (right-click: rig sound card, colour)	Grabar el sonido que se oye en los altavoces (clic derecho: tarjeta de sonido del equipo, color)
+(no memory used yet)	(ninguna memoria usada aún)
+Memories…	Memorias…
+Clear this list	Vaciar esta lista
+Text size	Tamaño del texto
+Window text size (100% = original size):	Tamaño del texto de la ventana (100 % = tamaño original):
+(no message)	(ningún mensaje)
+SDRLink: update available	SDRLink: actualización disponible
+SDRLink: updates	SDRLink: actualizaciones
+Could not reach GitHub to check for updates.	No se pudo contactar con GitHub para buscar actualizaciones.
+You are using the latest version of SDRLink.	Está usando la última versión de SDRLink.
+Latest published version: unknown	Última versión publicada: desconocida
+All versions (the latest one is marked “Latest”):	Todas las versiones (la última está marcada «Latest»):
+To stop these notices, untick “Check for updates”.	Para no recibir más estos avisos, desmarque «Buscar actualizaciones».
+Later	Más tarde
+Open the update page	Abrir la página de la actualización
+Last {0} memories used	Últimas {0} memorias usadas
+ExpertSDR TCI port: {0}…	Puerto TCI de ExpertSDR: {0}…
+⚠ Update V{0} available: click to download it	⚠ Actualización V{0} disponible: haga clic para descargarla
+Settings exported to "{0}"	Ajustes exportados a «{0}»
+Transmission stopped automatically after {0} (safety timeout, right-click PTT to change it)	Transmisión detenida automáticamente tras {0} (tiempo límite de seguridad, clic derecho en PTT para cambiarlo)
+Remove "{0}" from the list	Eliminar «{0}» de la lista
+Remove all ({0} values)	Eliminar todo ({0} valores)
+Remove all {0} frequencies from the list?	¿Eliminar las {0} frecuencias de la lista?
+"{0}" does not look like a virtual cable: the WebSDR audio will be played there all the time (and transmitted, if it is a radio's transmit sound card).\n\nUse this output anyway?	«{0}» no parece un cable virtual: el audio del WebSDR se reproducirá ahí todo el tiempo (y se transmitirá, si es la tarjeta de sonido de transmisión de un equipo).\n\n¿Usar esta salida de todos modos?
+Name the other end of the cable "SDRLINK" ("{0}")…	Llamar «SDRLINK» al otro extremo del cable («{0}»)…
+This cable was already renamed "{0}": it may already be used by other software (VoiceMeeter…). Renaming it "{1}" means selecting it again in that software.\n\nContinue?	Este cable ya se renombró como «{0}»: puede que ya lo use otro programa (VoiceMeeter…). Renombrarlo como «{1}» obligará a seleccionarlo de nuevo en ese programa.\n\n¿Continuar?
+The recording device "{0}" will be renamed "{1}".\n\nIt will show under this name in the audio inputs of WSJT-X, JTDX, fldigi… (restart them). Windows may ask for administrator permission.\n\nContinue?	El dispositivo de grabación «{0}» se renombrará como «{1}».\n\nAparecerá con este nombre en las entradas de audio de WSJT-X, JTDX, fldigi… (reinícielos). Windows puede pedir permiso de administrador.\n\n¿Continuar?
+Done: the audio input is now called "{0}". Restart WSJT-X to see it.	Hecho: la entrada de audio se llama ahora «{0}». Reinicie WSJT-X para verla.
+Renaming failed ({0}).\n\nBy hand: Sound control panel › Recording tab › "{1}" › Properties › name.	No se pudo cambiar el nombre ({0}).\n\nA mano: Panel de control de Sonido › pestaña Grabar › «{1}» › Propiedades › nombre.
+SDRLINK cable: WebSDR audio sent to "{0}"	Cable SDRLINK: audio del WebSDR enviado a «{0}»
+SDRLINK cable: "{0}": {1}	Cable SDRLINK: «{0}»: {1}
+ExpertSDR is running but does not answer on TCI port {0}: right-click "WebSDR volume" to change the port.	ExpertSDR está en marcha pero no responde en el puerto TCI {0}: clic derecho en «Volumen WebSDR» para cambiar el puerto.
+SDRLink cannot mute ExpertSDR: ExpertSDR does not play through Windows sound (audio comes out of the radio or through ASIO), and its TCI server does not answer on port {0}.\n\nIn ExpertSDR, enable the TCI server (Options > TCI). If its port is not {0}, right-click Mute ExpertSDR to set it.	SDRLink no puede silenciar ExpertSDR: ExpertSDR no reproduce el sonido a través de Windows (el sonido sale del equipo o por ASIO) y su servidor TCI no responde en el puerto {0}.\n\nEn ExpertSDR, active el servidor TCI (Options > TCI). Si su puerto no es {0}, haga clic derecho en «Silenciar ExpertSDR» para indicarlo.
+"{0}" added to "{1}".	«{0}» añadido a «{1}».
+This page is not in "{0}".	Esta página no está en «{0}».
+Remove "{0}" from "{1}"?	¿Quitar «{0}» de «{1}»?
+Unexpected error, written to the log: {0}	Error inesperado, anotado en el registro: {0}
+Memory "{0}" added to "{1}".	Memoria «{0}» añadida a «{1}».
+Memory "{0}": {1} kHz	Memoria «{0}»: {1} kHz
+at {0} kHz	desde {0} kHz
+from the start ({0} kHz): current frequency out of range	desde el principio ({0} kHz): frecuencia actual fuera del rango
+at memory {0}	desde la memoria {0}
+from the start ({0}): current frequency not in the memories	desde el principio ({0}): frecuencia actual no está en las memorias
+click in the page, stopped on {0} kHz	clic en la página, detenida en {0} kHz
+Scan stopped: {0}	Exploración detenida: {0}
+Scan: {0}	Exploración: {0}
+Cannot record: {0}	No se puede grabar: {0}
+Rig sound card "{0}" not available ({1}): recording the speakers	Tarjeta de sonido del equipo «{0}» no disponible ({1}): grabación de los altavoces
+Recording the sound of "{0}" (click REC to stop)	Grabando el sonido de «{0}» (clic en REC para detener)
+{0} (not connected)	{0} (no conectada)
+REC: "{0}" will be recorded when only the rig is heard	REC: «{0}» se grabará cuando solo se escuche el equipo
+Writing "{0}": {1}%	Escribiendo «{0}»: {1} %
+Recording saved: "{0}"	Grabación guardada: «{0}»
+Last {0} messages (click: hide or show this kind of message again, ✓ = hidden)	Últimos {0} mensajes (clic: ocultar o volver a mostrar este tipo de mensaje, ✓ = oculto)
+Show all hidden messages again ({0})	Volver a mostrar todos los mensajes ocultos ({0})
+A new version of SDRLink is available: V{0}	Hay una nueva versión de SDRLink disponible: V{0}
+Version in use: V{0}	Versión en uso: V{0}
+Latest published version: V{0}	Última versión publicada: V{0}
+Version {0} page (download, what's new):	Página de la versión {0} (descarga, novedades):
+Interface:	Interfaz:
+Brand:	Marca:
+Model:	Modelo:
+Port:	Puerto:
+Baud rate:	Velocidad:
+Stop bits:	Bits de parada:
+CI-V address (hex):	Dirección CI-V (hex):
+OmniRig rig:	Equipo OmniRig:
+Host:	Host:
+TX detection (HRD):	Detección TX (HRD):
+Hamlib model no.:	N.º de modelo Hamlib:
+Language:	Idioma:
+Sync:	Sincr.:
+WebSDR offset (Hz):	Desplazamiento WebSDR (Hz):
+restore after (ms):	restaurar tras (ms):
+kHz:	kHz:
+Step:	Paso:
+WebSDR:	WebSDR:
+WebSDR volume:	Volumen WebSDR:
+TRX volume:	Volumen TRX:
+ExpertSDR volume:	Volumen ExpertSDR:
+HDSDR volume:	Volumen HDSDR:
+Open log	Abrir registro
+Text size…	Tamaño del texto…
+Import/Export ▾	Importar/Exportar ▾
+…	…
+Download Hamlib…	Descargar Hamlib…
+SDRLINK cable ▾	Cable SDRLINK ▾
+Scan setup	Configurar exploración
+▶ Scan	▶ Explorar
+QSY	QSY
+Save	Guardar
+Memories	Memorias
+▾	▾
+Go	Ir
+◀ Back	◀ Atrás
+Reload	Recargar
+★ Add to favorites	★ Añadir a favoritos
+Remove from favorites	Quitar de favoritos
+Manage favorites…	Gestionar favoritos…
+Find WebSDRs…	Buscar WebSDR…
+Mute WebSDR	Silenciar WebSDR
+Mute TRX	Silenciar TRX
+⇄	⇄
+Mute ExpertSDR	Silenciar ExpertSDR
+Mute HDSDR	Silenciar HDSDR
+Auto-connect at startup	Conexión automática al iniciar
+Dark mode	Modo oscuro
+Check for updates	Buscar actualizaciones
+RTS	RTS
+DTR	DTR
+Start rigctld:	Iniciar rigctld:
+Sync mode	Sincronizar modo
+Mute WebSDR while transmitting	Silenciar WebSDR al transmitir
+Auto notch (DNF)	Notch auto (DNF)
+Reduced view	Vista reducida
+Mini view	Vista mini
+Always on top	Siempre visible
+PTT view	Vista PTT
+COM port (direct CAT)	Puerto COM (CAT directo)
+OmniRig	OmniRig
+TCI	TCI
+Ham Radio Deluxe	Ham Radio Deluxe
+Hamlib (rigctld)	Hamlib (rigctld)
+MOX/TX/PTT buttons	Botones MOX/TX/PTT
+MOX/VOX/TX/PTT buttons	Botones MOX/VOX/TX/PTT
+Both ways	Bidireccional
+Rig → WebSDR	Equipo → WebSDR
+WebSDR → Rig	WebSDR → Equipo
+100 Hz	100 Hz
+250 Hz	250 Hz
+500 Hz	500 Hz
+1 kHz	1 kHz
+2.5 kHz	2,5 kHz
+5 kHz	5 kHz
+10 kHz	10 kHz
+Frequency (kHz):	Frecuencia (kHz):
+Mode:	Modo:
+(mode unchanged)	(modo sin cambios)
+Edit…	Modificar…
+Frequency (kHz)	Frecuencia (kHz)
+Mode	Modo
+Select a memory first.	Seleccione primero una memoria.
+Edit memory	Modificar la memoria
+{0} memory(ies). Click a memory to go there.	{0} memoria(s). Haga clic en una memoria para ir a ella.
+Tuned to "{0}" ({1} kHz).	Sintonizado en «{0}» ({1} kHz).
+Remove the memory "{0}"?	¿Eliminar la memoria «{0}»?
+Delete the list "{0}" and its {1} memory(ies)?	¿Eliminar la lista «{0}» y sus {1} memoria(s)?
+OmniRig is not installed (OmniRig.OmniRigX not found).	OmniRig no está instalado (no se encontró OmniRig.OmniRigX).
+Dark mode colour	Color del modo oscuro
+Light mode colour	Color del modo claro
+SDRLink needs Microsoft .NET Framework 4.6.2 or later (4.8 recommended).\nIt is not installed on this PC.\n\nDownload and install .NET Framework 4.8 now?\n(a restart may be required, then start SDRLink again)	SDRLink necesita Microsoft .NET Framework 4.6.2 o posterior (se recomienda 4.8).\nNo está instalado en este PC.\n\n¿Descargar e instalar .NET Framework 4.8 ahora?\n(puede ser necesario reiniciar; después, vuelva a iniciar SDRLink)
+SDRLink - missing component	SDRLink - componente ausente
+SDRLink needs the Microsoft Edge WebView2 Runtime to display WebSDRs.\nIt is not installed on this PC.\n\nDownload and install WebView2 now? (free, about 2 MB)	SDRLink necesita Microsoft Edge WebView2 Runtime para mostrar los WebSDR.\nNo está instalado en este PC.\n\n¿Descargar e instalar WebView2 ahora? (gratuito, unos 2 MB)
+Download or installation failed:\n	Error en la descarga o la instalación:\n
+\n\nThe official download page will open:\n	\n\nSe abrirá la página de descarga oficial:\n
+the audio output does not answer	la salida de audio no responde
+recording too long for the WAV format (4 GB at most)	grabación demasiado larga para el formato WAV (4 GB como máximo)
+Save the recording	Guardar la grabación
+Folder:	Carpeta:
+Format:	Formato:
+Browse…	Examinar…
+Save file	Guardar
+Delete	Eliminar
+Delete this recording without saving it?	¿Eliminar esta grabación sin guardarla?
+compressed, plays everywhere	comprimido, se reproduce en todas partes
+lossless, large file	sin pérdida, archivo grande
+lossless, compressed	sin pérdida, comprimido
+Folder where the recording is saved	Carpeta donde se guarda la grabación
+Enter a name for the file.	Indique un nombre para el archivo.
+Cannot create the folder: 	No se puede crear la carpeta: 
+unsupported audio format ({0} bits, {1} Hz)	formato de audio no compatible ({0} bits, {1} Hz)
+Windows MP3 encoder not available (0x{0:X8}): choose WAV or FLAC	Codificador MP3 de Windows no disponible (0x{0:X8}): elija WAV o FLAC
+Recording length: {0}	Duración de la grabación: {0}
+"{0}" already exists. Replace it?	«{0}» ya existe. ¿Reemplazarlo?
+Full reset (all settings, memories and colours are lost)	Restablecimiento total (se pierden todos los ajustes, memorias y colores)
+SDRLink goes back to how it was when first installed: starting WebSDR favorites, no memory, no scan, original colours, browser data deleted.	SDRLink vuelve a estar como en su primera instalación: favoritos WebSDR iniciales, ninguna memoria, ninguna exploración, colores originales, datos del navegador borrados.
+Partial reset:	Restablecimiento parcial:
+Colours (buttons, REC, palette)	Colores (botones, REC, paleta)
+WebSDR (favorites and favorite lists, back to the starting ones)	WebSDR (favoritos y listas de favoritos, vueltos a los iniciales)
+Configuration (rig, interface, sync, audio, display, language, name…)	Configuración (equipo, interfaz, sincronización, sonido, vista, idioma, nombre…)
+Built-in browser data (cache, cookies, settings kept by the WebSDR sites)	Datos del navegador integrado (caché, cookies, ajustes guardados por los sitios WebSDR)
+Worth trying if the WebSDR pages no longer show (empty window, as if there were no Internet).	Pruébelo si las páginas de los WebSDR ya no se muestran (ventana vacía, como sin Internet).
+Reset	Restablecer
+SDRLink will then restart. The current settings are kept in {0} (Import/Export can load them back). SDRLink updates never reset anything.	SDRLink se reiniciará después. Los ajustes actuales se guardan en {0} (Importar/Exportar puede volver a cargarlos). Las actualizaciones de SDRLink nunca restablecen nada.
+Connecting...	Conectando...
+Connected, waiting for the rig...	Conectado, esperando al equipo...
+Rig online	Equipo en línea
+The rig does not answer (check port, baud rate, CI-V address, CAT menu)	El equipo no responde (compruebe puerto, velocidad, dirección CI-V, menú CAT)
+Error: 	Error: 
+Profile:	Perfil:
+Rename	Cambiar nombre
+Scan type:	Tipo de exploración:
+Frequencies	Frecuencias
+Start (kHz):	Inicio (kHz):
+End (kHz):	Fin (kHz):
+Time on each frequency:	Tiempo en cada frecuencia:
+Skipped ranges (from … to … kHz):	Rangos excluidos (de … a … kHz):
++ Skipped range	+ Rango excluido
+Memories to scan:	Memorias a explorar:
+Time on each memory:	Tiempo en cada memoria:
+(no memory: Memories button)	(ninguna memoria: botón Memorias)
+Start scan	Iniciar la exploración
+from	de
+to	a
+First type a profile name in the "Profile" box.	Primero escriba un nombre de perfil en la casilla «Perfil».
+First choose a profile in the list, then type its new name in the box and click Rename.	Primero elija un perfil en la lista, luego escriba su nuevo nombre en la casilla y haga clic en Cambiar nombre.
+Choose in the list the profile to delete.	Elija en la lista el perfil que desea eliminar.
+Enter different start and end frequencies, in kHz (e.g. 7000 and 7200).	Indique frecuencias de inicio y fin diferentes, en kHz (p. ej. 7000 y 7200).
+All frequencies from start to end are in skipped ranges.	Todas las frecuencias del inicio al final están en rangos excluidos.
+Check at least one memory to scan.	Marque al menos una memoria a explorar.
+memories: {0}, {1}	memorias: {0}, {1}
+skipped ranges: {0}	rangos excluidos: {0}
+{0} s	{0} s
+{0} min	{0} min
+Replace the profile "{0}" with the settings shown?	¿Sustituir el perfil «{0}» por los ajustes mostrados?
+{0} profiles at most: delete one first.	{0} perfiles como máximo: elimine uno primero.
+The profile "{0}" already exists.	El perfil «{0}» ya existe.
+Delete the profile "{0}"?	¿Eliminar el perfil «{0}»?
+Skipped range no. {0}: enter two frequencies in kHz (e.g. 7097 and 7103).	Rango excluido n.º {0}: indique dos frecuencias en kHz (p. ej. 7097 y 7103).
+No TCI server at 	No hay servidor TCI en 
+TCI connection lost	Conexión TCI perdida
+unavailable	no disponible
+unexpected format	formato inesperado
+Find WebSDRs (France and neighbouring countries)	Buscar WebSDR (Francia y países vecinos)
+All	Todos
+Max distance from the centre of France (km):	Distancia máx. al centro de Francia (km):
+Filter:	Filtro:
+Type:	Tipo:
+Location	Ubicación
+Country	País
+Users	Usuarios
+Add checked to favorites	Añadir marcados a favoritos
+Refresh	Actualizar
+Searching directories (websdr.org, KiwiSDR, ReceiverBook)…	Buscando en los directorios (websdr.org, KiwiSDR, ReceiverBook)…
+Please select a receiver in the list first.	Seleccione primero un receptor en la lista.
+Please check the receivers to add first.	Marque primero los receptores que desea añadir.
+Add to favorites	Añadir a favoritos
+{0} receiver(s) shown, {1} checked, {2} already in favorites hidden   —   sources: 	{0} receptor(es) mostrado(s), {1} marcado(s), {2} ya en favoritos ocultado(s)   —   fuentes: 
+{0} favorite(s) added to "{1}". You can rename them in "Manage favorites…".	{0} favorito(s) añadido(s) a «{1}». Puede cambiarles el nombre en «Gestionar favoritos…».
+Profile name	Nombre del perfil
+Noise reducer (DNR)	Reductor de ruido (DNR)
+Check at startup	Comprobar al iniciar
+Name or callsign for WebSDRs	Nombre o indicativo para los WebSDR
+Import: this file does not contain SDRLink or PhoneSDRLink settings	Importar: este archivo no contiene ajustes de SDRLink ni de PhoneSDRLink
+Configuration (display, language, name…)	Configuración (pantalla, idioma, nombre…)
+Favorites, memories and scan profiles already in the app:	Favoritos, memorias y perfiles de escaneo ya presentes en la aplicación:
+Full reset (all settings, favorites and memories are lost)	Restablecimiento total (se pierden todos los ajustes, favoritos y memorias)
+Full reset: all settings, favorites, memories and scans will be lost.	Restablecimiento total: se perderán todos los ajustes, favoritos, memorias y escaneos.
+⚠ Warning	⚠ Atención
+Continue?	¿Continuar?
+WebSDR address	Dirección del WebSDR
+Check a single favorite.	Marque un solo favorito.
+Tick to add to favorites; long-press a receiver to listen to it.	Marque para añadir a favoritos; mantenga pulsado un receptor para escucharlo.
+◀ swipe: − frequency | + frequency ▶	◀ deslizar: − frecuencia | + frecuencia ▶
+🔇 Muted	🔇 Silenciado
+The page crashed: reloading	La página se ha bloqueado: recarga
+Phone call: WebSDR sound muted	Llamada telefónica: sonido del WebSDR silenciado
+PhoneSDRLink: updates	PhoneSDRLink: actualizaciones
+You are using the latest version.	Está usando la última versión.
+Sort by:	Ordenar por:
+🔒 Locked: press Lock to change	🔒 Bloqueado: pulse Bloqueo para cambiar
+Mute	Silencio
+INIT: restarting the WebSDR	INIT: reiniciando el WebSDR
+Lock	Bloqueo
+This page cannot be displayed in this app	Esta página no se puede mostrar en esta aplicación
+Keep the screen on	Impedir que la pantalla se apague
+Spectrum zoom (1 kHz per mm)	Zoom del espectro (1 kHz por mm)
+Cannot record: no audio	No se puede grabar: no hay audio
+Cannot record: 	No se puede grabar:
+The recordings are in Music/PhoneSDRLink	Las grabaciones están en Música/PhoneSDRLink
+Listening to "{0}"	Escuchando "{0}"
+{0} minutes	{0} minutos
+Cancel the timer	Cancelar el temporizador
+Other duration (minutes)…	Otra duración (minutos)…
+Cut the sound and close the application in:	Cortar el sonido y cerrar la aplicación en:
+Duration in minutes	Duración en minutos
+Invalid duration (1 to 1440 minutes).	Duración no válida (de 1 a 1440 minutos).
+At the same time as the sound ({0} min)	Al mismo tiempo que el sonido ({0} min)
+{0} min (after the sound is cut)	{0} min (después de cortar el sonido)
+The recording in progress stops in:	La grabación en curso se detiene en:
+Stop the recording in (minutes)	Detener la grabación en (minutos)
+The sound will be cut and the application closed in {0} min	El sonido se cortará y la aplicación se cerrará en {0} min
+(recording stopped in {0} min)	(grabación detenida en {0} min)
+Timer cancelled	Temporizador cancelado
+Sound cut; the application will close when the recording ends	Sonido cortado; la aplicación se cerrará al terminar la grabación
+Cannot set the bandwidth: no active WebSDR	No se puede ajustar el ancho de banda: ningún WebSDR activo
+WebSDR default filter	Filtro predeterminado del WebSDR
+Other value (kHz)…	Otro valor (kHz)…
+Signal bandwidth:	Ancho de banda de la señal:
+Bandwidth in kHz (0.3 to 12)	Ancho de banda en kHz (0,3 a 12)
+Invalid value (0.3 to 12 kHz).	Valor no válido (0,3 a 12 kHz).
+Bandwidth: WebSDR default filter	Ancho de banda: filtro predeterminado del WebSDR
+Bandwidth: {0}	Ancho de banda: {0}
+The recording continues on the new WebSDR	La grabación continúa en el nuevo WebSDR
+Check for updates at startup	Buscar actualizaciones al iniciar
+PhoneSDRLink V{0} is available (you are using V{1}).	PhoneSDRLink V{0} está disponible (usa la V{1}).
+Update available	Actualización disponible
+Download and install now? Android will ask for confirmation.	¿Descargar e instalar ahora? Android pedirá confirmación.
+Install	Instalar
+Open the download page?	¿Abrir la página de descarga?
+Downloading the update…	Descargando la actualización…
+Update failed: opening the download page	Error de actualización: se abre la página de descarga
+Update installation cancelled or failed	Instalación de la actualización cancelada o fallida
+Search the list…	Buscar en la lista…
+Bandwidth in kHz (0.1 to 15)	Ancho de banda en kHz (0,1 a 15)
+Invalid value (0.1 to 15 kHz).	Valor no válido (0,1 a 15 kHz).
+Automatic WebSDR reset	Reinicio automático del WebSDR
+Reloads the WebSDR if the sound has been lost for 30 s (unless volume is zero or muted).	Recarga el WebSDR si el sonido se pierde durante 30 s (salvo volumen a cero o silencio).
+No sound for 30 s: the WebSDR is reloaded.	Sin sonido desde hace 30 s: se recarga el WebSDR.
+Main screen colours:	Colores de la pantalla principal:
+Button background	Fondo de los botones
+Button text	Texto de los botones
+Frequency text	Texto de la frecuencia
+Frequency background	Fondo de la frecuencia
+Tuning bar foreground	Primer plano de la barra de sintonía
+Tuning bar background	Fondo de la barra de sintonía
+Default colours	Colores por defecto
+Choose a colour	Elija un color
+Same colour as its counterpart (text would vanish): pick another one	Mismo color que su contraparte (el texto desaparecería): elija otro
+Colours	Colores
+Colours…	Colores…
+General background	Fondo general
+Custom colour (RGB)	Color personalizado (RGB)
+G	G
+Headset button: stop the scan	Botón del auricular: detener el escaneo
+Pressing the earphone or headset button stops the scan; pressing again resumes it.	Pulsar el botón del auricular o de los cascos detiene el escaneo; una nueva pulsación lo reanuda.
+headset button	botón del auricular
+Back one step: {0}	Atrás un paso: {0}
+Headset buttons (stop / start the scan)	Botones del auricular (parar / iniciar el escaneo)
+Earphone or headset button: stops the scan, then starts it again; a double press while it is stopped goes back one step. Unticked: the headset buttons are ignored.	Botón del auricular o de los cascos: detiene el escaneo y lo vuelve a iniciar; una doble pulsación con el escaneo detenido retrocede un paso. Sin marcar: se ignoran los botones del auricular.
+Quit the app	Salir de la aplicación
+Quit PhoneSDRLink? The sound and the scan stop.	¿Salir de PhoneSDRLink? El sonido y el escaneo se detienen.
+Quit	Salir
+FT8 / FreeDV decoder…	Decodificador FT8 / FreeDV…
+Decoder	Decodificador
+Analyses the WebSDR sound continuously, even when muted. FT8: USB or DATA mode, on an FT8 frequency (7.074, 14.074 MHz…); the phone clock must be accurate. FreeDV RADE: USB mode, on a RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	El sonido del WebSDR se analiza de forma continua, incluso silenciado. FT8: modo USB o DATA, en una frecuencia FT8 (7.074, 14.074 MHz…); el reloj del teléfono debe ser exacto. FreeDV RADE: modo USB, sobre una señal RADE (14.236 MHz…); la voz decodificada sustituye al sonido del WebSDR.
+UTC time · DT (s) · audio frequency (Hz) · message	Hora UTC · DT (s) · frecuencia de audio (Hz) · mensaje
+Starting…	Iniciando…
+FT8: listening	FT8: escuchando
+Decoder not available on this phone	Decodificador no disponible en este teléfono
+Decoder stopped	Decodificador detenido
+No sound to decode in this page	No hay sonido que decodificar en esta página
+FreeDV RADE needs a 64-bit phone	FreeDV RADE requiere un teléfono de 64 bits
+in sync (SNR {0} dB)	sincronizado (SNR {0} dB)
+signal lost	señal perdida
+in sync	sincronizado
+offset	desviación
+searching for the signal…	buscando la señal…
+FT8: {0} slots, {1} messages, delay {2} s	FT8: {0} ciclos, {1} mensajes, retardo {2} s
+Stop	Parar
+FT8 / FT4 / CW / RTTY / FreeDV decoder…	Decodificador FT8 / FT4 / CW / RTTY / FreeDV…
+Decoder colours (the two FT8 / FT4 periods):	Colores del decodificador (los dos periodos FT8 / FT4):
+Decoder: period 1	Decodificador: periodo 1
+Decoder: period 2	Decodificador: periodo 2
+The WebSDR sound is analysed continuously, even when muted. FT8 / FT4: USB or DATA mode, on an FT8 or FT4 frequency (7.074 / 7.0475, 14.074 / 14.080 MHz…); the phone clock must be accurate. CW: CW or USB mode, on a CW signal. RTTY: USB or LSB mode (at least 500 Hz bandwidth), on an RTTY signal (14.080 to 14.099 MHz…). FreeDV RADE: USB mode, on a RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	El sonido del WebSDR se analiza de forma continua, incluso silenciado. FT8 / FT4: modo USB o DATA, en una frecuencia FT8 o FT4 (7.074 / 7.0475, 14.074 / 14.080 MHz…); el reloj del teléfono debe ser exacto. CW: modo CW o USB, sobre una señal CW. RTTY: modo USB o LSB (al menos 500 Hz de ancho de banda), sobre una señal RTTY (14.080 a 14.099 MHz…). FreeDV RADE: modo USB, sobre una señal RADE (14.236 MHz…); la voz decodificada sustituye al sonido del WebSDR.
+UTC time · DT (s) · audio frequency (Hz) · message (FT8, FT4); UTC time · text (CW, RTTY)	Hora UTC · DT (s) · frecuencia de audio (Hz) · mensaje (FT8, FT4); hora UTC · texto (CW, RTTY)
+Show the latest messages on the main screen	Mostrar los últimos mensajes en la pantalla principal
+{3}: {0} slots, {1} messages, delay {2} s	{3}: {0} ciclos, {1} mensajes, retardo {2} s
+listening	escuchando
+reversed	invertido
+Settings (SET)…	Ajustes (SET)…
+CW settings (applied immediately):	Ajustes de CW (se aplican al instante):
+Automatic tone	Tono automático
+Automatic speed	Velocidad automática
+Tone: {0} Hz	Tono: {0} Hz
+Filter: {0} Hz	Filtro: {0} Hz
+Speed: {0} WPM	Velocidad: {0} WPM
+Detection threshold: {0} %	Umbral de detección: {0} %
+Squelch (signal / noise): ×{0}	Squelch (señal / ruido): ×{0}
+Letter gap: {0} dots	Espacio entre letras: {0} puntos
+Word gap: {0} dots	Espacio entre palabras: {0} puntos
+Default values	Valores por defecto
+Filter follows the speed	Filtro según la velocidad
+Drift tracking (AFC)	Seguimiento de deriva (AFC)
+AGC (fading): {0}	AGC (desvanecimiento): {0}
+slow	lento
+medium	medio
+fast	rápido
+RTTY settings (applied immediately):	Ajustes de RTTY (se aplican al instante):
+Speed (baud rate)	Velocidad (baudios)
+Shift between the two tones	Separación entre los dos tonos
+Polarity	Polaridad
+Automatic	Automático
+Normal (mark = low tone)	Normal (mark = tono bajo)
+Reversed	Invertida
+Automatic frequency	Frecuencia automática
+Low tone: {0} Hz	Tono bajo: {0} Hz
+A space returns to letters (UOS)	Un espacio vuelve a letras (UOS)
+Normal listening all the time; as soon as FreeDV RADE frames are decoded, the sound switches to the decoded speech. Suspended while another decoder is active, resumed as soon as it stops.	Escucha normal en todo momento; en cuanto se decodifican tramas FreeDV RADE, el sonido pasa a la voz decodificada. Se suspende mientras otro decodificador está activo y se reanuda al detenerse.
+Audio frequency: {0} Hz	Frecuencia de audio: {0} Hz
+Automatic frequency (strongest signal)	Frecuencia automática (señal más fuerte)
+Bottom of the screen	Parte inferior de la pantalla
+Cut the sound in:	Cortar el sonido en:
+FT8 / FT4 / CW / RTTY / PSK31 / SSTV / FreeDV decoder…	Decodificador FT8 / FT4 / CW / RTTY / PSK31 / SSTV / FreeDV…
+Folder: Android/data/fr.f5pbg.phonesdrlink/files/Pictures/SSTV	Carpeta: Android/data/fr.f5pbg.phonesdrlink/files/Pictures/SSTV
+No application can open the folder: look in Pictures › PhoneSDRLink	Ninguna aplicación puede abrir la carpeta: búscala en Pictures › PhoneSDRLink
+Open the folder of saved pictures	Abrir la carpeta de imágenes guardadas
+PSK31 settings (applied immediately):	Ajustes PSK31 (aplicados de inmediato):
+SSTV image saved: 	Imagen SSTV guardada:
+Save the pictures automatically (Pictures › PhoneSDRLink)	Guardar las imágenes automáticamente (Pictures › PhoneSDRLink)
+Speed	Velocidad
+Squelch (phase coherence): {0} %	Squelch (coherencia de fase): {0} %
+The recording in progress stops and the application closes in:	La grabación en curso se detiene y la aplicación se cierra en:
+The sound will be cut in {0} min; the recording will stop and the application close in {1} min	El sonido se cortará en {0} min; la grabación se detendrá y la aplicación se cerrará en {1} min
+Top of the screen	Parte superior de la pantalla
+Tuning bar	Barra de sintonía
+UTC time · DT (s) · audio frequency (Hz) · message (FT8, FT4); UTC time · text (CW, RTTY, PSK31); UTC time · picture mode (SSTV)	Hora UTC · DT (s) · frecuencia de audio (Hz) · mensaje (FT8, FT4); hora UTC · texto (CW, RTTY, PSK31); hora UTC · modo de imagen (SSTV)
+could not save	no se pudo guardar
+image complete	imagen completa
+image saved: 	imagen guardada:
+listening at %.0f Hz	escuchando a %.0f Hz
+searching for a signal…	buscando una señal…
+signal at %.0f Hz	señal a %.0f Hz
+too short, not saved	demasiado corta, no guardada
+unsupported mode (VIS %d)	modo no compatible (VIS %d)
+The WebSDR sound is analysed continuously, even when muted. FT8 / FT4: USB or DATA mode, on an FT8 or FT4 frequency (7.074 / 7.0475, 14.074 / 14.080 MHz…); the phone clock must be accurate. CW: CW or USB mode, on a CW signal. RTTY: USB or LSB mode (at least 500 Hz bandwidth), on an RTTY signal (14.080 to 14.099 MHz…). PSK31: USB mode, on a PSK31 signal (14.070, 7.035, 3.580 MHz…), the audio frequency is found automatically. SSTV: USB mode (at least 2.4 kHz bandwidth), on an SSTV frequency (14.230, 7.033, 3.730 MHz…); the mode is recognised automatically, the picture is shown and saved when it ends. FreeDV RADE: USB mode, on a RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	El sonido del WebSDR se analiza continuamente, incluso silenciado. FT8 / FT4: modo USB o DATA, en una frecuencia FT8 o FT4 (7,074 / 7,0475, 14,074 / 14,080 MHz…); el reloj del teléfono debe ser exacto. CW: modo CW o USB, sobre una señal CW. RTTY: modo USB o LSB (ancho de banda mínimo de 500 Hz), sobre una señal RTTY (14,080 a 14,099 MHz…). PSK31: modo USB, sobre una señal PSK31 (14,070, 7,035, 3,580 MHz…), la frecuencia de audio se encuentra automáticamente. SSTV: modo USB (ancho de banda mínimo de 2,4 kHz), en una frecuencia SSTV (14,230, 7,033, 3,730 MHz…); el modo se reconoce automáticamente, la imagen se muestra y se guarda al terminar. FreeDV RADE: modo USB, sobre una señal RADE (14,236 MHz…); la voz decodificada sustituye al sonido del WebSDR.
+CW or USB mode, on a CW signal. Settings (tone, filter, speed, thresholds…) under the text.	Modo CW o USB, sobre una señal CW. Ajustes (tono, filtro, velocidad, umbrales…) debajo del texto.
+Received text (reception frame): it will appear here.	Texto recibido (marco de recepción): aparecerá aquí.
+The WebSDR sound is analysed continuously, even when muted.	El sonido del WebSDR se analiza continuamente, incluso silenciado.
+USB mode (at least 2.4 kHz bandwidth), on an SSTV frequency (14.230, 7.033, 3.730 MHz…); the picture mode is recognised automatically, the picture builds up line by line and is saved when it ends.	Modo USB (ancho de banda de al menos 2,4 kHz), en una frecuencia SSTV (14.230, 7.033, 3.730 MHz…); el modo de imagen se reconoce automáticamente, la imagen se construye línea a línea y se guarda al terminar.
+USB mode, on a FreeDV RADE signal (14.236 MHz…); the decoded speech replaces the WebSDR sound.	Modo USB, sobre una señal FreeDV RADE (14.236 MHz…); la voz decodificada sustituye al sonido del WebSDR.
+USB mode, on a JT9 frequency (14.078, 7.078, 3.578 MHz…). 1-minute slots; the phone clock must be accurate.	Modo USB, en una frecuencia JT9 (14.078, 7.078, 3.578 MHz…). Franjas de 1 minuto; el reloj del teléfono debe ser preciso.
+USB mode, on a PSK31 signal (14.070, 7.035, 3.580 MHz…); the audio frequency is found automatically (or set by hand). PSK63 possible.	Modo USB, sobre una señal PSK31 (14.070, 7.035, 3.580 MHz…); la frecuencia de audio se encuentra automáticamente (o se ajusta a mano). PSK63 posible.
+USB mode, on a WSPR frequency (14.0956, 7.0386, 10.1387 MHz…: carrier frequency + 1500 Hz). 2-minute slots; the phone clock must be accurate; first results at the end of the first slot.	Modo USB, en una frecuencia WSPR (14.0956, 7.0386, 10.1387 MHz…: frecuencia de portadora + 1500 Hz). Franjas de 2 minutos; el reloj del teléfono debe ser preciso; primeros resultados al final de la primera franja.
+USB or DATA mode, on an FT8 (7.074, 14.074 MHz…) or FT4 (7.0475, 14.080 MHz…) frequency. The phone clock must be accurate.	Modo USB o DATA, en una frecuencia FT8 (7.074, 14.074 MHz…) o FT4 (7.0475, 14.080 MHz…). El reloj del teléfono debe ser preciso.
+USB or LSB mode (at least 500 Hz bandwidth), on an RTTY signal (14.080 to 14.099 MHz…). Settings under the text.	Modo USB o LSB (ancho de banda de al menos 500 Hz), sobre una señal RTTY (14.080 a 14.099 MHz…). Ajustes debajo del texto.
+UTC time · DT (s) · audio frequency (Hz) · message. The two periods (even and odd) are shown in two colours.	Hora UTC · DT (s) · frecuencia de audio (Hz) · mensaje. Los dos periodos (par e impar) se muestran en dos colores.
+UTC time · SNR (dB) · DT (s) · audio frequency (Hz) · callsign, locator, power (dBm).	Hora UTC · SNR (dB) · DT (s) · frecuencia de audio (Hz) · indicativo, locator, potencia (dBm).
+UTC time · SNR (dB) · DT (s) · audio frequency (Hz) · message.	Hora UTC · SNR (dB) · DT (s) · frecuencia de audio (Hz) · mensaje.
+UTC time · picture mode.	Hora UTC · modo de imagen.
+UTC time · text.	Hora UTC · texto.
+FT8 / FT4 / WSPR / JT9 / CW / RTTY / PSK31 / SSTV / FreeDV decoder…	Decodificador FT8 / FT4 / WSPR / JT9 / CW / RTTY / PSK31 / SSTV / FreeDV…
+(original position)	(posición original)
+Asks the WebSDR for a larger audio output buffer: more latency, in the hope of removing small dropouts. The WebSDR is reloaded when the value is changed.	Pide al WebSDR un búfer de salida de audio mayor: más latencia, con la esperanza de eliminar pequeños cortes del sonido. El WebSDR se recarga al cambiar el valor.
+Audio buffer: {0} ms; reloading the WebSDR	Búfer de audio: {0} ms; recargando el WebSDR
+Bottom left	Abajo a la izquierda
+Bottom right	Abajo a la derecha
+Copy "{0}" to ▸	Copiar "{0}" a ▸
+Digital modes	Modos digitales
+Extra audio buffer (test)	Búfer de audio adicional (prueba)
+IARU Region 1 (Europe, Africa)	IARU Región 1 (Europa, África)
+IARU Region 2 (Americas)	IARU Región 2 (América)
+IARU Region 3 (Asia-Pacific)	IARU Región 3 (Asia-Pacífico)
+INIT + − buttons	Botones INIT + −
+None (original setting)	Ninguno (ajuste original)
+Top left	Arriba a la izquierda
+Top right	Arriba a la derecha
+Usual {0} frequencies, {1}: they follow the decoder mode. Click to go there (long press: copy to a list).	Frecuencias habituales de {0}, {1}: siguen el modo del decodificador. Pulse para ir allí (pulsación larga: copiar a una lista).
+horizontal	horizontal
+vertical	vertical
+Active digital mode (frequency box)	Modo digital activo (cuadro de frecuencia)
+Detection threshold (applied immediately):	Umbral de detección (se aplica de inmediato):
+normal (original)	normal (original)
+slightly more sensitive	algo más sensible
+sensitive	sensible
+very sensitive	muy sensible
+maximum (risk of false detections)	máximo (riesgo de falsas detecciones)
+Weak-signal sensitivity: {0}	Sensibilidad a señales débiles: {0}
+The higher the value, the more the start code, the sync pulses and the lines are accepted with little signal.	Cuanto mayor es el valor, más fácilmente se aceptan el código de inicio, los pulsos de sincronización y las líneas con poca señal.
+— signal found again, line	— señal encontrada de nuevo, línea
+— start missing, picked up in progress	— falta el inicio, captado en curso
+Sensitivity	Sensibilidad
+Data loss	Pérdida de datos
+Sensitivity (1 to 10): the higher the number, the weaker the signals the decoder accepts (start code, sync pulses, lines), at the risk of a few false detections. Data loss (1 to 10): how long the decoder keeps going with a picture when the signal disappears (3 s at 1, 12 s at 4, 120 s at 10); if the signal comes back in that time, the picture resumes at the right line and the lost lines stay grey; after that time the picture is saved as it is and the decoder listens again (it then finds the mode by itself).	Sensibilidad (de 1 a 10): cuanto mayor es el número, más débiles son las señales que acepta el decodificador (código de inicio, pulsos de sincronización, líneas), con el riesgo de algunas falsas detecciones. Pérdida de datos (de 1 a 10): cuánto tiempo sigue el decodificador con una imagen cuando desaparece la señal (3 s con 1, 12 s con 4, 120 s con 10); si la señal vuelve en ese tiempo, la imagen continúa en la línea correcta y las líneas perdidas quedan grises; pasado ese tiempo, la imagen se guarda tal cual y el decodificador vuelve a escuchar (entonces encuentra el modo por sí mismo).
+Sensitivity (1 to 10): the higher the number, the weaker the signals the decoder accepts (start code, sync pulses, lines), at the risk of a few false detections.	Sensibilidad (1 a 10): cuanto mayor es el número, más débiles son las señales que acepta el decodificador (código de inicio, pulsos de sincronización, líneas), con el riesgo de algunas falsas detecciones.
+Data loss (1 to 10): how long the decoder keeps going with a picture when the signal disappears (3 s at 1, 12 s at 4, 120 s at 10). If the signal comes back in that time, the picture resumes at the right line and the lost lines stay grey. After that time the picture is saved as it is and the decoder listens again (it then finds the mode by itself).	Pérdida de datos (1 a 10): cuánto tiempo sigue el decodificador con una imagen cuando la señal desaparece (3 s con 1, 12 s con 4, 120 s con 10). Si la señal vuelve en ese tiempo, la imagen continúa en la línea correcta y las líneas perdidas quedan grises. Pasado ese tiempo, la imagen se guarda tal cual y el decodificador vuelve a escuchar (entonces encuentra el modo por sí solo).
+USB mode, on a FreeDV RADE V2 signal (FreeDV 3.0). Warning: V2 is still in development (waveform and neural networks may change, not compatible with FreeDV 2.x's V1): this version uses a snapshot of the sources of 6 November 2026 and may not decode future V2 signals. The decoded speech replaces the WebSDR sound.	Modo USB, sobre una señal FreeDV RADE V2 (FreeDV 3.0). Advertencia: V2 todavía está en desarrollo (la forma de onda y las redes neuronales pueden cambiar, no es compatible con V1 de FreeDV 2.x): esta versión usa una instantánea de las fuentes del 6 de noviembre de 2026 y puede que no decodifique futuras señales V2. La voz decodificada sustituye el sonido del WebSDR.
+Slow (30 s)	Lento (30 s)
+Normal (15 s)	Normal (15 s)
+Fast (10 s)	Rápido (10 s)
+USB mode, on a JS8Call frequency (14.078, 7.078, 3.578 MHz…). Receive only: heartbeat frames, directed messages, free text. Choose the transmitter's speed (the Speed list under the text): Slow (30 s slots), Normal (15 s), Fast (10 s), Turbo (6 s), Ultra (4 s); it must be the same as the station you listen to. The phone clock must be accurate.	Modo USB, en una frecuencia de JS8Call (14.078, 7.078, 3.578 MHz…). Solo recepción: tramas heartbeat, mensajes dirigidos, texto libre. Elija la velocidad del transmisor (la lista Velocidad bajo el texto): Lento (ranuras de 30 s), Normal (15 s), Rápido (10 s), Turbo (6 s), Ultra (4 s); debe ser la misma que la de la estación que escucha. El reloj del teléfono debe ser preciso.
+UTC time · SNR (dB) · DT (s) · audio frequency (Hz) · frame (sender callsign: addressee or command, text). The two periods (even and odd) are shown in two colours.	Hora UTC · SNR (dB) · DT (s) · frecuencia de audio (Hz) · trama (indicativo del remitente: destinatario o comando, texto). Los dos periodos (par e impar) se muestran en dos colores.
+Highlight	Resaltar
+USB or DATA mode, on an FT2 frequency (3.578, 7.052, 14.084 MHz…). FT2 is FT4 at double speed: 3.75 s slots, 2.5 s messages, 170 Hz wide. The phone clock must be accurate. Reception only; weak signals decode less well than in FT4 (shorter symbols).	Modo USB o DATA, en una frecuencia FT2 (3.578, 7.052, 14.084 MHz…). FT2 es FT4 a doble velocidad: ranuras de 3.75 s, mensajes de 2.5 s, 170 Hz de ancho. El reloj del teléfono debe ser preciso. Solo recepción; las señales débiles se decodifican peor que en FT4 (símbolos más cortos).
+Validate	Validar
+Back	Atrás
+Highlight: callsigns or texts to spot, separated by commas	Resaltar: indicativos o textos a localizar, separados por comas
+Finger ring: delay between two wheel strokes to accelerate	Anillo: retardo entre dos movimientos de la rueda para acelerar
+Two wheel strokes in the same direction closer together than this delay start the fast scroll; otherwise each stroke is a single step.	Dos movimientos de la rueda en el mismo sentido, separados por menos que este retardo, inician el desplazamiento rápido; de lo contrario, cada movimiento es un solo paso.
+Headset / Wheel	Auriculares / Rueda
+Finger ring: speed of the fast scroll (100 % = original speed)	Anillo: velocidad del desplazamiento rápido (100 % = velocidad original)
+Speed reached when several wheel strokes follow each other: from almost zero (10 %) to 150 %; 100 % is the original speed.	Velocidad alcanzada cuando se suceden varios toques de rueda: de casi cero (10 %) a 150 %; 100 % es la velocidad original.
+Reception buffer	Búfer de recepción
+Auto frequency change for digital modes	Cambio automático de frecuencia en modos digitales
+When a decoder is started, tunes to the nearest frequency (and mode) of that decoder's "Digital modes" list.	Al activar un decodificador, se sintoniza la frecuencia (y el modo) más cercana de la lista «Modos digitales» de ese decodificador.
+USB mode, on an Olivia signal (calling 8/250: 14.0729, 7.0729, 3.5729 MHz…; 16/500 and 32/1000 a little higher, around 14.075 and 14.106 MHz). Set the transmitter's number of tones and bandwidth (lists under the text): they must be the same as its own; common formats: 8/250, 16/500, 32/1000. The signal's centre is found automatically in the spectrum (or fixed by hand). The text appears in blocks, a few seconds after synchronisation; the signal can even be well below the noise. Receive only.	Modo USB, sobre una señal Olivia (llamada 8/250: 14.0729, 7.0729, 3.5729 MHz…; 16/500 y 32/1000 un poco más arriba, hacia 14.075 y 14.106 MHz). Ajuste el número de tonos y el ancho de banda del transmisor (listas bajo el texto): deben ser los mismos que los suyos; formatos habituales: 8/250, 16/500, 32/1000. El centro de la señal se encuentra automáticamente en el espectro (o se fija a mano). El texto aparece por bloques, unos segundos después de la sincronización; la señal puede estar incluso muy por debajo del ruido. Solo recepción.
+UTC time · text. Above the text, the status line shows the synchronisation, the signal-to-noise ratio and the frequency offset.	Hora UTC · texto. Encima del texto, la línea de estado muestra la sincronización, la relación señal/ruido y el desvío de frecuencia.
+USB mode, on a Contestia signal (an Olivia variant with 6-bit characters: 3.5825, 7.0425, 14.0725 MHz…). Set the transmitter's number of tones and bandwidth (lists under the text): common formats 8/250, 16/500, 32/1000. The signal's centre is found automatically in the spectrum (or fixed by hand). Receive only.	Modo USB, sobre una señal Contestia (variante de Olivia con caracteres de 6 bits: 3.5825, 7.0425, 14.0725 MHz…). Ajuste el número de tonos y el ancho de banda del transmisor (listas bajo el texto): formatos habituales 8/250, 16/500, 32/1000. El centro de la señal se encuentra automáticamente en el espectro (o se fija a mano). Solo recepción.
+USB mode, on a Hellschreiber signal (Feld Hell: 14.063, 7.046, 3.592 MHz…; FM Hell 105: 3.585, 7.0695, 10.1425 MHz…). Choose the transmitter's variant in the list under the picture: Feld Hell, Slow Hell, Hell X5, Hell X9, FM Hell 105, FM Hell 245 or Hell 80. The text is not decoded into letters: it is written as a picture that you read by eye, like on the original machine (14-dot lines scrolling up). The frequency is found automatically in the spectrum; the dot rows line up by themselves. Receive only.	Modo USB, sobre una señal Hellschreiber (Feld Hell: 14.063, 7.046, 3.592 MHz…; FM Hell 105: 3.585, 7.0695, 10.1425 MHz…). Elija la variante del transmisor en la lista bajo la imagen: Feld Hell, Slow Hell, Hell X5, Hell X9, FM Hell 105, FM Hell 245 o Hell 80. El texto no se decodifica en letras: se escribe como una imagen que se lee a simple vista, como en la máquina original (líneas de 14 puntos que se desplazan hacia arriba). La frecuencia se encuentra automáticamente en el espectro; las filas de puntos se alinean solas. Solo recepción.
+Picture: the letters are written from left to right and the line wraps at its end. If the text looks slanted, the two stations' clocks differ slightly: tracking catches up by itself.	Imagen: las letras se escriben de izquierda a derecha y la línea salta al llegar al final. Si el texto parece inclinado, los relojes de las dos estaciones difieren un poco: el seguimiento se corrige solo.
+{0} settings (applied immediately):	Ajustes de {0} (se aplican de inmediato):
+Speed: about {0} characters per second ({1} tones over {2} Hz)	Velocidad: unos {0} caracteres por segundo ({1} tonos en {2} Hz)
+Number of tones	Número de tonos
+Signal bandwidth	Ancho de banda de la señal
+Automatic signal centre	Centro de señal automático
+Signal centre: {0} Hz	Centro de la señal: {0} Hz
+Reversed signal (opposite sideband)	Señal invertida (banda lateral opuesta)
+Frequency search margin: ± {0} tones	Margen de búsqueda de frecuencia: ± {0} tonos
+Synchronisation integration: {0}	Integración de la sincronización: {0}
+Synchronisation threshold (signal / noise): ×{0}	Umbral de sincronización (señal / ruido): ×{0}
+Hell settings (applied immediately):	Ajustes de Hell (se aplican de inmediato):
+Transmitter variant	Variante del transmisor
+Squelch: {0}	Squelch: {0}
+none	ninguno
+Swap the tones (FM Hell 105 / 245, Hell 80)	Invertir los tonos (FM Hell 105 / 245, Hell 80)
+Clear the screen	Borrar la pantalla
+Save the picture	Guardar la imagen
+Nothing to save	Nada que guardar
+Could not save	No se pudo guardar
+Picture saved: 	Imagen guardada: 
+Olivia: settings refused	Olivia: ajustes rechazados
+listening at %d Hz	escuchando en %d Hz
+in sync, S/N %.0f dB, offset %+.0f Hz, centre %d Hz	sincronizado, S/N %.0f dB, desvío %+.0f Hz, centro %d Hz
+searching for a signal… (centre %d Hz)	buscando una señal… (centro %d Hz)
+receiving at %.0f Hz (S/N %.0f dB)	recibiendo en %.0f Hz (S/N %.0f dB)
+searching for a signal… (%.0f Hz)	buscando una señal… (%.0f Hz)
+Stored: 	Guardado: 
+Delete from the "Mem" list?	¿Eliminar de la lista "Mem"?
+Empty list: "Store" or the automatic storing fills it.	Lista vacía: "Store" o el guardado automático la rellenan.
+Long press a line to delete it.	Pulsación larga en una línea: eliminarla.
+Decoder button (SET)	Botón Decodificador (SET)
+Store in "Memories" ▸	Guardar en "Memories" ▸
+Delete from the "Mem" list	Eliminar de la lista "Mem"
+Long press a line: store it in "Memories" or delete it.	Pulsación larga en una línea: guardarla en "Memories" o eliminarla.
+waiting for a signal…	esperando una señal…
+looking for the phasing…	buscando la fasificación…
+picture: %d lines (%d:%02d)	imagen: %d líneas (%d:%02d)
+phasing: %d lines	fasificación: %d líneas
+USB mode, on a weather-fax station (carrier frequency − 1.9 kHz; the "Digital modes" list gives the right value). Choose the lines per minute (120 for most stations). The decoder waits for the phasing, then locks the line start and corrects the slant by itself; the picture is saved when it ends (stop tone or signal lost). Arriving in the middle of a picture: "Start the picture now". Receive only.	Modo USB, en una estación de fax meteorológico (frecuencia de la portadora − 1,9 kHz; la lista "Digital modes" da el valor correcto). Elija las líneas por minuto (120 en la mayoría de las estaciones). El decodificador espera la fasificación, fija solo el inicio de línea y corrige la inclinación; la imagen se guarda al final (tono de parada o pérdida de señal). Si llega a mitad de imagen: "Iniciar la imagen ahora". Solo recepción.
+UTC time · picture events. The picture stays visible under the status line.	Hora UTC · eventos de la imagen. La imagen sigue visible bajo la línea de estado.
+Lines per minute	Líneas por minuto
+Reverse (LSB reception, or negative fax)	Invertir (recepción en LSB o fax negativo)
+Start the picture now	Iniciar la imagen ahora
+End the picture	Terminar la imagen
+Tolerant phasing detection	Detección tolerante de la fasificación
+A little	Un poco
+A lot	Mucho
+Trigger on the 300 Hz start tone	Arrancar con el tono de inicio de 300 Hz
+Re-align a picture joined midway	Realinear una imagen tomada a mitad
+Black frame	Marco negro
+White margin	Margen blanco
+start tone heard: looking for the phasing…	tono de inicio oído: buscando la fasificación…
+Settings…	Parámetros…
+Settings	Parámetros
+Share the frequency	Compartir la frecuencia
+No WebSDR to share	Ningún WebSDR para compartir
+Invalid share link	Enlace compartido no válido
+Shared frequency	Frecuencia compartida
+Open {0} on {1}?	¿Abrir {0} en {1}?
+{0} on {1}	{0} en {1}
+Update now	Actualizar ahora
+The update downloads and installs by itself; Android may ask for a final confirmation.	La actualización se descarga e instala sola; Android puede pedir una última confirmación.
+Downloading… {0}%	Descargando… {0} %
+Downloading…	Descargando…
+Installing… confirm in the Android window if it appears.	Instalando… confirme en la ventana de Android si aparece.
+Update failed. Check the connection and try again.	Error en la actualización. Compruebe la conexión e inténtelo de nuevo.
+Installation cancelled or failed. You can try again.	Instalación cancelada o fallida. Puede volver a intentarlo.
+Max distance from the current position (km):	Distancia máx. desde la posición actual (km):
+Find WebSDRs	Buscar WebSDR
+Power saving mode	Modo ahorro
+Limits the WebSDR spectrum and waterfall animation to about 20 frames per second instead of 60: the processor and graphics chip work less, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected. Useful on 4G, on battery or when the phone gets hot; the spectrum is slightly less smooth.	Limita la animación del espectro y de la cascada del WebSDR a unas 20 imágenes por segundo en lugar de 60: el procesador y el chip gráfico trabajan menos, el teléfono se calienta menos y la batería dura más. El sonido y los decodificadores no se ven afectados. Útil en 4G, con batería o cuando el teléfono se calienta; el espectro es un poco menos fluido.
+Detects steady whistles (carriers) in the sound and attenuates them automatically. The level, from 1 (original setting) to 10, increases the number of whistles handled and the strength of the action. Not applied in CW or in digital modes (DATA, decoders).	Detecta los silbidos fijos (portadoras) en el sonido y los atenúa automáticamente. El nivel, de 1 (ajuste original) a 10, aumenta el número de silbidos tratados y la fuerza de la acción. No se aplica en CW ni en modos digitales (DATA, decodificadores).
+Attenuates the background hiss when there is no useful signal. The level, from 1 (light) to 10 (strong), sets the strength of the reduction; a high level can make voices sound slightly metallic. Not applied while a digital decoder is running.	Atenúa el soplido de fondo cuando no hay señal útil. El nivel, de 1 (suave) a 10 (fuerte), fija la fuerza de la reducción; un nivel alto puede hacer que las voces suenen algo metálicas. No se aplica mientras funciona un decodificador digital.
+Time without sound before the reload	Tiempo sin sonido antes de recargar
+Reloads the WebSDR when the sound has been lost for the chosen time (10 to 60 s), for example after a server drop or a WebSDR time-out. Three attempts in a row at most.	Recarga el WebSDR cuando el sonido se ha perdido durante el tiempo elegido (de 10 a 60 s), por ejemplo tras un corte del servidor o un tiempo de espera agotado del WebSDR. Como máximo tres intentos seguidos.
+No sound for {0} s: the WebSDR is reloaded.	Sin sonido desde hace {0} s: se recarga el WebSDR.
+Setting button colours:	Colores de los botones de ajuste:
+Active button (function on)	Botón activo (función en marcha)
+Busy button (scan, REC, search…)	Botón en curso (escaneo, REC, búsqueda…)
+CPU / RAM resources	Recursos de procesador / RAM
+Live measurements, only while this window is open.	Mediciones en directo, solo mientras esta ventana está abierta.
+The WebSDR page process (WebView) is separate: the application cannot measure it.	El proceso de la página WebSDR (WebView) es independiente: la aplicación no puede medirlo.
+⚠ Warning: permanent FreeDV decoding noticeably raises the processor load (about 10 to 25 % of one core on a OnePlus Nord smartphone) and can make the phone hot and drain the battery.	⚠ Atención: la decodificación FreeDV permanente aumenta notablemente la carga del procesador (de un 10 a un 25 % de un núcleo en un smartphone OnePlus Nord) y puede calentar el teléfono y agotar la batería.
+To check the load: SET › CPU / RAM resources.	Para comprobar la carga: SET › Recursos de procesador / RAM.
+Volume per WebSDR	Volumen por WebSDR
+The volume set with the phone keys is remembered for the displayed WebSDR, if it is in your favorites. When you come back to this WebSDR, the phone volume is set back to that level automatically; a WebSDR without a remembered level keeps the current volume. The level is saved with the favorites: it is exported and imported with them.	El volumen ajustado con las teclas del teléfono se recuerda para el WebSDR mostrado, si está en sus favoritos. Al volver a ese WebSDR, el volumen del teléfono se restablece solo a ese nivel; un WebSDR sin nivel guardado conserva el volumen del momento. El nivel se guarda con los favoritos: se exporta e importa con ellos.
+phone button	botón del teléfono
+Voice command of the scan	Comando de voz del escaneo
+During a scan, the microphone listens for four words: "stop" pauses the scan, "start" resumes it, "plus un" moves one step of the tuning bar forward and "moins un" one step back. Recognition runs inside the phone, without Internet. The microphone is open only during a scan (and for 5 minutes after it is paused), with the application on screen. It also hears the loudspeaker: with a headset, reliability is much better. Listening raises the processor and memory load.	Durante un escaneo, el micrófono escucha cuatro palabras: «stop» pausa el escaneo, «start» lo reanuda, «plus un» avanza un paso de la regla de sintonía y «moins un» retrocede un paso. El reconocimiento se hace en el teléfono, sin Internet. El micrófono solo está abierto durante un escaneo (y 5 minutos después de su pausa), con la aplicación en pantalla. También oye el altavoz: con auriculares la fiabilidad es mucho mejor. La escucha aumenta la carga del procesador y de la memoria.
+Voice model: installed.	Modelo de voz: instalado.
+Voice model: not downloaded.	Modelo de voz: no descargado.
+Delete the voice model	Eliminar el modelo de voz
+Download the voice model (40 MB)	Descargar el modelo de voz (40 MB)
+Download the voice model first.	Descargue primero el modelo de voz.
+Microphone access refused.	Acceso al micrófono denegado.
+Voice model downloaded.	Modelo de voz descargado.
+Download failed. Check the connection and try again.	Error de descarga. Compruebe la conexión e inténtelo de nuevo.
+voice command	comando de voz
+Voice command: "{0}"	Comando de voz: «{0}»
+Reset the voice model	Restablecer el modelo de voz
+The voice model follows the application language, with the orders in that language (in French: stop, start, plus un, moins un). Languages without a voice model use English (stop, start, plus one, minus one). If you change the language, use "Reset the voice model".	El modelo de voz sigue el idioma de la aplicación, con las órdenes en ese idioma (en francés: stop, start, plus un, moins un). Los idiomas sin modelo de voz usan inglés (stop, start, plus one, minus one). Si cambia de idioma, use «Restablecer el modelo de voz».
+Noise reducer type	Tipo de reductor
+Light (phone)	Ligero (teléfono)
+Classic	Clásico
+Improved (MMSE-LSA)	Mejorado (MMSE-LSA)
+AI (RNNoise)	IA (RNNoise)
+Types: light (browser filters, easiest on the phone), classic (spectral filter), improved (MMSE-LSA, less distorted voice) and AI (RNNoise neural network, the noise can almost vanish between words, uses more processor). Each type keeps its own level.	Tipos: ligero (filtros del navegador, el que menos carga el teléfono), clásico (filtro espectral), mejorado (MMSE-LSA, voz menos deformada) e IA (red neuronal RNNoise, el ruido puede casi desaparecer entre palabras, usa más procesador). Cada tipo conserva su propio nivel.
+Notch type	Tipo de notch
+Adaptive (LMS)	Adaptativo (LMS)
+Spectral (FFT)	Espectral (FFT)
+Types: classic (browser notch filters that follow the detected whistles), adaptive (a filter learns and continuously subtracts steady whistles; it follows drifting ones), spectral (FFT analysis: steady lines are brought down to the level of their neighbours). Each type keeps its own level; the higher it is, the faster and stronger the DNF acts, with a risk of touching the voice.	Tipos: clásico (filtros notch del navegador que siguen los silbidos detectados), adaptativo (un filtro aprende y resta continuamente los silbidos estables; sigue los que derivan), espectral (análisis por FFT: las rayas estables se bajan al nivel de sus vecinas). Cada tipo conserva su propio nivel; cuanto más alto, más rápido y fuerte actúa el DNF, con riesgo de afectar a la voz.
+Scan of the {0} m band	Escaneo de la banda de {0} m
+No sound after the screen woke up: the WebSDR is reloaded.	Sin sonido tras encender la pantalla: se recarga el WebSDR.
++ Range	+ Zona
+Skipped ranges (kHz):	Zonas omitidas (kHz):
+Pause on signal	Pausa con señal
+pause on signal {0}	pausa con señal {0}
+Scan paused on {0}: signal {1} dB, resumes in {2}	Escaneo en pausa en {0}: señal {1} dB, continúa en {2}
+Signal threshold (S/N):	Umbral de señal (S/N):
+Steps back:	Pasos atrás:
+Scan of the extended 27 MHz band	Escaneo de la banda ampliada de 27 MHz
+Flat	Plano
+Clear voice (presence)	Voz clara (presencia)
+Bass cut	Corte de graves
+Warm	Cálido
+Softened treble	Agudos suavizados
+DX (boosted midrange)	DX (medios realzados)
+Equalizer on	Ecualizador activado
+Preset…	Preajuste…
+10-band equalizer — PhoneSDRLink	Ecualizador de 10 bandas — PhoneSDRLink
+(-10 slow, 0 normal, 10 fast)	(-10 lenta, 0 normal, 10 rápida)
+(the other one takes over if needed)	(el otro toma el relevo si hace falta)
+1. Create a free key (Google account): open the page below, "Create API key", then copy the key.	1. Crear una clave gratuita (cuenta de Google): abrir la página de abajo, «Create API key», y copiar la clave.
+2. Paste the key here:	2. Pegar la clave aquí:
+Automatic (translation language)	Automática (idioma de la traducción)
+Clear	Borrar
+Gemini model:	Modelo Gemini:
+key accepted ✓	clave aceptada ✓
+key refused by Google	clave rechazada por Google
+listening…	escuchando…
+model "{0}" unknown to Google	modelo «{0}» desconocido para Google
+Mute received audio while reading	Silenciar el audio recibido durante la lectura
+no answer from Google (Internet connection?)	sin respuesta de Google (¿conexión a Internet?)
+paste the key first	pegue primero la clave
+Read the translation aloud	Leer la traducción en voz alta
+Show	Mostrar
+Speed:	Velocidad:
+Test the key	Probar la clave
+testing…	probando…
+Translate into:	Traducir a:
+translating…	traduciendo…
+Translation	Traducción
+Translation off	Traducción desactivada
+Translation on	Traducción activada
+Translation on (into: {0})	Traducción activada (a: {0})
+Translation: {0}	Traducción: {0}
+Translation: Google answered {0}	Traducción: Google respondió {0}
+Translation: Google daily quota reached, nothing more is sent; resumes around {0}	Traducción: cuota diaria de Google alcanzada, ya no se envía nada; se reanuda hacia las {0}
+Translation: Google free quota reached, new try in 1 minute	Traducción: cuota gratuita de Google alcanzada, nuevo intento en 1 minuto
+Translation: Google servers overloaded (not a quota problem), new try in a few seconds	Traducción: servidores de Google saturados (no es un problema de cuota), nuevo intento en unos segundos
+Translation: no answer from Google (Internet connection?)	Traducción: sin respuesta de Google (¿conexión a Internet?)
+Voice:	Voz:
+No sound to translate in this page	No hay sonido que traducir en esta página
+Paste	Pegar
+Paste the free Google key first.	Pegue primero la clave gratuita de Google.
+The speech received from the WebSDR is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	La voz recibida del WebSDR es transcrita y traducida por Google Gemini, gratis con una clave personal (cuota diaria). El audio recibido se envía a Google durante la traducción. Una pulsación larga en SET inicia o detiene la traducción. Buen resultado con una señal fuerte y limpia; con una señal débil, el reconocimiento se equivoca.
+Translation: Google key refused (SET > Translation)	Traducción: clave de Google rechazada (SET > Traducción)
+Translation: no "{0}" voice in the phone (Settings > Language > Text-to-speech)	Traducción: no hay voz «{0}» en el teléfono (Ajustes > Idioma > Síntesis de voz)
+Translation: phone speech synthesis unavailable	Traducción: síntesis de voz del teléfono no disponible
+FM squelch…	Squelch FM…
+FM squelch	Squelch FM
+In FM the sound is muted while the signal is too weak (hiss only). Set the slider just above the level measured when nobody is transmitting. 0 = no squelch. Only works in FM.	En FM el sonido se silencia mientras la señal es demasiado débil (solo ruido). Ponga el control justo por encima del nivel medido cuando nadie transmite. 0 = sin squelch. Solo actúa en FM.
+off	no
+Received signal: {0}	Señal recibida: {0}
+Received signal: no sound measured	Señal recibida: no se mide sonido
+The current mode is not FM: the squelch only works in FM.	El modo actual no es FM: el squelch solo actúa en FM.
+Level limiter	Limitador de nivel
+Threshold: {0} dB	Umbral: {0} dB
+Release time	Tiempo de recuperación
+Brings sound peaks below the threshold without changing the level of weak signals. Useful when a strong signal cuts or chops the sound on a Bluetooth headset. The lower the threshold (-20 dB), the stronger the limiting; -10 dB is a good start. A long release sounds smoother, a short one follows speech better.	Mantiene los picos de sonido por debajo del umbral sin cambiar el nivel de las señales débiles. Útil cuando una señal fuerte corta o entrecorta el sonido en unos auriculares Bluetooth. Cuanto más bajo el umbral (-20 dB), más fuerte la limitación; -10 dB es un buen comienzo. Una recuperación larga suena más suave, una corta sigue mejor la voz.
+Open Sony Headphones Connect	Abrir Sony Headphones Connect
+Phone Bluetooth settings	Ajustes Bluetooth del teléfono
+Phone sound effects	Efectos de sonido del teléfono
+Sony Headphones Connect is not installed	Sony Headphones Connect no está instalada
+These settings cannot be changed from PhoneSDRLink (the headset only accepts Sony's app): the buttons above open them directly. If the sound cuts on strong signals, try in Headphones Connect: System › Connection quality = "Prioritize stable connection"; Sound › DSEE Extreme = Off; Multipoint connection = Off if a PC or another device is paired; Adaptive Sound Control and Speak-to-Chat = Off. On the phone: Sound effects (Dolby / Dirac) = Off. The level limiter in SET can also help.	Estos ajustes no se pueden cambiar desde PhoneSDRLink (los auriculares solo aceptan la app de Sony): los botones de arriba los abren directamente. Si el sonido se corta con señales fuertes, pruebe en Headphones Connect: Sistema › Calidad de conexión = conexión estable; Sonido › DSEE Extreme = Desactivado; Multipunto = Desactivado si hay un PC u otro dispositivo emparejado; Adaptive Sound Control y Speak-to-Chat = Desactivados. En el teléfono: Efectos de sonido (Dolby / Dirac) = Desactivados. El limitador de nivel de SET también puede ayudar.
+Cut below 50 Hz (high-pass filter)	Cortar por debajo de 50 Hz (filtro paso alto)
+Control listening (diagnostic)	Escucha de control (diagnóstico)
+DNF/DNR on an http page: processed on the page's main thread, the sound may degrade (echo, dropouts). Turn the DNF/DNR off in SET if needed.	DNF/DNR en una página http: se procesa en el hilo principal de la página, el sonido puede degradarse (eco, cortes). Desactive el DNF/DNR en SET si hace falta.
+Recent apps (stop)	Apps recientes (detener)
+Free memory: {0} MB of {1} MB	Memoria libre: {0} MB de {1} MB
+Android does not let an app see all running apps: the list shows the apps used in the last 12 hours. A tap stops their background processes; a long press opens their info page, where "Force stop" is possible. An app with a foreground service (music, call, tracking) is not stopped by a tap.	Android no permite que una app vea todas las apps en ejecución: la lista muestra las usadas en las últimas 12 horas. Un toque detiene sus procesos en segundo plano; una pulsación larga abre su ficha, donde se puede «Forzar detención». Una app con servicio en primer plano (música, llamada, seguimiento) no se detiene con un toque.
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneSDRLink in the list and allow it, then come back here.	Para listar las apps recientes, Android exige el permiso «Acceso a datos de uso»: pulse el botón, elija PhoneSDRLink, permítalo y vuelva aquí.
+Allow access (Settings)	Permitir acceso (Ajustes)
+Also show system apps	Mostrar también las apps del sistema
+No recent app	Ninguna app reciente
+{0} ago	hace {0}
+Stop requested: {0}	Detención solicitada: {0}
+Hide	Ocultar
+Show	Mostrar
+Translator	Traductor
+Equalizer	Ecualizador
+stop requested at {0}	detención solicitada a las {0}

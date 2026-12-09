@@ -25,6 +25,10 @@ final class FreqBar extends View {
     private float lastX, carry, shift;
     private long lastMove;
     private boolean down;
+    Runnable onLong;            // appui de 2 secondes sans bouger (1.02 : place de la reglette, squelch)
+    private boolean longDone;
+    private float downX, downY;
+    private final Runnable longRun = new Runnable() { public void run() { longDone = true; down = false; carry = 0; invalidate(); if (onLong != null) onLong.run(); } };
 
     private VelocityTracker vt;
     private float flingV; private long flingT;
@@ -49,6 +53,17 @@ final class FreqBar extends View {
     };
 
     void stopFling() { flingV = 0; removeCallbacks(flingStep); }
+    boolean flinging() { return flingV != 0; }
+    int flingDir() { return flingV > 0 ? 1 : flingV < 0 ? -1 : 0; }
+
+    /** Bague JX-11 : chaque balayage rapproché lance ou accélère la roue (pct = vitesse en % de celle d'origine). */
+    void kick(int dir, int pct) {
+        boolean idle = flingV == 0; float f = pct / 100f;
+        flingV = Math.max(-4500f * f * dp, Math.min(4500f * f * dp, flingV + dir * 500 * f * dp));
+        if (Math.abs(flingV) < flingStop) flingV = 0;
+        flingT = SystemClock.uptimeMillis();
+        if (flingV != 0 && idle) postOnAnimation(flingStep);
+    }
 
     @Override protected void onDetachedFromWindow() { stopFling(); super.onDetachedFromWindow(); }
 
@@ -64,9 +79,12 @@ final class FreqBar extends View {
         switch (e.getActionMasked()) {
             case MotionEvent.ACTION_DOWN:
                 stopFling(); vt.clear(); vt.addMovement(e); getParent().requestDisallowInterceptTouchEvent(true);
+                longDone = false; downX = e.getX(); downY = e.getY(); removeCallbacks(longRun); postDelayed(longRun, 2000);
                 down = true; lastX = e.getX(); lastMove = e.getEventTime(); carry = 0; invalidate();
                 return true;
             case MotionEvent.ACTION_MOVE: {
+                if (longDone) return true;
+                if (Math.abs(e.getX() - downX) > 12 * dp || Math.abs(e.getY() - downY) > 12 * dp) removeCallbacks(longRun);
                 float dx = e.getX() - lastX; lastX = e.getX();
                 shift = (shift + dx) % (pxPerStep * 4); carry += dx;
                 int n = (int) (carry / pxPerStep);
@@ -78,6 +96,8 @@ final class FreqBar extends View {
                 return true; }
             case MotionEvent.ACTION_UP:
             case MotionEvent.ACTION_CANCEL: {
+                removeCallbacks(longRun);
+                if (longDone) { longDone = false; if (vt != null) { vt.recycle(); vt = null; } return true; }
                 down = false; float v = 0;
                 if (e.getActionMasked() == MotionEvent.ACTION_UP) { vt.computeCurrentVelocity(1000); v = vt.getXVelocity(); if (e.getEventTime() - lastMove > 120) v = 0; }   // doigt immobile avant de lâcher : pas de lancée
                 vt.recycle(); vt = null;
