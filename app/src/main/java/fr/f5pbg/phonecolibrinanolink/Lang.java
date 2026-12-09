@@ -40,7 +40,7 @@ final class Lang {
             String line;
             while ((line = r.readLine()) != null) {
                 int t = line.indexOf('\t');
-                if (t > 0) table.put(line.substring(0, t), line.substring(t + 1));
+                if (t > 0) table.put(line.substring(0, t).replace("\\n", "\n"), line.substring(t + 1).replace("\\n", "\n"));   // \n ecrit dans le fichier = retour a la ligne (textes sur plusieurs lignes)
             }
             r.close();
         } catch (Exception e) { table = null; }

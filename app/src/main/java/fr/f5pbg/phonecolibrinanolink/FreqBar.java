@@ -21,7 +21,7 @@ final class FreqBar extends View {
     private final RectF r = new RectF();
     private final float dp, pxPerStep;
     Listener listener;
-    String hint = "◀ glisser : − fréquence | + fréquence ▶";
+    String hint = Lang.T("◀ glisser : − fréquence | + fréquence ▶", "◀ drag: − frequency | + frequency ▶");
     private float lastX, carry, shift;
     private long lastMove;
     private boolean down;

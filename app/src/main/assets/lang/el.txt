@@ -892,6 +892,146 @@ No recent app	Καμία πρόσφατη εφαρμογή
 Stop requested: {0}	Ζητήθηκε διακοπή: {0}
 Hide	Απόκρυψη
 Show	Εμφάνιση
-Translator	Μεταφραστής
-Equalizer	Ισοσταθμιστής
+Translator	Μετάφραση
+Equalizer	EQ
 stop requested at {0}	διακοπή ζητήθηκε στις {0}
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneColibrinanoLink in the list and allow it, then come back here.	Για τη λίστα πρόσφατων εφαρμογών το Android απαιτεί την άδεια «Πρόσβαση χρήσης»: πατήστε το κουμπί, επιλέξτε PhoneColibrinanoLink, επιτρέψτε το και επιστρέψτε εδώ.
+Phone measurements (reception runs on the PC).	Μετρήσεις του τηλεφώνου (η λήψη τρέχει στον υπολογιστή).
+Wheel (JX-11 ring)	Τροχός (δαχτυλίδι JX-11)
+economy sound	οικονομικός ήχος
+very economical sound	πολύ οικονομικός ήχος
+frames/s	καρέ/s
+Sound (link data rate)	Ήχος (ρυθμός δεδομένων σύνδεσης)
+Normal	Κανονικό
+Economy	Οικονομικό
+Very economical	Πολύ οικονομικό
+Normal ≈ 400 kbit/s (home Wi-Fi); Economy ≈ 100 kbit/s (Internet); Very economical ≈ 50 kbit/s, 5 kHz band (weak 4G).	Κανονικό ≈ 400 kbit/s (Wi-Fi του σπιτιού)· Οικονομικό ≈ 100 kbit/s (Internet)· Πολύ οικονομικό ≈ 50 kbit/s, ζώνη 5 kHz (ασθενές 4G).
+Spectrum and waterfall: frames per second	Φάσμα και καταρράκτης: καρέ ανά δευτερόλεπτο
+Fewer frames per second: less data, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected.	Λιγότερα καρέ ανά δευτερόλεπτο: λιγότερα δεδομένα, το τηλέφωνο ζεσταίνεται λιγότερο και η μπαταρία διαρκεί περισσότερο. Ο ήχος και οι αποκωδικοποιητές δεν επηρεάζονται.
+JX-11 ring: one swipe = one step of the tuning bar; ring volume + key = list of modes, volume − = list of bandwidths.	Δαχτυλίδι JX-11: ένα σάρωμα = ένα βήμα της κλίμακας· πλήκτρο έντασης + του δαχτυλιδιού = λίστα τρόπων λειτουργίας, ένταση − = λίστα εύρους ζώνης.
+Adds a buffer to the sound received from the PC: more latency, in the hope of removing small dropouts (weak Wi-Fi, 4G).	Προσθέτει προσωρινή μνήμη στον ήχο που λαμβάνεται από τον υπολογιστή: περισσότερη καθυστέρηση, με την ελπίδα να εξαλειφθούν μικρές διακοπές (ασθενές Wi-Fi, 4G).
+Import: this file does not contain PhoneColibrinanoLink or PhoneSDRLink settings	Εισαγωγή: αυτό το αρχείο δεν περιέχει ρυθμίσεις του PhoneColibrinanoLink ή του PhoneSDRLink
+Full reset (all phone settings are lost)	Πλήρης επαναφορά (χάνονται όλες οι ρυθμίσεις του τηλεφώνου)
+Full reset: all phone settings will be lost (the ColibrinanoLink connection is kept).	Πλήρης επαναφορά: όλες οι ρυθμίσεις του τηλεφώνου θα χαθούν (η σύνδεση με το ColibrinanoLink διατηρείται).
+The received speech (ColibrinanoLink audio) is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	Η ομιλία που λαμβάνεται (ήχος του ColibrinanoLink) μεταγράφεται και μεταφράζεται από το Google Gemini, δωρεάν με προσωπικό κλειδί (ημερήσια ποσόστωση). Ο ήχος που λαμβάνεται στέλνεται στη Google κατά τη μετάφραση. Το παρατεταμένο πάτημα στο SET ξεκινά ή σταματά τη μετάφραση. Καλό αποτέλεσμα με ισχυρό και καθαρό σήμα· με ασθενές σήμα η αναγνώριση κάνει λάθη.
+No application can open the folder: look in Pictures › PhoneColibrinanoLink	Καμία εφαρμογή δεν μπορεί να ανοίξει τον φάκελο: δείτε στο Pictures › PhoneColibrinanoLink
+◀ drag: − frequency | + frequency ▶	◀ σύρετε: − συχνότητα | + συχνότητα ▶
+ColibrinanoLink link	Σύνδεση ColibrinanoLink
+Listening to ColibrinanoLink	Ακρόαση του ColibrinanoLink
+Translation key saved	Το κλειδί μετάφρασης αποθηκεύτηκε
+🔒 Locked: press Lock to change settings	🔒 Κλειδωμένο: πατήστε Κλείδωμα για αλλαγή
+Band	Ζώνη
+Timer	Χρονόμετρο
+🔒 Lock	🔒 Κλείδωμα
+🔓 Lock	🔓 Κλείδωμα
+TRANSMIT — tap = receive	ΕΚΠΟΜΠΗ — πάτημα = λήψη
+PTT requested… (tap = cancel)	Ζητήθηκε PTT… (πάτημα = ακύρωση)
+PTT  (transmit)	PTT  (εκπομπή)
+Filter width — 	Εύρος φίλτρου — 
+Tuning step	Βήμα συντονισμού
+No link with ColibrinanoLink: the settings will appear once connected.	Καμία σύνδεση με το ColibrinanoLink: οι ρυθμίσεις θα εμφανιστούν μετά τη σύνδεση.
+Connection to ColibrinanoLink… (	Σύνδεση στο ColibrinanoLink… (
+connected	συνδεδεμένο
+not connected	μη συνδεδεμένο
+Filter width (long press on the mode: full list)	Εύρος φίλτρου (παρατεταμένο πάτημα στον τρόπο: πλήρης λίστα)
+Noise blankers and notch (NR and automatic notch: SET)	Καταστολείς παρασίτων και notch (NR και αυτόματο notch: SET)
+Fast	Γρήγορο
+Medium	Μεσαίο
+Slow	Αργό
+AGC threshold	Κατώφλι AGC
+NB: the lower the value, the harder it cuts	NB: όσο χαμηλότερη η τιμή, τόσο πιο δυνατά κόβει
+NB RF: threshold	NB RF: κατώφλι
+NB IF: threshold	NB IF: κατώφλι
+Manual notch (notches are placed in ColibrinanoLink, AF spectrum)	Χειροκίνητο notch (τα notch τοποθετούνται στο ColibrinanoLink, φάσμα ακουστικών)
+Notch width	Εύρος των notch
+CW pitch	Τόνος CW
+All at 0 dB	Όλα στο 0 dB
+Key attenuator / preamp	Εξασθενητής / προενισχυτής του stick
+Key IQ rate (restarts reception on the PC)	Ρυθμός IQ του stick (επανεκκινεί τη λήψη στον υπολογιστή)
+Spectrum computed by the PC	Φάσμα υπολογισμένο από τον υπολογιστή
+Averaging	Μέσος όρος
+Link with the radio (HamRadioLink, on the PC)	Σύνδεση με τον πομποδέκτη (HamRadioLink, στον υπολογιστή)
+HamRadioLink: connected	HamRadioLink: συνδεδεμένο
+, ColibrinanoLink controls the radio	, το ColibrinanoLink ελέγχει τον πομποδέκτη
+HamRadioLink: not connected (no transmit)	HamRadioLink: μη συνδεδεμένο (χωρίς εκπομπή)
+Control	Έλεγχος
+Mute on transmit	Σίγαση κατά την εκπομπή
+Sync (like the right-click on Sync in ColibrinanoLink)	Sync (όπως το δεξί κλικ στο Sync στο ColibrinanoLink)
+Ignore transmit	Αγνόηση εκπομπής
+Frequency only	Μόνο συχνότητα
+PTT: one tap on PTT = transmit, a second = receive. Safety: with no news from the phone for 1 s, the PC returns to receive.	PTT: ένα πάτημα στο PTT = εκπομπή, δεύτερο = λήψη. Ασφάλεια: χωρίς νέα από το τηλέφωνο για 1 s, ο υπολογιστής επιστρέφει σε λήψη.
+On the station PC: ColibrinanoLink > Options > Remote server / Client choice (IP address shown in the window, port, password).	Στον υπολογιστή του σταθμού: ColibrinanoLink > Επιλογές > Επιλογή απομακρυσμένου διακομιστή / πελάτη (διεύθυνση IP στο παράθυρο, θύρα, κωδικός).
+PC IP address (e.g. 192.168.1.20)	Διεύθυνση IP του υπολογιστή (π.χ. 192.168.1.20)
+Password	Κωδικός πρόσβασης
+The link is always encrypted (AES-256). Over the Internet: port forwarding on the PC's router, long password.	Η σύνδεση είναι πάντα κρυπτογραφημένη (AES-256). Μέσω Internet: προώθηση θύρας στο router του υπολογιστή, μακρύς κωδικός.
+Sound data rate and frames per second: SET › Economy mode.	Ρυθμός δεδομένων ήχου και εικόνες ανά δευτερόλεπτο: SET › Οικονομική λειτουργία.
+Connection to ColibrinanoLink	Σύνδεση στο ColibrinanoLink
+Help	Βοήθεια
+The receiver is ColibrinanoLink (1.42 or later) on the station PC.\n\n• On the PC: Options > Remote server / Client choice: enable the server, port (7830), password, audio output "to the radio" for the microphone. The window shows the PC IP address.\n• Here: COLIBRI › Connection to ColibrinanoLink: IP address, port, password, Connect.\n\n• Frequency: tap = keypad (kHz). Tuning bar: drag to tune. Spectrum: touch or drag = tune, pinch or + / − = zoom.\n• Mode: tap = mode, long press = bandwidth. Band, Step: lists.\n• COLIBRI: connection to ColibrinanoLink (sub-window) and ColibrinanoLink settings in 5 tabs (Filters, Levels, Equalizer, Key, Radio), applied live on the PC.\n• SET: as in PhoneSDRLink: decoders (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV auto, economy mode (sound data rate, frames/s), dark mode, screen, spectrum zoom, automatic notch and noise reduction (those of the PC), buffer, limiter, monitoring, Sony headset, JX-11 ring, translation, recent apps, colors, language, updates, resources, export / import, reset. Long press on SET: translation on / off.\n• Step: long press = equalizer (presets). Tuning bar: hold 2 s without moving = top or bottom of the screen, squelch.\n• PTT: one tap = transmit, a second = receive (through HamRadioLink, "Control" on). With no news from the phone for 1 s, the PC returns to receive.\n• REC: records the sound as WAV in Music/PhoneColibrinanoLink (long press: open the folder). Mute: mutes the sound; long press = timer (mute the sound and close the app, including a running REC). Lock: blocks the controls (long press: quit). Volume: phone keys.\n\nOver the Internet: the link is always encrypted (AES-256). Forward the port on the PC's router, enter the public address here (or a DynDNS name), a long password (12 characters or more), and in SET › Economy mode: "Economy" or "High economy" sound, 15 or 8 frames/s.	Ο δέκτης είναι το ColibrinanoLink (1.42 ή νεότερο) στον υπολογιστή του σταθμού.\n\n• Στον υπολογιστή: Επιλογές > Επιλογή απομακρυσμένου διακομιστή / πελάτη: ενεργοποίηση διακομιστή, θύρα (7830), κωδικός, έξοδος ήχου «προς τον πομποδέκτη» για το μικρόφωνο. Το παράθυρο δείχνει τη διεύθυνση IP του υπολογιστή.\n• Εδώ: COLIBRI › Σύνδεση στο ColibrinanoLink: διεύθυνση IP, θύρα, κωδικός, Σύνδεση.\n\n• Συχνότητα: πάτημα = πληκτρολόγιο (kHz). Μπάρα συντονισμού: σύρετε για συντονισμό. Φάσμα: άγγιγμα ή σύρσιμο = συντονισμός, τσίμπημα ή + / − = ζουμ.\n• Τρόπος: πάτημα = τρόπος, παρατεταμένο πάτημα = εύρος. Ζώνη, Βήμα: λίστες.\n• COLIBRI: σύνδεση στο ColibrinanoLink (υποπαράθυρο) και ρυθμίσεις του ColibrinanoLink σε 5 καρτέλες (Φίλτρα, Στάθμες, Ισοσταθμιστής, Stick, Πομποδέκτης), που εφαρμόζονται ζωντανά στον υπολογιστή.\n• SET: όπως στο PhoneSDRLink: αποκωδικοποιητές (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), αυτόματο FreeDV, οικονομική λειτουργία (ρυθμός ήχου, εικόνες/s), σκοτεινή λειτουργία, οθόνη, ζουμ φάσματος, αυτόματο notch και μείωση θορύβου (του υπολογιστή), buffer, περιοριστής, ακρόαση ελέγχου, ακουστικά Sony, δαχτυλίδι JX-11, μετάφραση, πρόσφατες εφαρμογές, χρώματα, γλώσσα, ενημερώσεις, πόροι, εξαγωγή / εισαγωγή, επαναφορά. Παρατεταμένο πάτημα στο SET: μετάφραση ναι / όχι.\n• Βήμα: παρατεταμένο πάτημα = ισοσταθμιστής (προεπιλογές). Μπάρα συντονισμού: κρατήστε 2 s χωρίς κίνηση = πάνω ή κάτω στην οθόνη, squelch.\n• PTT: ένα πάτημα = εκπομπή, δεύτερο = λήψη (μέσω HamRadioLink, «Έλεγχος» ενεργό). Χωρίς νέα από το τηλέφωνο για 1 s, ο υπολογιστής επιστρέφει σε λήψη.\n• REC: εγγράφει τον ήχο σε WAV στο Music/PhoneColibrinanoLink (παρατεταμένο πάτημα: άνοιγμα φακέλου). Σίγαση: κόβει τον ήχο· παρατεταμένο πάτημα = χρονοδιακόπτης (διακοπή ήχου και κλείσιμο εφαρμογής, μαζί με τρέχον REC). Κλείδωμα: κλειδώνει τα χειριστήρια (παρατεταμένο πάτημα: έξοδος). Ένταση: πλήκτρα του τηλεφώνου.\n\nΜέσω Internet: η σύνδεση είναι πάντα κρυπτογραφημένη (AES-256). Προωθήστε τη θύρα στο router του υπολογιστή, εισαγάγετε εδώ τη δημόσια διεύθυνση (ή ένα όνομα DynDNS), έναν μακρύ κωδικό (12 χαρακτήρες ή περισσότερους), και στο SET › Οικονομική λειτουργία: ήχος «Οικονομικό» ή «Πολύ οικονομικό», 15 ή 8 εικόνες/s.
+No link with ColibrinanoLink	Καμία σύνδεση με το ColibrinanoLink
+Saved: %s (%.0f s)%s	Αποθηκεύτηκε: %s (%.0f s)%s
+ in Music/PhoneColibrinanoLink	 στο Music/PhoneColibrinanoLink
+Recording: 	Εγγραφή: 
+ (press REC to stop)	 (πατήστε REC για διακοπή)
+REC failed: 	REC αδύνατο: 
+Close PhoneColibrinanoLink (link and sound stopped)?	Κλείσιμο του PhoneColibrinanoLink (η σύνδεση και ο ήχος σταματούν);
+ — vertical	 — κάθετα
+ (original position)	 (αρχική θέση)
+ — horizontal	 — οριζόντια
++ − buttons	Κουμπιά + −
+Fully left = squelch off. This is the ColibrinanoLink setting on the PC.	Τέρμα αριστερά = squelch ανενεργό. Είναι η ρύθμιση του ColibrinanoLink στον υπολογιστή.
+Presets	Προεπιλογές
+This is the ColibrinanoLink equalizer on the PC (10 bands): the setting is heard on the PC too.	Είναι ο ισοσταθμιστής του ColibrinanoLink στον υπολογιστή (10 ζώνες): η ρύθμιση ακούγεται και στον υπολογιστή.
+ minutes	 λεπτά
+Mute the sound in:	Διακοπή ήχου σε:
+Mute the sound and close the app in:	Διακοπή ήχου και κλείσιμο εφαρμογής σε:
+{0} min (after the sound is muted)	{0} λεπ. (μετά τη διακοπή του ήχου)
+The running REC stops and the app closes in:	Το τρέχον REC σταματά και η εφαρμογή κλείνει σε:
+REC stop in (minutes)	Τέλος του REC σε (λεπτά)
+The sound will be muted and the app closed in {0} min	Ο ήχος θα διακοπεί και η εφαρμογή θα κλείσει σε {0} λεπ.
+The sound will be muted in {0} min; the REC will stop and the app will close in {1} min	Ο ήχος θα διακοπεί σε {0} λεπ.· το REC θα σταματήσει και η εφαρμογή θα κλείσει σε {1} λεπ.
+Sound muted; the app will close at the end of the REC	Ο ήχος διακόπηκε· η εφαρμογή θα κλείσει στο τέλος του REC
+Recordings	Εγγραφές
+The recordings are in Music/PhoneColibrinanoLink.	Οι εγγραφές βρίσκονται στο Music/PhoneColibrinanoLink.
+First paste the free Google key.	Επικολλήστε πρώτα το δωρεάν κλειδί της Google.
+Translation on (into: 	Μετάφραση ενεργή (προς: 
+Translation stopped	Η μετάφραση σταμάτησε
+Adaptive 0 ms	Προσαρμοστικό 0 ms
+AI 20 ms	ΤΝ 20 ms
+Automatic notch (ANotch)	Αυτόματο notch (ANotch)
+Noise reduction (NR)	Μείωση θορύβου (NR)
+Automatic notch (ANotch): 	Αυτόματο notch (ANotch): 
+Noise reduction (NR): 	Μείωση θορύβου (NR): 
+Automatic notch	Αυτόματο notch
+Noise reduction	Μείωση θορύβου
+Level	Στάθμη
+Finds steady whistles (carriers) and attenuates them automatically. This is the ColibrinanoLink automatic notch on the PC: the setting is heard on the PC too.	Εντοπίζει τα σταθερά σφυρίγματα (φέροντα) και τα εξασθενεί αυτόματα. Είναι το αυτόματο notch του ColibrinanoLink στον υπολογιστή: η ρύθμιση ακούγεται και στον υπολογιστή.
+Type (added delay)	Τύπος (προστιθέμενη καθυστέρηση)
+Reduces the background hiss. This is the ColibrinanoLink noise reduction on the PC: the setting is heard on the PC too.	Εξασθενεί το θρόισμα του υποβάθρου. Είναι η μείωση θορύβου του ColibrinanoLink στον υπολογιστή: η ρύθμιση ακούγεται και στον υπολογιστή.
+No app to choose a file	Καμία εφαρμογή για επιλογή αρχείου
+Checking for an update…	Αναζήτηση ενημέρωσης…
+Update: GitHub unreachable	Ενημέρωση: το GitHub δεν είναι προσβάσιμο
+PhoneColibrinanoLink is up to date ({0})	Το PhoneColibrinanoLink είναι ενημερωμένο ({0})
+Up to date (version {0})	Ενημερωμένο (έκδοση {0})
+Update	Ενημέρωση
+Version {0} is available (installed: {1}). Open the download page?	Η έκδοση {0} είναι διαθέσιμη (εγκατεστημένη: {1}). Άνοιγμα της σελίδας λήψης;
+No link with 	Καμία σύνδεση με 
+New connection attempt to 	Νέα προσπάθεια σύνδεσης σε 
+Connecting to 	Σύνδεση σε 
+this is not a ColibrinanoLink server	δεν είναι διακομιστής ColibrinanoLink
+ColibrinanoLink on the PC is too old: install version 1.42 or later	Το ColibrinanoLink του υπολογιστή είναι πολύ παλιό: εγκαταστήστε την έκδοση 1.42 ή νεότερη
+Connected to {0} (ColibrinanoLink {1}, encrypted)	Συνδέθηκε σε {0} (ColibrinanoLink {1}, κρυπτογραφημένο)
+The radio did not switch to transmit: PTT released	Ο πομποδέκτης δεν πέρασε σε εκπομπή: PTT απελευθερώθηκε
+REC stopped: 	REC σταμάτησε: 
+Waiting for the spectrum…	Αναμονή φάσματος…
+No link	Καμία σύνδεση
+Filters	Φίλτρα
+Levels	Στάθμες
+Key	Stick
+Radio	Πομποδέκτης
+Clear voice	Καθαρή φωνή
+Less bass	Λιγότερα μπάσα
+Warmer	Πιο ζεστό
+Less treble	Λιγότερα πρίμα
+Radio (midrange)	Ράδιο (μεσαίες)
+Sony WH-1000 headset	Ακουστικά Sony WH-1000

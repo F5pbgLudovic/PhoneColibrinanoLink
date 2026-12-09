@@ -895,3 +895,143 @@ Show	Rodyti
 Translator	Vertėjas
 Equalizer	Ekvalaizeris
 stop requested at {0}	sustabdyti prašyta {0}
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneColibrinanoLink in the list and allow it, then come back here.	Neseniai naudotų programų sąrašui „Android“ reikalauja leidimo „Naudojimo duomenų prieiga“: paspauskite mygtuką, pasirinkite PhoneColibrinanoLink, leiskite ir grįžkite čia.
+Phone measurements (reception runs on the PC).	Telefono matavimai (priėmimas vyksta kompiuteryje).
+Wheel (JX-11 ring)	Ratukas (JX-11 žiedas)
+economy sound	taupus garsas
+very economical sound	labai taupus garsas
+frames/s	kadrai/s
+Sound (link data rate)	Garsas (ryšio duomenų sparta)
+Normal	Įprastas
+Economy	Taupus
+Very economical	Labai taupus
+Normal ≈ 400 kbit/s (home Wi-Fi); Economy ≈ 100 kbit/s (Internet); Very economical ≈ 50 kbit/s, 5 kHz band (weak 4G).	Įprastas ≈ 400 kbit/s (namų Wi-Fi); Taupus ≈ 100 kbit/s (internetas); Labai taupus ≈ 50 kbit/s, 5 kHz juosta (silpnas 4G).
+Spectrum and waterfall: frames per second	Spektras ir krintantis vaizdas: kadrai per sekundę
+Fewer frames per second: less data, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected.	Mažiau kadrų per sekundę: mažiau duomenų, telefonas mažiau kaista, o baterija veikia ilgiau. Garsas ir dekoderiai nepaveikiami.
+JX-11 ring: one swipe = one step of the tuning bar; ring volume + key = list of modes, volume − = list of bandwidths.	JX-11 žiedas: vienas brūkštelėjimas = vienas skalės žingsnis; žiedo garsumo + mygtukas = režimų sąrašas, garsumas − = juostos pločių sąrašas.
+Adds a buffer to the sound received from the PC: more latency, in the hope of removing small dropouts (weak Wi-Fi, 4G).	Prideda buferį iš kompiuterio gaunamam garsui: didesnė delsa, tikintis pašalinti nedidelius trūkius (silpnas Wi-Fi, 4G).
+Import: this file does not contain PhoneColibrinanoLink or PhoneSDRLink settings	Importas: šiame faile nėra PhoneColibrinanoLink ar PhoneSDRLink nustatymų
+Full reset (all phone settings are lost)	Visiškas atstatymas (prarandami visi telefono nustatymai)
+Full reset: all phone settings will be lost (the ColibrinanoLink connection is kept).	Visiškas atstatymas: bus prarasti visi telefono nustatymai (ryšys su ColibrinanoLink išsaugomas).
+The received speech (ColibrinanoLink audio) is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	Gauta kalba (ColibrinanoLink garsas) transkribuojama ir verčiama „Google Gemini“, nemokamai su asmeniniu raktu (dienos kvota). Gautas garsas vertimo metu siunčiamas „Google“. Ilgai paspaudus SET vertimas pradedamas arba sustabdomas. Gerai veikia su stipriu ir švariu signalu; su silpnu signalu atpažinimas klysta.
+No application can open the folder: look in Pictures › PhoneColibrinanoLink	Jokia programa negali atidaryti aplanko: ieškokite Pictures › PhoneColibrinanoLink
+◀ drag: − frequency | + frequency ▶	◀ vilkite: − dažnis | + dažnis ▶
+ColibrinanoLink link	ColibrinanoLink ryšys
+Listening to ColibrinanoLink	Klausomasi ColibrinanoLink
+Translation key saved	Vertimo raktas išsaugotas
+🔒 Locked: press Lock to change settings	🔒 Užrakinta: norėdami keisti, paspauskite Spyna
+Band	Juosta
+Timer	Laikmatis
+🔒 Lock	🔒 Spyna
+🔓 Lock	🔓 Spyna
+TRANSMIT — tap = receive	SIUNTIMAS — palietimas = priėmimas
+PTT requested… (tap = cancel)	PTT užklausta… (palietimas = atšaukti)
+PTT  (transmit)	PTT  (siuntimas)
+Filter width — 	Filtro plotis — 
+Tuning step	Derinimo žingsnis
+No link with ColibrinanoLink: the settings will appear once connected.	Nėra ryšio su ColibrinanoLink: nustatymai atsiras prisijungus.
+Connection to ColibrinanoLink… (	Jungiamasi prie ColibrinanoLink… (
+connected	prisijungta
+not connected	neprisijungta
+Filter width (long press on the mode: full list)	Filtro plotis (ilgas paspaudimas ant režimo: visas sąrašas)
+Noise blankers and notch (NR and automatic notch: SET)	Trukdžių slopintuvai ir notch (NR ir automatinis notch: SET)
+Fast	Greitas
+Medium	Vidutinis
+Slow	Lėtas
+AGC threshold	AGC slenkstis
+NB: the lower the value, the harder it cuts	NB: kuo mažesnė reikšmė, tuo stipriau kerpa
+NB RF: threshold	NB RF: slenkstis
+NB IF: threshold	NB IF: slenkstis
+Manual notch (notches are placed in ColibrinanoLink, AF spectrum)	Rankinis notch (notch dedami ColibrinanoLink, garso dažnių spektras)
+Notch width	Notch plotis
+CW pitch	CW tonas
+All at 0 dB	Viskas į 0 dB
+Key attenuator / preamp	Raktelio slopintuvas / pirminis stiprintuvas
+Key IQ rate (restarts reception on the PC)	Raktelio IQ sparta (iš naujo paleidžia priėmimą PC)
+Spectrum computed by the PC	PC apskaičiuotas spektras
+Averaging	Vidurkinimas
+Link with the radio (HamRadioLink, on the PC)	Ryšys su radijo stotimi (HamRadioLink, PC)
+HamRadioLink: connected	HamRadioLink: prisijungta
+, ColibrinanoLink controls the radio	, ColibrinanoLink valdo radijo stotį
+HamRadioLink: not connected (no transmit)	HamRadioLink: neprisijungta (siųsti negalima)
+Control	Valdyti
+Mute on transmit	Nutildyti siunčiant
+Sync (like the right-click on Sync in ColibrinanoLink)	Sync (kaip dešinysis spustelėjimas ant Sync ColibrinanoLink)
+Ignore transmit	Ignoruoti siuntimą
+Frequency only	Tik dažnis
+PTT: one tap on PTT = transmit, a second = receive. Safety: with no news from the phone for 1 s, the PC returns to receive.	PTT: vienas PTT palietimas = siuntimas, antras = priėmimas. Saugumas: 1 s negavęs žinių iš telefono, PC grįžta į priėmimą.
+On the station PC: ColibrinanoLink > Options > Remote server / Client choice (IP address shown in the window, port, password).	Stoties PC: ColibrinanoLink > Parinktys > Nuotolinio serverio / kliento pasirinkimas (lange rodomas IP adresas, prievadas, slaptažodis).
+PC IP address (e.g. 192.168.1.20)	PC IP adresas (pvz., 192.168.1.20)
+Password	Slaptažodis
+The link is always encrypted (AES-256). Over the Internet: port forwarding on the PC's router, long password.	Ryšys visada šifruotas (AES-256). Per internetą: prievado peradresavimas PC maršrutizatoriuje, ilgas slaptažodis.
+Sound data rate and frames per second: SET › Economy mode.	Garso sparta ir kadrai per sekundę: SET › Taupus režimas.
+Connection to ColibrinanoLink	Prisijungimas prie ColibrinanoLink
+Help	Pagalba
+The receiver is ColibrinanoLink (1.42 or later) on the station PC.\n\n• On the PC: Options > Remote server / Client choice: enable the server, port (7830), password, audio output "to the radio" for the microphone. The window shows the PC IP address.\n• Here: COLIBRI › Connection to ColibrinanoLink: IP address, port, password, Connect.\n\n• Frequency: tap = keypad (kHz). Tuning bar: drag to tune. Spectrum: touch or drag = tune, pinch or + / − = zoom.\n• Mode: tap = mode, long press = bandwidth. Band, Step: lists.\n• COLIBRI: connection to ColibrinanoLink (sub-window) and ColibrinanoLink settings in 5 tabs (Filters, Levels, Equalizer, Key, Radio), applied live on the PC.\n• SET: as in PhoneSDRLink: decoders (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV auto, economy mode (sound data rate, frames/s), dark mode, screen, spectrum zoom, automatic notch and noise reduction (those of the PC), buffer, limiter, monitoring, Sony headset, JX-11 ring, translation, recent apps, colors, language, updates, resources, export / import, reset. Long press on SET: translation on / off.\n• Step: long press = equalizer (presets). Tuning bar: hold 2 s without moving = top or bottom of the screen, squelch.\n• PTT: one tap = transmit, a second = receive (through HamRadioLink, "Control" on). With no news from the phone for 1 s, the PC returns to receive.\n• REC: records the sound as WAV in Music/PhoneColibrinanoLink (long press: open the folder). Mute: mutes the sound; long press = timer (mute the sound and close the app, including a running REC). Lock: blocks the controls (long press: quit). Volume: phone keys.\n\nOver the Internet: the link is always encrypted (AES-256). Forward the port on the PC's router, enter the public address here (or a DynDNS name), a long password (12 characters or more), and in SET › Economy mode: "Economy" or "High economy" sound, 15 or 8 frames/s.	Imtuvas yra ColibrinanoLink (1.42 ar naujesnė) stoties PC.\n\n• PC: Parinktys > Nuotolinio serverio / kliento pasirinkimas: įjungti serverį, prievadas (7830), slaptažodis, garso išvestis „į radijo stotį“ mikrofonui. Lange rodomas PC IP adresas.\n• Čia: COLIBRI › Prisijungimas prie ColibrinanoLink: IP adresas, prievadas, slaptažodis, Prisijungti.\n\n• Dažnis: palietimas = klaviatūra (kHz). Derinimo juosta: vilkite derindami. Spektras: palietimas ar vilkimas = derinimas, suspaudimas ar + / − = mastelis.\n• Režimas: palietimas = režimas, ilgas paspaudimas = plotis. Juosta, Žingsnis: sąrašai.\n• COLIBRI: prisijungimas prie ColibrinanoLink (polangis) ir ColibrinanoLink nustatymai 5 skirtukuose (Filtrai, Lygiai, Ekvalaizeris, Raktelis, Radijo stotis), taikomi tiesiogiai PC.\n• SET: kaip PhoneSDRLink: dekoderiai (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), automatinis FreeDV, taupus režimas (garso sparta, kadrai/s), tamsus režimas, ekranas, spektro mastelis, automatinis notch ir triukšmo mažinimas (PC), buferis, ribotuvas, kontrolinis klausymas, Sony ausinės, JX-11 žiedas, vertimas, naujausios programos, spalvos, kalba, atnaujinimai, ištekliai, eksportas / importas, atstatymas. Ilgas paspaudimas ant SET: vertimas įjungtas / išjungtas.\n• Žingsnis: ilgas paspaudimas = ekvalaizeris (išankstiniai nustatymai). Derinimo juosta: palaikykite 2 s nejudindami = ekrano viršuje ar apačioje, squelch.\n• PTT: vienas palietimas = siuntimas, antras = priėmimas (per HamRadioLink, „Valdyti“ įjungta). 1 s negavęs žinių iš telefono, PC grįžta į priėmimą.\n• REC: įrašo garsą WAV formatu į Music/PhoneColibrinanoLink (ilgas paspaudimas: atidaryti aplanką). Nutildyti: išjungia garsą; ilgas paspaudimas = laikmatis (išjungti garsą ir uždaryti programą, įskaitant vykstantį REC). Spyna: užrakina valdiklius (ilgas paspaudimas: išeiti). Garsumas: telefono mygtukai.\n\nPer internetą: ryšys visada šifruotas (AES-256). Peradresuokite prievadą PC maršrutizatoriuje, čia įveskite viešąjį adresą (arba DynDNS pavadinimą), ilgą slaptažodį (12 ar daugiau simbolių), o SET › Taupus režimas: garsas „Taupus“ arba „Labai taupus“, 15 arba 8 kadrai/s.
+No link with ColibrinanoLink	Nėra ryšio su ColibrinanoLink
+Saved: %s (%.0f s)%s	Išsaugota: %s (%.0f s)%s
+ in Music/PhoneColibrinanoLink	 į Music/PhoneColibrinanoLink
+Recording: 	Įrašymas: 
+ (press REC to stop)	 (norėdami sustabdyti, paspauskite REC)
+REC failed: 	REC neįmanomas: 
+Close PhoneColibrinanoLink (link and sound stopped)?	Uždaryti PhoneColibrinanoLink (ryšys ir garsas sustabdomi)?
+ — vertical	 — vertikaliai
+ (original position)	 (pradinė padėtis)
+ — horizontal	 — horizontaliai
++ − buttons	Mygtukai + −
+Fully left = squelch off. This is the ColibrinanoLink setting on the PC.	Visiškai kairėje = squelch išjungtas. Tai ColibrinanoLink nustatymas PC.
+Presets	Išankstiniai nustatymai
+This is the ColibrinanoLink equalizer on the PC (10 bands): the setting is heard on the PC too.	Tai ColibrinanoLink ekvalaizeris PC (10 juostų): nustatymas girdimas ir PC.
+ minutes	 minutės
+Mute the sound in:	Išjungti garsą po:
+Mute the sound and close the app in:	Išjungti garsą ir uždaryti programą po:
+{0} min (after the sound is muted)	{0} min (išjungus garsą)
+The running REC stops and the app closes in:	Vykstantis REC sustoja ir programa užsidaro po:
+REC stop in (minutes)	REC pabaiga po (minučių)
+The sound will be muted and the app closed in {0} min	Garsas bus išjungtas ir programa uždaryta po {0} min
+The sound will be muted in {0} min; the REC will stop and the app will close in {1} min	Garsas bus išjungtas po {0} min; REC sustos ir programa užsidarys po {1} min
+Sound muted; the app will close at the end of the REC	Garsas išjungtas; programa užsidarys REC pabaigoje
+Recordings	Įrašai
+The recordings are in Music/PhoneColibrinanoLink.	Įrašai yra Music/PhoneColibrinanoLink.
+First paste the free Google key.	Pirmiausia įklijuokite nemokamą Google raktą.
+Translation on (into: 	Vertimas įjungtas (į: 
+Translation stopped	Vertimas sustabdytas
+Adaptive 0 ms	Adaptyvus 0 ms
+AI 20 ms	DI 20 ms
+Automatic notch (ANotch)	Automatinis notch (ANotch)
+Noise reduction (NR)	Triukšmo mažinimas (NR)
+Automatic notch (ANotch): 	Automatinis notch (ANotch): 
+Noise reduction (NR): 	Triukšmo mažinimas (NR): 
+Automatic notch	Automatinis notch
+Noise reduction	Triukšmo mažinimas
+Level	Lygis
+Finds steady whistles (carriers) and attenuates them automatically. This is the ColibrinanoLink automatic notch on the PC: the setting is heard on the PC too.	Aptinka pastovius švilpimus (nešlius) ir automatiškai juos susilpnina. Tai ColibrinanoLink automatinis notch PC: nustatymas girdimas ir PC.
+Type (added delay)	Tipas (pridėtas vėlinimas)
+Reduces the background hiss. This is the ColibrinanoLink noise reduction on the PC: the setting is heard on the PC too.	Susilpnina foninį šnypštimą. Tai ColibrinanoLink triukšmo mažinimas PC: nustatymas girdimas ir PC.
+No app to choose a file	Nėra programos failui pasirinkti
+Checking for an update…	Ieškoma atnaujinimo…
+Update: GitHub unreachable	Atnaujinimas: GitHub nepasiekiamas
+PhoneColibrinanoLink is up to date ({0})	PhoneColibrinanoLink naujausias ({0})
+Up to date (version {0})	Naujausia (versija {0})
+Update	Atnaujinimas
+Version {0} is available (installed: {1}). Open the download page?	Yra versija {0} (įdiegta: {1}). Atidaryti atsisiuntimo puslapį?
+No link with 	Nėra ryšio su 
+New connection attempt to 	Naujas bandymas prisijungti prie 
+Connecting to 	Jungiamasi prie 
+this is not a ColibrinanoLink server	tai ne ColibrinanoLink serveris
+ColibrinanoLink on the PC is too old: install version 1.42 or later	PC ColibrinanoLink per senas: įdiekite 1.42 ar naujesnę versiją
+Connected to {0} (ColibrinanoLink {1}, encrypted)	Prisijungta prie {0} (ColibrinanoLink {1}, šifruota)
+The radio did not switch to transmit: PTT released	Radijo stotis neperėjo į siuntimą: PTT atleistas
+REC stopped: 	REC sustabdytas: 
+Waiting for the spectrum…	Laukiama spektro…
+No link	Nėra ryšio
+Filters	Filtrai
+Levels	Lygiai
+Key	Raktelis
+Radio	Radijo stotis
+Clear voice	Aiškus balsas
+Less bass	Mažiau žemų
+Warmer	Šilčiau
+Less treble	Mažiau aukštų
+Radio (midrange)	Radijas (vidutiniai)
+Sony WH-1000 headset	Ausinės Sony WH-1000

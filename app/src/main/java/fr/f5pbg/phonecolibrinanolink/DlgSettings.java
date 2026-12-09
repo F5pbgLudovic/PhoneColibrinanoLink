@@ -78,7 +78,7 @@ final class DlgSettings {
             public void onClick(View v) { st.monOn = !st.monOn; st.save(); a.applyAudio(); Ui.paint((Button) v, st.monOn, Ui.on()); ((Button) v).setText(monLabel(st)); }
         });
         Ui.paint(monB, st.monOn, Ui.on());
-        add(col, a, "Casque Sony WH-1000", new View.OnClickListener() { public void onClick(View v) { showSony(a); } });
+        add(col, a, Lang.T("Casque Sony WH-1000", "Sony WH-1000 headset"), new View.OnClickListener() { public void onClick(View v) { showSony(a); } });
         add(col, a, Lang.T("Molette (bague JX-11)", "Wheel (JX-11 ring)"), new View.OnClickListener() { public void onClick(View v) { showRing(a); } });
         final Button trB = add(col, a, Lang.T("Traduction", "Translation"), new View.OnClickListener() {
             public void onClick(View v) { d.dismiss(); DlgTranslate.show(a); }   // appui long sur SET : marche / arrêt
@@ -209,7 +209,7 @@ final class DlgSettings {
     // cette fenêtre l'ouvre d'un geste, avec les réglages du Bluetooth et des effets sonores du téléphone, et rappelle quoi désactiver.
     static void showSony(final MainActivity a) {
         LinearLayout col = Ui.column(a);
-        Dialog sd = Ui.window(a, "Casque Sony WH-1000", Ui.scroll(a, col), false);
+        Dialog sd = Ui.window(a, Lang.T("Casque Sony WH-1000", "Sony WH-1000 headset"), Ui.scroll(a, col), false);
         add(col, a, Lang.T("Ouvrir Sony Headphones Connect", "Open Sony Headphones Connect"), new View.OnClickListener() {
             public void onClick(View v) {
                 android.content.Intent i = a.getPackageManager().getLaunchIntentForPackage("com.sony.songpal.mdr");

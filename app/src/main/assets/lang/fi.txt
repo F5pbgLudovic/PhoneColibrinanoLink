@@ -893,5 +893,145 @@ Stop requested: {0}	Pysäytys pyydetty: {0}
 Hide	Piilota
 Show	Näytä
 Translator	Kääntäjä
-Equalizer	Taajuuskorjain
+Equalizer	Korjain
 stop requested at {0}	pysäytys pyydetty klo {0}
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneColibrinanoLink in the list and allow it, then come back here.	Viimeisimpien sovellusten luetteloon Android vaatii luvan „Käyttötietojen käyttö“: paina painiketta, valitse PhoneColibrinanoLink, salli se ja palaa tänne.
+Phone measurements (reception runs on the PC).	Puhelimen mittaukset (vastaanotto toimii PC:llä).
+Wheel (JX-11 ring)	Rulla (JX-11-sormus)
+economy sound	säästävä ääni
+very economical sound	erittäin säästävä ääni
+frames/s	kuvaa/s
+Sound (link data rate)	Ääni (yhteyden tiedonsiirtonopeus)
+Normal	Normaali
+Economy	Säästävä
+Very economical	Erittäin säästävä
+Normal ≈ 400 kbit/s (home Wi-Fi); Economy ≈ 100 kbit/s (Internet); Very economical ≈ 50 kbit/s, 5 kHz band (weak 4G).	Normaali ≈ 400 kbit/s (kodin Wi-Fi); Säästävä ≈ 100 kbit/s (Internet); Erittäin säästävä ≈ 50 kbit/s, kaista 5 kHz (heikko 4G).
+Spectrum and waterfall: frames per second	Spektri ja vesiputous: kuvaa sekunnissa
+Fewer frames per second: less data, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected.	Vähemmän kuvia sekunnissa: vähemmän dataa, puhelin lämpenee vähemmän ja akku kestää pidempään. Ääni ja dekooderit eivät muutu.
+JX-11 ring: one swipe = one step of the tuning bar; ring volume + key = list of modes, volume − = list of bandwidths.	JX-11-sormus: yksi pyyhkäisy = yksi asteikon askel; sormuksen äänenvoimakkuus + -näppäin = tilaluettelo, äänenvoimakkuus − = kaistanleveysluettelo.
+Adds a buffer to the sound received from the PC: more latency, in the hope of removing small dropouts (weak Wi-Fi, 4G).	Lisää puskurin PC:ltä vastaanotettuun ääneen: enemmän viivettä, toivottavasti pienet katkokset poistuvat (heikko Wi-Fi, 4G).
+Import: this file does not contain PhoneColibrinanoLink or PhoneSDRLink settings	Tuonti: tämä tiedosto ei sisällä PhoneColibrinanoLinkin tai PhoneSDRLinkin asetuksia
+Full reset (all phone settings are lost)	Täydellinen nollaus (kaikki puhelimen asetukset menetetään)
+Full reset: all phone settings will be lost (the ColibrinanoLink connection is kept).	Täydellinen nollaus: kaikki puhelimen asetukset menetetään (yhteys ColibrinanoLinkiin säilyy).
+The received speech (ColibrinanoLink audio) is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	Vastaanotettu puhe (ColibrinanoLinkin ääni) litteroidaan ja käännetään Google Geminillä, ilmaiseksi henkilökohtaisella avaimella (päiväkiintiö). Vastaanotettu ääni lähetetään Googlelle käännöksen ajan. SET-painikkeen pitkä painallus käynnistää tai pysäyttää käännöksen. Hyvä tulos vahvalla ja puhtaalla signaalilla; heikolla signaalilla tunnistus erehtyy.
+No application can open the folder: look in Pictures › PhoneColibrinanoLink	Mikään sovellus ei voi avata kansiota: katso Pictures › PhoneColibrinanoLink
+◀ drag: − frequency | + frequency ▶	◀ vedä: − taajuus | + taajuus ▶
+ColibrinanoLink link	ColibrinanoLink-yhteys
+Listening to ColibrinanoLink	Kuunnellaan ColibrinanoLinkiä
+Translation key saved	Käännösavain tallennettu
+🔒 Locked: press Lock to change settings	🔒 Lukittu: paina Lukko muuttaaksesi
+Band	Taajuusalue
+Timer	Ajastin
+🔒 Lock	🔒 Lukko
+🔓 Lock	🔓 Lukko
+TRANSMIT — tap = receive	LÄHETYS — napautus = vastaanotto
+PTT requested… (tap = cancel)	PTT pyydetty… (napautus = peruuta)
+PTT  (transmit)	PTT  (lähetys)
+Filter width — 	Suodattimen leveys — 
+Tuning step	Viritysaskel
+No link with ColibrinanoLink: the settings will appear once connected.	Ei yhteyttä ColibrinanoLinkiin: asetukset näkyvät, kun yhteys on muodostettu.
+Connection to ColibrinanoLink… (	Yhdistetään ColibrinanoLinkiin… (
+connected	yhdistetty
+not connected	ei yhdistetty
+Filter width (long press on the mode: full list)	Suodattimen leveys (pitkä painallus lähetelajissa: koko luettelo)
+Noise blankers and notch (NR and automatic notch: SET)	Häiriönvaimentimet ja notch (NR ja automaattinen notch: SET)
+Fast	Nopea
+Medium	Keskitaso
+Slow	Hidas
+AGC threshold	AGC-kynnys
+NB: the lower the value, the harder it cuts	NB: mitä pienempi arvo, sitä voimakkaammin se leikkaa
+NB RF: threshold	NB RF: kynnys
+NB IF: threshold	NB IF: kynnys
+Manual notch (notches are placed in ColibrinanoLink, AF spectrum)	Manuaalinen notch (notchit asetetaan ColibrinanoLinkissä, pientaajuusspektri)
+Notch width	Notchien leveys
+CW pitch	CW-sävelkorkeus
+All at 0 dB	Kaikki 0 dB:iin
+Key attenuator / preamp	Tikun vaimennin / esivahvistin
+Key IQ rate (restarts reception on the PC)	Tikun IQ-nopeus (käynnistää vastaanoton uudelleen PC:llä)
+Spectrum computed by the PC	PC:n laskema spektri
+Averaging	Keskiarvo
+Link with the radio (HamRadioLink, on the PC)	Yhteys radioon (HamRadioLink, PC:llä)
+HamRadioLink: connected	HamRadioLink: yhdistetty
+, ColibrinanoLink controls the radio	, ColibrinanoLink ohjaa radiota
+HamRadioLink: not connected (no transmit)	HamRadioLink: ei yhdistetty (ei lähetystä)
+Control	Ohjaa
+Mute on transmit	Mykistä lähetyksessä
+Sync (like the right-click on Sync in ColibrinanoLink)	Sync (kuten hiiren oikea painike Sync-kohdassa ColibrinanoLinkissä)
+Ignore transmit	Ohita lähetys
+Frequency only	Vain taajuus
+PTT: one tap on PTT = transmit, a second = receive. Safety: with no news from the phone for 1 s, the PC returns to receive.	PTT: yksi napautus PTT:hen = lähetys, toinen = vastaanotto. Turvallisuus: jos puhelimesta ei kuulu mitään 1 s:iin, PC palaa vastaanottoon.
+On the station PC: ColibrinanoLink > Options > Remote server / Client choice (IP address shown in the window, port, password).	Aseman PC:llä: ColibrinanoLink > Asetukset > Etäpalvelimen / asiakkaan valinta (IP-osoite näkyy ikkunassa, portti, salasana).
+PC IP address (e.g. 192.168.1.20)	PC:n IP-osoite (esim. 192.168.1.20)
+Password	Salasana
+The link is always encrypted (AES-256). Over the Internet: port forwarding on the PC's router, long password.	Yhteys on aina salattu (AES-256). Internetin kautta: portin uudelleenohjaus PC:n reitittimessä, pitkä salasana.
+Sound data rate and frames per second: SET › Economy mode.	Äänen bittinopeus ja kuvia sekunnissa: SET › Säästötila.
+Connection to ColibrinanoLink	Yhteys ColibrinanoLinkiin
+Help	Ohje
+The receiver is ColibrinanoLink (1.42 or later) on the station PC.\n\n• On the PC: Options > Remote server / Client choice: enable the server, port (7830), password, audio output "to the radio" for the microphone. The window shows the PC IP address.\n• Here: COLIBRI › Connection to ColibrinanoLink: IP address, port, password, Connect.\n\n• Frequency: tap = keypad (kHz). Tuning bar: drag to tune. Spectrum: touch or drag = tune, pinch or + / − = zoom.\n• Mode: tap = mode, long press = bandwidth. Band, Step: lists.\n• COLIBRI: connection to ColibrinanoLink (sub-window) and ColibrinanoLink settings in 5 tabs (Filters, Levels, Equalizer, Key, Radio), applied live on the PC.\n• SET: as in PhoneSDRLink: decoders (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV auto, economy mode (sound data rate, frames/s), dark mode, screen, spectrum zoom, automatic notch and noise reduction (those of the PC), buffer, limiter, monitoring, Sony headset, JX-11 ring, translation, recent apps, colors, language, updates, resources, export / import, reset. Long press on SET: translation on / off.\n• Step: long press = equalizer (presets). Tuning bar: hold 2 s without moving = top or bottom of the screen, squelch.\n• PTT: one tap = transmit, a second = receive (through HamRadioLink, "Control" on). With no news from the phone for 1 s, the PC returns to receive.\n• REC: records the sound as WAV in Music/PhoneColibrinanoLink (long press: open the folder). Mute: mutes the sound; long press = timer (mute the sound and close the app, including a running REC). Lock: blocks the controls (long press: quit). Volume: phone keys.\n\nOver the Internet: the link is always encrypted (AES-256). Forward the port on the PC's router, enter the public address here (or a DynDNS name), a long password (12 characters or more), and in SET › Economy mode: "Economy" or "High economy" sound, 15 or 8 frames/s.	Vastaanotin on ColibrinanoLink (1.42 tai uudempi) aseman PC:llä.\n\n• PC:llä: Asetukset > Etäpalvelimen / asiakkaan valinta: ota palvelin käyttöön, portti (7830), salasana, ääniulostulo ”radioon” mikrofonia varten. Ikkuna näyttää PC:n IP-osoitteen.\n• Täällä: COLIBRI › Yhteys ColibrinanoLinkiin: IP-osoite, portti, salasana, Yhdistä.\n\n• Taajuus: napautus = näppäimistö (kHz). Viritinpalkki: vedä virittääksesi. Spektri: kosketus tai veto = viritys, nipistys tai + / − = zoomaus.\n• Lähetelaji: napautus = lähetelaji, pitkä painallus = leveys. Taajuusalue, Askel: luettelot.\n• COLIBRI: yhteys ColibrinanoLinkiin (aliikkuna) ja ColibrinanoLinkin asetukset 5 välilehdellä (Suodattimet, Tasot, Taajuuskorjain, Tikku, Radio), käytetään suoraan PC:llä.\n• SET: kuten PhoneSDRLinkissä: dekooderit (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), automaattinen FreeDV, säästötila (äänen bittinopeus, kuvia/s), tumma tila, näyttö, spektrin zoomaus, automaattinen notch ja kohinanvaimennus (PC:n), puskuri, rajoitin, tarkkailukuuntelu, Sony-kuulokkeet, JX-11-sormus, käännös, viimeisimmät sovellukset, värit, kieli, päivitykset, resurssit, vienti / tuonti, palautus. Pitkä painallus SET-painikkeeseen: käännös päälle / pois.\n• Askel: pitkä painallus = taajuuskorjain (esiasetukset). Viritinpalkki: pidä 2 s liikuttamatta = näytön ylä- tai alareunaan, squelch.\n• PTT: yksi napautus = lähetys, toinen = vastaanotto (HamRadioLinkin kautta, ”Ohjaa” päällä). Jos puhelimesta ei kuulu mitään 1 s:iin, PC palaa vastaanottoon.\n• REC: tallentaa äänen WAV-muodossa kansioon Music/PhoneColibrinanoLink (pitkä painallus: avaa kansio). Mykistä: katkaisee äänen; pitkä painallus = ajastin (katkaise ääni ja sulje sovellus, myös käynnissä oleva REC). Lukko: lukitsee säätimet (pitkä painallus: lopeta). Äänenvoimakkuus: puhelimen näppäimet.\n\nInternetin kautta: yhteys on aina salattu (AES-256). Ohjaa portti PC:n reitittimessä, syötä tähän julkinen osoite (tai DynDNS-nimi), pitkä salasana (vähintään 12 merkkiä), ja SET › Säästötila: ääni ”Säästävä” tai ”Erittäin säästävä”, 15 tai 8 kuvaa/s.
+No link with ColibrinanoLink	Ei yhteyttä ColibrinanoLinkiin
+Saved: %s (%.0f s)%s	Tallennettu: %s (%.0f s)%s
+ in Music/PhoneColibrinanoLink	 kansioon Music/PhoneColibrinanoLink
+Recording: 	Tallennus: 
+ (press REC to stop)	 (paina REC lopettaaksesi)
+REC failed: 	REC ei onnistu: 
+Close PhoneColibrinanoLink (link and sound stopped)?	Suljetaanko PhoneColibrinanoLink (yhteys ja ääni pysäytetään)?
+ — vertical	 — pysty
+ (original position)	 (alkuperäinen paikka)
+ — horizontal	 — vaaka
++ − buttons	Painikkeet + −
+Fully left = squelch off. This is the ColibrinanoLink setting on the PC.	Kokonaan vasemmalla = squelch pois. Tämä on ColibrinanoLinkin asetus PC:llä.
+Presets	Esiasetukset
+This is the ColibrinanoLink equalizer on the PC (10 bands): the setting is heard on the PC too.	Tämä on ColibrinanoLinkin taajuuskorjain PC:llä (10 kaistaa): asetus kuuluu myös PC:llä.
+ minutes	 minuuttia
+Mute the sound in:	Katkaise ääni:
+Mute the sound and close the app in:	Katkaise ääni ja sulje sovellus:
+{0} min (after the sound is muted)	{0} min (äänen katkaisun jälkeen)
+The running REC stops and the app closes in:	Käynnissä oleva REC pysähtyy ja sovellus sulkeutuu:
+REC stop in (minutes)	REC päättyy (minuuttia)
+The sound will be muted and the app closed in {0} min	Ääni katkaistaan ja sovellus suljetaan {0} min kuluttua
+The sound will be muted in {0} min; the REC will stop and the app will close in {1} min	Ääni katkaistaan {0} min kuluttua; REC pysähtyy ja sovellus sulkeutuu {1} min kuluttua
+Sound muted; the app will close at the end of the REC	Ääni katkaistu; sovellus sulkeutuu REC:n päättyessä
+Recordings	Tallenteet
+The recordings are in Music/PhoneColibrinanoLink.	Tallenteet ovat kansiossa Music/PhoneColibrinanoLink.
+First paste the free Google key.	Liitä ensin ilmainen Google-avain.
+Translation on (into: 	Käännös päällä (kohdekieli: 
+Translation stopped	Käännös pysäytetty
+Adaptive 0 ms	Mukautuva 0 ms
+AI 20 ms	Tekoäly 20 ms
+Automatic notch (ANotch)	Automaattinen notch (ANotch)
+Noise reduction (NR)	Kohinanvaimennus (NR)
+Automatic notch (ANotch): 	Automaattinen notch (ANotch): 
+Noise reduction (NR): 	Kohinanvaimennus (NR): 
+Automatic notch	Automaattinen notch
+Noise reduction	Kohinanvaimennus
+Level	Taso
+Finds steady whistles (carriers) and attenuates them automatically. This is the ColibrinanoLink automatic notch on the PC: the setting is heard on the PC too.	Havaitsee kiinteät vihellykset (kantoaallot) ja vaimentaa ne automaattisesti. Tämä on ColibrinanoLinkin automaattinen notch PC:llä: asetus kuuluu myös PC:llä.
+Type (added delay)	Tyyppi (lisätty viive)
+Reduces the background hiss. This is the ColibrinanoLink noise reduction on the PC: the setting is heard on the PC too.	Vaimentaa taustakohinaa. Tämä on ColibrinanoLinkin kohinanvaimennus PC:llä: asetus kuuluu myös PC:llä.
+No app to choose a file	Ei sovellusta tiedoston valintaan
+Checking for an update…	Etsitään päivitystä…
+Update: GitHub unreachable	Päivitys: GitHubiin ei saada yhteyttä
+PhoneColibrinanoLink is up to date ({0})	PhoneColibrinanoLink on ajan tasalla ({0})
+Up to date (version {0})	Ajan tasalla (versio {0})
+Update	Päivitys
+Version {0} is available (installed: {1}). Open the download page?	Versio {0} on saatavilla (asennettu: {1}). Avataanko lataussivu?
+No link with 	Ei yhteyttä: 
+New connection attempt to 	Uusi yhteysyritys: 
+Connecting to 	Yhdistetään: 
+this is not a ColibrinanoLink server	ei ole ColibrinanoLink-palvelin
+ColibrinanoLink on the PC is too old: install version 1.42 or later	PC:n ColibrinanoLink on liian vanha: asenna versio 1.42 tai uudempi
+Connected to {0} (ColibrinanoLink {1}, encrypted)	Yhdistetty: {0} (ColibrinanoLink {1}, salattu)
+The radio did not switch to transmit: PTT released	Radio ei siirtynyt lähetykseen: PTT vapautettu
+REC stopped: 	REC pysäytetty: 
+Waiting for the spectrum…	Odotetaan spektriä…
+No link	Ei yhteyttä
+Filters	Suodattimet
+Levels	Tasot
+Key	Tikku
+Radio	Radio
+Clear voice	Selkeä ääni
+Less bass	Vähemmän bassoa
+Warmer	Lämpimämpi
+Less treble	Vähemmän diskanttia
+Radio (midrange)	Radio (keskiäänet)
+Sony WH-1000 headset	Sony WH-1000 -kuulokkeet

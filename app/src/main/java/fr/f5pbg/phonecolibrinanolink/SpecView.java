@@ -110,7 +110,7 @@ public class SpecView extends View {
             if (wfBmp != null) c.drawBitmap(wfBmp, null, new Rect(0, wfTop, w, h), null);
         } else {
             p.setColor(Color.GRAY); p.setTextAlign(Paint.Align.CENTER); p.setTextSize(15 * dp);
-            c.drawText(net.isConnected() ? "Attente du spectre…" : "Pas de liaison", w / 2f, specH / 2f, p);
+            c.drawText(net.isConnected() ? Lang.T("Attente du spectre…", "Waiting for the spectrum…") : Lang.T("Pas de liaison", "No link"), w / 2f, specH / 2f, p);
         }
         // échelle de fréquence
         p.setStyle(Paint.Style.FILL); p.setColor(Color.BLACK); c.drawRect(0, specH, w, wfTop, p);

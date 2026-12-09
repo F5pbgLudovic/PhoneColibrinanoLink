@@ -85,18 +85,18 @@ public class Net {
         int fails = 0;
         while (run) {
             try { session(); fails = 0; }
-            catch (Exception e) { if (run) state("Pas de liaison avec " + host + ":" + port + " (" + e.getClass().getSimpleName() + (e.getMessage() != null ? " : " + e.getMessage() : "") + ")", false); }
+            catch (Exception e) { if (run) state(Lang.T("Pas de liaison avec ", "No link with ") + host + ":" + port + " (" + e.getClass().getSimpleName() + (e.getMessage() != null ? " : " + e.getMessage() : "") + ")", false); }
             connected = false; pttOff(); closeAudio();
             if (fatal || !run) break;
             fails++;
             try { Thread.sleep(fails < 3 ? 1500 : 4000); } catch (InterruptedException e) { break; }
-            if (run) state("Nouvel essai de connexion à " + host + ":" + port + "…", false);
+            if (run) state(Lang.T("Nouvel essai de connexion à ", "New connection attempt to ") + host + ":" + port + "…", false);
         }
-        if (!run) state("Déconnecté", false);
+        if (!run) state(Lang.T("Déconnecté", "Disconnected"), false);
     }
 
     private void session() throws Exception {
-        state("Connexion à " + host + ":" + port + "…", false);
+        state(Lang.T("Connexion à ", "Connecting to ") + host + ":" + port + "…", false);
         Socket s = new Socket(); s.setTcpNoDelay(true); s.setReceiveBufferSize(256 * 1024);
         s.connect(new InetSocketAddress(host, port), 5000); s.setSoTimeout(20000);
         synchronized (this) { sock = s; out = s.getOutputStream(); }
@@ -116,8 +116,8 @@ public class Net {
                 switch (t) {
                     case 'H': {   // COLIBRINANOLINK 2 <nonce> <version>
                         String[] p = new String(d, StandardCharsets.UTF_8).split(" ");
-                        if (p.length < 3 || !p[0].equals("COLIBRINANOLINK")) { fatal = true; throw new IOException("ce n'est pas un serveur ColibrinanoLink"); }
-                        if (!p[1].equals("2")) { fatal = true; throw new IOException("ColibrinanoLink du PC trop ancien : installer la version 1.42 ou suivante"); }
+                        if (p.length < 3 || !p[0].equals("COLIBRINANOLINK")) { fatal = true; throw new IOException(Lang.T("ce n'est pas un serveur ColibrinanoLink", "this is not a ColibrinanoLink server")); }
+                        if (!p[1].equals("2")) { fatal = true; throw new IOException(Lang.T("ColibrinanoLink du PC trop ancien : installer la version 1.42 ou suivante", "ColibrinanoLink on the PC is too old: install version 1.42 or later")); }
                         nonceS = p[2]; nonceC = randomHex(16);
                         send('U', (sha256Hex(p[2] + pw) + " " + nonceC).getBytes(StandardCharsets.UTF_8));
                         break; }
@@ -125,7 +125,7 @@ public class Net {
                         byte[] k = MessageDigest.getInstance("SHA-256").digest(("CLK2" + pw + nonceS + nonceC).getBytes(StandardCharsets.UTF_8));
                         ctrTx = 0; ctrRx = 0; key = new javax.crypto.spec.SecretKeySpec(k, "AES");
                         serverVer = new String(d, StandardCharsets.UTF_8); connected = true;
-                        state("Connecté à " + host + " (ColibrinanoLink " + serverVer + ", chiffré)", true);
+                        state(Lang.F("Connecté à {0} (ColibrinanoLink {1}, chiffré)", "Connected to {0} (ColibrinanoLink {1}, encrypted)", host, serverVer), true);
                         sendOpts(); startPinger(); sendView(true);
                         break; }
                     case 'E': {
@@ -152,7 +152,7 @@ public class Net {
                 long now = System.currentTimeMillis();
                 if (now - tPing >= (ptt ? 200 : 2000)) { tPing = now; cmd("ping"); }
                 sendView(false);
-                if (ptt && now - pttT0 > 3000 && !"1".equals(vals.get("tx"))) { pttOff(); msg("Le poste n'est pas passé en émission : PTT relâché"); }
+                if (ptt && now - pttT0 > 3000 && !"1".equals(vals.get("tx"))) { pttOff(); msg(Lang.T("Le poste n'est pas passé en émission : PTT relâché", "The radio did not switch to transmit: PTT released")); }
                 try { Thread.sleep(50); } catch (InterruptedException e) { break; }
             }
         }, "pcl-ping");
@@ -351,7 +351,7 @@ public class Net {
     private synchronized void recWrite(byte[] d, int off, int len, int rate) {
         if (wav == null) return;
         if (wavRate == 0) wavRate = rate; else if (rate != wavRate) return;
-        try { wav.write(d, off, len); wavData += len; } catch (IOException e) { recStop(); msg("REC arrêté : " + e.getMessage()); }
+        try { wav.write(d, off, len); wavData += len; } catch (IOException e) { recStop(); msg(Lang.T("REC arrêté : ", "REC stopped: ") + e.getMessage()); }
     }
 
     /** Arrête l'enregistrement et écrit l'en-tête WAV ; rend la durée en secondes. */

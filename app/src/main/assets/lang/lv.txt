@@ -464,9 +464,9 @@ PhoneSDRLink: updates	PhoneSDRLink: atjauninājumi
 You are using the latest version.	Jūs izmantojat jaunāko versiju.
 Sort by:	Kārtot pēc:
 🔒 Locked: press Lock to change	🔒 Bloķēts: lai mainītu, nospiediet Slēdzeni
-Mute	Izslēgt skaņu
+Mute	Klusums
 INIT: restarting the WebSDR	INIT: WebSDR tiek pārstartēts
-Lock	Slēdzene
+Lock	Bloķēt
 This page cannot be displayed in this app	Šo lapu šajā lietotnē nevar parādīt
 Keep the screen on	Neizslēgt ekrānu
 Spectrum zoom (1 kHz per mm)	Spektra tālummaiņa (1 kHz uz mm)
@@ -895,3 +895,143 @@ Show	Rādīt
 Translator	Tulkotājs
 Equalizer	Ekvalaizers
 stop requested at {0}	apturēšana pieprasīta plkst. {0}
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneColibrinanoLink in the list and allow it, then come back here.	Lai parādītu nesenās lietotnes, Android prasa atļauju „Piekļuve lietojuma datiem“: nospiediet pogu, izvēlieties PhoneColibrinanoLink, atļaujiet un atgriezieties šeit.
+Phone measurements (reception runs on the PC).	Tālruņa mērījumi (uztveršana notiek datorā).
+Wheel (JX-11 ring)	Ritenis (JX-11 gredzens)
+economy sound	ekonomiska skaņa
+very economical sound	ļoti ekonomiska skaņa
+frames/s	kadri/s
+Sound (link data rate)	Skaņa (savienojuma datu ātrums)
+Normal	Parasts
+Economy	Ekonomisks
+Very economical	Ļoti ekonomisks
+Normal ≈ 400 kbit/s (home Wi-Fi); Economy ≈ 100 kbit/s (Internet); Very economical ≈ 50 kbit/s, 5 kHz band (weak 4G).	Parasts ≈ 400 kbit/s (mājas Wi-Fi); Ekonomisks ≈ 100 kbit/s (internets); Ļoti ekonomisks ≈ 50 kbit/s, josla 5 kHz (vājš 4G).
+Spectrum and waterfall: frames per second	Spektrs un ūdenskritums: kadri sekundē
+Fewer frames per second: less data, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected.	Mazāk kadru sekundē: mazāk datu, tālrunis mazāk sakarst un akumulators kalpo ilgāk. Skaņu un dekoderus tas neietekmē.
+JX-11 ring: one swipe = one step of the tuning bar; ring volume + key = list of modes, volume − = list of bandwidths.	JX-11 gredzens: viens vilciens = viens skalas solis; gredzena skaļuma + taustiņš = režīmu saraksts, skaļums − = joslas platumu saraksts.
+Adds a buffer to the sound received from the PC: more latency, in the hope of removing small dropouts (weak Wi-Fi, 4G).	Pievieno buferi no datora saņemtajai skaņai: lielāka aizture, cerot novērst nelielus pārtraukumus (vājš Wi-Fi, 4G).
+Import: this file does not contain PhoneColibrinanoLink or PhoneSDRLink settings	Imports: šajā failā nav PhoneColibrinanoLink vai PhoneSDRLink iestatījumu
+Full reset (all phone settings are lost)	Pilnīga atiestatīšana (visi tālruņa iestatījumi tiek zaudēti)
+Full reset: all phone settings will be lost (the ColibrinanoLink connection is kept).	Pilnīga atiestatīšana: visi tālruņa iestatījumi tiks zaudēti (savienojums ar ColibrinanoLink tiek saglabāts).
+The received speech (ColibrinanoLink audio) is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	Saņemto runu (ColibrinanoLink skaņu) Google Gemini transkribē un tulko bez maksas ar personisko atslēgu (dienas kvota). Saņemtā skaņa tulkošanas laikā tiek sūtīta Google. Ilgi nospiežot SET, tulkošana sākas vai apstājas. Labs rezultāts ar spēcīgu un tīru signālu; ar vāju signālu atpazīšana kļūdās.
+No application can open the folder: look in Pictures › PhoneColibrinanoLink	Neviena lietotne nevar atvērt mapi: meklējiet Pictures › PhoneColibrinanoLink
+◀ drag: − frequency | + frequency ▶	◀ velciet: − frekvence | + frekvence ▶
+ColibrinanoLink link	ColibrinanoLink savienojums
+Listening to ColibrinanoLink	Klausās ColibrinanoLink
+Translation key saved	Tulkošanas atslēga saglabāta
+🔒 Locked: press Lock to change settings	🔒 Bloķēts: lai mainītu, nospiediet Slēdzene
+Band	Josla
+Timer	Taimeris
+🔒 Lock	🔒 Bloķēt
+🔓 Lock	🔓 Bloķēt
+TRANSMIT — tap = receive	RAIDĪŠANA — pieskāriens = uztveršana
+PTT requested… (tap = cancel)	PTT pieprasīts… (pieskāriens = atcelt)
+PTT  (transmit)	PTT  (raidīšana)
+Filter width — 	Filtra platums — 
+Tuning step	Uzskaņošanas solis
+No link with ColibrinanoLink: the settings will appear once connected.	Nav savienojuma ar ColibrinanoLink: iestatījumi parādīsies pēc savienošanas.
+Connection to ColibrinanoLink… (	Savienojas ar ColibrinanoLink… (
+connected	savienots
+not connected	nav savienots
+Filter width (long press on the mode: full list)	Filtra platums (ilgs spiediens uz režīmu: pilns saraksts)
+Noise blankers and notch (NR and automatic notch: SET)	Traucējumu slāpētāji un notch (NR un automātiskais notch: SET)
+Fast	Ātrs
+Medium	Vidējs
+Slow	Lēns
+AGC threshold	AGC slieksnis
+NB: the lower the value, the harder it cuts	NB: jo mazāka vērtība, jo stiprāk griež
+NB RF: threshold	NB RF: slieksnis
+NB IF: threshold	NB IF: slieksnis
+Manual notch (notches are placed in ColibrinanoLink, AF spectrum)	Manuālais notch (notch novieto ColibrinanoLink, skaņas frekvenču spektrs)
+Notch width	Notch platums
+CW pitch	CW tonis
+All at 0 dB	Viss uz 0 dB
+Key attenuator / preamp	Atslēgas vājinātājs / priekšpastiprinātājs
+Key IQ rate (restarts reception on the PC)	Atslēgas IQ ātrums (restartē uztveršanu datorā)
+Spectrum computed by the PC	Datora aprēķināts spektrs
+Averaging	Vidējošana
+Link with the radio (HamRadioLink, on the PC)	Savienojums ar radiostaciju (HamRadioLink, datorā)
+HamRadioLink: connected	HamRadioLink: savienots
+, ColibrinanoLink controls the radio	, ColibrinanoLink vada radiostaciju
+HamRadioLink: not connected (no transmit)	HamRadioLink: nav savienots (raidīšana nav iespējama)
+Control	Vadīt
+Mute on transmit	Izslēgt skaņu raidot
+Sync (like the right-click on Sync in ColibrinanoLink)	Sync (kā labais klikšķis uz Sync ColibrinanoLink)
+Ignore transmit	Ignorēt raidīšanu
+Frequency only	Tikai frekvence
+PTT: one tap on PTT = transmit, a second = receive. Safety: with no news from the phone for 1 s, the PC returns to receive.	PTT: viens pieskāriens PTT = raidīšana, otrs = uztveršana. Drošība: ja no tālruņa 1 s nav ziņu, dators atgriežas uztveršanā.
+On the station PC: ColibrinanoLink > Options > Remote server / Client choice (IP address shown in the window, port, password).	Stacijas datorā: ColibrinanoLink > Opcijas > Attālā servera / klienta izvēle (logā redzamā IP adrese, ports, parole).
+PC IP address (e.g. 192.168.1.20)	Datora IP adrese (piem., 192.168.1.20)
+Password	Parole
+The link is always encrypted (AES-256). Over the Internet: port forwarding on the PC's router, long password.	Savienojums vienmēr ir šifrēts (AES-256). Caur internetu: porta pāradresācija datora maršrutētājā, gara parole.
+Sound data rate and frames per second: SET › Economy mode.	Skaņas datu plūsma un kadri sekundē: SET › Ekonomiskais režīms.
+Connection to ColibrinanoLink	Savienojums ar ColibrinanoLink
+Help	Palīdzība
+The receiver is ColibrinanoLink (1.42 or later) on the station PC.\n\n• On the PC: Options > Remote server / Client choice: enable the server, port (7830), password, audio output "to the radio" for the microphone. The window shows the PC IP address.\n• Here: COLIBRI › Connection to ColibrinanoLink: IP address, port, password, Connect.\n\n• Frequency: tap = keypad (kHz). Tuning bar: drag to tune. Spectrum: touch or drag = tune, pinch or + / − = zoom.\n• Mode: tap = mode, long press = bandwidth. Band, Step: lists.\n• COLIBRI: connection to ColibrinanoLink (sub-window) and ColibrinanoLink settings in 5 tabs (Filters, Levels, Equalizer, Key, Radio), applied live on the PC.\n• SET: as in PhoneSDRLink: decoders (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV auto, economy mode (sound data rate, frames/s), dark mode, screen, spectrum zoom, automatic notch and noise reduction (those of the PC), buffer, limiter, monitoring, Sony headset, JX-11 ring, translation, recent apps, colors, language, updates, resources, export / import, reset. Long press on SET: translation on / off.\n• Step: long press = equalizer (presets). Tuning bar: hold 2 s without moving = top or bottom of the screen, squelch.\n• PTT: one tap = transmit, a second = receive (through HamRadioLink, "Control" on). With no news from the phone for 1 s, the PC returns to receive.\n• REC: records the sound as WAV in Music/PhoneColibrinanoLink (long press: open the folder). Mute: mutes the sound; long press = timer (mute the sound and close the app, including a running REC). Lock: blocks the controls (long press: quit). Volume: phone keys.\n\nOver the Internet: the link is always encrypted (AES-256). Forward the port on the PC's router, enter the public address here (or a DynDNS name), a long password (12 characters or more), and in SET › Economy mode: "Economy" or "High economy" sound, 15 or 8 frames/s.	Uztvērējs ir ColibrinanoLink (1.42 vai jaunāka) stacijas datorā.\n\n• Datorā: Opcijas > Attālā servera / klienta izvēle: ieslēgt serveri, ports (7830), parole, audio izeja „uz radiostaciju” mikrofonam. Logs rāda datora IP adresi.\n• Šeit: COLIBRI › Savienojums ar ColibrinanoLink: IP adrese, ports, parole, Savienot.\n\n• Frekvence: pieskāriens = tastatūra (kHz). Uzskaņošanas josla: velciet, lai uzskaņotu. Spektrs: pieskāriens vai vilkšana = uzskaņošana, savilkšana vai + / − = tālummaiņa.\n• Režīms: pieskāriens = režīms, ilgs spiediens = platums. Josla, Solis: saraksti.\n• COLIBRI: savienojums ar ColibrinanoLink (apakšlogs) un ColibrinanoLink iestatījumi 5 cilnēs (Filtri, Līmeņi, Ekvalaizers, Atslēga, Radiostacija), piemēroti tieši datorā.\n• SET: kā PhoneSDRLink: dekoderi (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), automātisks FreeDV, ekonomiskais režīms (skaņas datu plūsma, kadri/s), tumšais režīms, ekrāns, spektra tālummaiņa, automātiskais notch un trokšņu samazināšana (datora), buferis, ierobežotājs, kontroles klausīšanās, Sony austiņas, JX-11 gredzens, tulkošana, nesenās lietotnes, krāsas, valoda, atjauninājumi, resursi, eksports / imports, atiestatīšana. Ilgs spiediens uz SET: tulkošana ieslēgta / izslēgta.\n• Solis: ilgs spiediens = ekvalaizers (priekšiestatījumi). Uzskaņošanas josla: turiet 2 s nekustinot = ekrāna augšā vai apakšā, squelch.\n• PTT: viens pieskāriens = raidīšana, otrs = uztveršana (caur HamRadioLink, „Vadīt” ieslēgts). Ja no tālruņa 1 s nav ziņu, dators atgriežas uztveršanā.\n• REC: ieraksta skaņu WAV formātā mapē Music/PhoneColibrinanoLink (ilgs spiediens: atvērt mapi). Izslēgt skaņu: izslēdz skaņu; ilgs spiediens = taimeris (izslēgt skaņu un aizvērt lietotni, ieskaitot notiekošu REC). Slēdzene: bloķē vadības elementus (ilgs spiediens: iziet). Skaļums: tālruņa pogas.\n\nCaur internetu: savienojums vienmēr ir šifrēts (AES-256). Pāradresējiet portu datora maršrutētājā, ievadiet šeit publisko adresi (vai DynDNS nosaukumu), garu paroli (12 vai vairāk rakstzīmes), un SET › Ekonomiskais režīms: skaņa „Ekonomisks” vai „Ļoti ekonomisks”, 15 vai 8 kadri/s.
+No link with ColibrinanoLink	Nav savienojuma ar ColibrinanoLink
+Saved: %s (%.0f s)%s	Saglabāts: %s (%.0f s)%s
+ in Music/PhoneColibrinanoLink	 mapē Music/PhoneColibrinanoLink
+Recording: 	Ierakstīšana: 
+ (press REC to stop)	 (nospiediet REC, lai apturētu)
+REC failed: 	REC nav iespējams: 
+Close PhoneColibrinanoLink (link and sound stopped)?	Aizvērt PhoneColibrinanoLink (savienojums un skaņa apturēti)?
+ — vertical	 — vertikāli
+ (original position)	 (sākotnējā pozīcija)
+ — horizontal	 — horizontāli
++ − buttons	Pogas + −
+Fully left = squelch off. This is the ColibrinanoLink setting on the PC.	Pilnīgi pa kreisi = squelch izslēgts. Tas ir ColibrinanoLink iestatījums datorā.
+Presets	Priekšiestatījumi
+This is the ColibrinanoLink equalizer on the PC (10 bands): the setting is heard on the PC too.	Tas ir ColibrinanoLink ekvalaizers datorā (10 joslas): iestatījums dzirdams arī datorā.
+ minutes	 minūtes
+Mute the sound in:	Izslēgt skaņu pēc:
+Mute the sound and close the app in:	Izslēgt skaņu un aizvērt lietotni pēc:
+{0} min (after the sound is muted)	{0} min (pēc skaņas izslēgšanas)
+The running REC stops and the app closes in:	Notiekošais REC apstājas un lietotne aizveras pēc:
+REC stop in (minutes)	REC beigas pēc (minūtes)
+The sound will be muted and the app closed in {0} min	Skaņa tiks izslēgta un lietotne aizvērta pēc {0} min
+The sound will be muted in {0} min; the REC will stop and the app will close in {1} min	Skaņa tiks izslēgta pēc {0} min; REC apstāsies un lietotne aizvērsies pēc {1} min
+Sound muted; the app will close at the end of the REC	Skaņa izslēgta; lietotne aizvērsies REC beigās
+Recordings	Ieraksti
+The recordings are in Music/PhoneColibrinanoLink.	Ieraksti ir mapē Music/PhoneColibrinanoLink.
+First paste the free Google key.	Vispirms ielīmējiet bezmaksas Google atslēgu.
+Translation on (into: 	Tulkošana ieslēgta (uz: 
+Translation stopped	Tulkošana apturēta
+Adaptive 0 ms	Adaptīvs 0 ms
+AI 20 ms	MI 20 ms
+Automatic notch (ANotch)	Automātiskais notch (ANotch)
+Noise reduction (NR)	Trokšņu samazināšana (NR)
+Automatic notch (ANotch): 	Automātiskais notch (ANotch): 
+Noise reduction (NR): 	Trokšņu samazināšana (NR): 
+Automatic notch	Automātiskais notch
+Noise reduction	Trokšņu samazināšana
+Level	Līmenis
+Finds steady whistles (carriers) and attenuates them automatically. This is the ColibrinanoLink automatic notch on the PC: the setting is heard on the PC too.	Atrod pastāvīgas svilpes (nesējus) un automātiski tās vājina. Tas ir ColibrinanoLink automātiskais notch datorā: iestatījums dzirdams arī datorā.
+Type (added delay)	Tips (pievienotā aizture)
+Reduces the background hiss. This is the ColibrinanoLink noise reduction on the PC: the setting is heard on the PC too.	Vājina fona šņākoņu. Tā ir ColibrinanoLink trokšņu samazināšana datorā: iestatījums dzirdams arī datorā.
+No app to choose a file	Nav lietotnes faila izvēlei
+Checking for an update…	Meklē atjauninājumu…
+Update: GitHub unreachable	Atjauninājums: GitHub nav sasniedzams
+PhoneColibrinanoLink is up to date ({0})	PhoneColibrinanoLink ir atjaunināts ({0})
+Up to date (version {0})	Atjaunināts (versija {0})
+Update	Atjauninājums
+Version {0} is available (installed: {1}). Open the download page?	Pieejama versija {0} (instalēta: {1}). Atvērt lejupielādes lapu?
+No link with 	Nav savienojuma ar 
+New connection attempt to 	Jauns savienošanās mēģinājums ar 
+Connecting to 	Savienojas ar 
+this is not a ColibrinanoLink server	nav ColibrinanoLink serveris
+ColibrinanoLink on the PC is too old: install version 1.42 or later	Datora ColibrinanoLink ir par vecu: instalējiet versiju 1.42 vai jaunāku
+Connected to {0} (ColibrinanoLink {1}, encrypted)	Savienots ar {0} (ColibrinanoLink {1}, šifrēts)
+The radio did not switch to transmit: PTT released	Radiostacija nepārgāja raidīšanā: PTT atlaists
+REC stopped: 	REC apturēts: 
+Waiting for the spectrum…	Gaida spektru…
+No link	Nav savienojuma
+Filters	Filtri
+Levels	Līmeņi
+Key	Atslēga
+Radio	Radiostacija
+Clear voice	Skaidra balss
+Less bass	Mazāk zemo
+Warmer	Siltāk
+Less treble	Mazāk augsto
+Radio (midrange)	Radio (vidējie)
+Sony WH-1000 headset	Sony WH-1000 austiņas

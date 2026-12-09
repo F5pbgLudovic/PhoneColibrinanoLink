@@ -895,3 +895,143 @@ Show	Prikaži
 Translator	Prevoditelj
 Equalizer	Ekvilizator
 stop requested at {0}	zaustavljanje zatraženo u {0}
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneColibrinanoLink in the list and allow it, then come back here.	Za popis nedavnih aplikacija Android traži dopuštenje „Pristup podacima o korištenju“: pritisnite gumb, odaberite PhoneColibrinanoLink, dopustite i vratite se ovdje.
+Phone measurements (reception runs on the PC).	Mjerenja telefona (prijem radi na računalu).
+Wheel (JX-11 ring)	Kotačić (prsten JX-11)
+economy sound	štedljiv zvuk
+very economical sound	vrlo štedljiv zvuk
+frames/s	sličica/s
+Sound (link data rate)	Zvuk (brzina veze)
+Normal	Normalno
+Economy	Štedljivo
+Very economical	Vrlo štedljivo
+Normal ≈ 400 kbit/s (home Wi-Fi); Economy ≈ 100 kbit/s (Internet); Very economical ≈ 50 kbit/s, 5 kHz band (weak 4G).	Normalno ≈ 400 kbit/s (kućni Wi-Fi); Štedljivo ≈ 100 kbit/s (internet); Vrlo štedljivo ≈ 50 kbit/s, pojas 5 kHz (slab 4G).
+Spectrum and waterfall: frames per second	Spektar i slap: sličice u sekundi
+Fewer frames per second: less data, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected.	Manje sličica u sekundi: manje podataka, telefon se manje grije, a baterija traje dulje. Zvuk i dekoderi nisu pogođeni.
+JX-11 ring: one swipe = one step of the tuning bar; ring volume + key = list of modes, volume − = list of bandwidths.	Prsten JX-11: jedan potez = jedan korak ljestvice; tipka glasnoća + na prstenu = popis načina rada, glasnoća − = popis širina pojasa.
+Adds a buffer to the sound received from the PC: more latency, in the hope of removing small dropouts (weak Wi-Fi, 4G).	Dodaje međuspremnik zvuku primljenom s računala: veća latencija, u nadi da će ukloniti kratke prekide (slab Wi-Fi, 4G).
+Import: this file does not contain PhoneColibrinanoLink or PhoneSDRLink settings	Uvoz: ova datoteka ne sadrži postavke PhoneColibrinanoLink ili PhoneSDRLink
+Full reset (all phone settings are lost)	Potpuno vraćanje na zadano (sve postavke telefona se gube)
+Full reset: all phone settings will be lost (the ColibrinanoLink connection is kept).	Potpuno vraćanje na zadano: sve postavke telefona bit će izgubljene (veza s ColibrinanoLinkom se zadržava).
+The received speech (ColibrinanoLink audio) is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	Primljeni govor (zvuk iz ColibrinanoLinka) transkribira se i prevodi pomoću Google Geminija, besplatno s osobnim ključem (dnevna kvota). Primljeni zvuk šalje se Googleu tijekom prevođenja. Dugi pritisak na SET pokreće ili zaustavlja prevođenje. Dobar rezultat s jakim i čistim signalom; sa slabim signalom prepoznavanje griješi.
+No application can open the folder: look in Pictures › PhoneColibrinanoLink	Nijedna aplikacija ne može otvoriti mapu: potražite u Pictures › PhoneColibrinanoLink
+◀ drag: − frequency | + frequency ▶	◀ povuci: − frekvencija | + frekvencija ▶
+ColibrinanoLink link	Veza ColibrinanoLink
+Listening to ColibrinanoLink	Slušanje ColibrinanoLinka
+Translation key saved	Ključ za prijevod spremljen
+🔒 Locked: press Lock to change settings	🔒 Zaključano: za promjenu pritisnite Brava
+Band	Opseg
+Timer	Mjerač vremena
+🔒 Lock	🔒 Brava
+🔓 Lock	🔓 Brava
+TRANSMIT — tap = receive	ODAŠILJANJE — dodir = prijem
+PTT requested… (tap = cancel)	PTT zatražen… (dodir = odustani)
+PTT  (transmit)	PTT  (odašiljanje)
+Filter width — 	Širina filtra — 
+Tuning step	Korak ugađanja
+No link with ColibrinanoLink: the settings will appear once connected.	Nema veze s ColibrinanoLinkom: postavke će se pojaviti nakon povezivanja.
+Connection to ColibrinanoLink… (	Povezivanje s ColibrinanoLinkom… (
+connected	povezano
+not connected	nije povezano
+Filter width (long press on the mode: full list)	Širina filtra (dugi pritisak na način rada: cijeli popis)
+Noise blankers and notch (NR and automatic notch: SET)	Prigušivači smetnji i notch (NR i automatski notch: SET)
+Fast	Brzo
+Medium	Srednje
+Slow	Sporo
+AGC threshold	Prag AGC-a
+NB: the lower the value, the harder it cuts	NB: što je vrijednost niža, jače reže
+NB RF: threshold	NB RF: prag
+NB IF: threshold	NB IF: prag
+Manual notch (notches are placed in ColibrinanoLink, AF spectrum)	Ručni notch (notchevi se postavljaju u ColibrinanoLinku, NF spektar)
+Notch width	Širina notcheva
+CW pitch	Ton CW
+All at 0 dB	Sve na 0 dB
+Key attenuator / preamp	Prigušivač / predpojačalo ključića
+Key IQ rate (restarts reception on the PC)	IQ brzina ključića (ponovno pokreće prijem na PC-u)
+Spectrum computed by the PC	Spektar koji izračunava PC
+Averaging	Usrednjavanje
+Link with the radio (HamRadioLink, on the PC)	Veza s uređajem (HamRadioLink, na PC-u)
+HamRadioLink: connected	HamRadioLink: povezano
+, ColibrinanoLink controls the radio	, ColibrinanoLink upravlja uređajem
+HamRadioLink: not connected (no transmit)	HamRadioLink: nije povezano (odašiljanje nije moguće)
+Control	Upravljaj
+Mute on transmit	Utišaj pri odašiljanju
+Sync (like the right-click on Sync in ColibrinanoLink)	Sync (kao desni klik na Sync u ColibrinanoLinku)
+Ignore transmit	Zanemari odašiljanje
+Frequency only	Samo frekvencija
+PTT: one tap on PTT = transmit, a second = receive. Safety: with no news from the phone for 1 s, the PC returns to receive.	PTT: jedan dodir na PTT = odašiljanje, drugi = prijem. Sigurnost: bez javljanja telefona 1 s PC se vraća na prijem.
+On the station PC: ColibrinanoLink > Options > Remote server / Client choice (IP address shown in the window, port, password).	Na PC-u stanice: ColibrinanoLink > Opcije > Izbor udaljeni poslužitelj / klijent (IP adresa prikazana u prozoru, port, lozinka).
+PC IP address (e.g. 192.168.1.20)	IP adresa PC-a (npr. 192.168.1.20)
+Password	Lozinka
+The link is always encrypted (AES-256). Over the Internet: port forwarding on the PC's router, long password.	Veza je uvijek šifrirana (AES-256). Preko interneta: prosljeđivanje porta na usmjerniku PC-a, duga lozinka.
+Sound data rate and frames per second: SET › Economy mode.	Protok zvuka i slike u sekundi: SET › Štedljivi način.
+Connection to ColibrinanoLink	Povezivanje s ColibrinanoLinkom
+Help	Pomoć
+The receiver is ColibrinanoLink (1.42 or later) on the station PC.\n\n• On the PC: Options > Remote server / Client choice: enable the server, port (7830), password, audio output "to the radio" for the microphone. The window shows the PC IP address.\n• Here: COLIBRI › Connection to ColibrinanoLink: IP address, port, password, Connect.\n\n• Frequency: tap = keypad (kHz). Tuning bar: drag to tune. Spectrum: touch or drag = tune, pinch or + / − = zoom.\n• Mode: tap = mode, long press = bandwidth. Band, Step: lists.\n• COLIBRI: connection to ColibrinanoLink (sub-window) and ColibrinanoLink settings in 5 tabs (Filters, Levels, Equalizer, Key, Radio), applied live on the PC.\n• SET: as in PhoneSDRLink: decoders (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV auto, economy mode (sound data rate, frames/s), dark mode, screen, spectrum zoom, automatic notch and noise reduction (those of the PC), buffer, limiter, monitoring, Sony headset, JX-11 ring, translation, recent apps, colors, language, updates, resources, export / import, reset. Long press on SET: translation on / off.\n• Step: long press = equalizer (presets). Tuning bar: hold 2 s without moving = top or bottom of the screen, squelch.\n• PTT: one tap = transmit, a second = receive (through HamRadioLink, "Control" on). With no news from the phone for 1 s, the PC returns to receive.\n• REC: records the sound as WAV in Music/PhoneColibrinanoLink (long press: open the folder). Mute: mutes the sound; long press = timer (mute the sound and close the app, including a running REC). Lock: blocks the controls (long press: quit). Volume: phone keys.\n\nOver the Internet: the link is always encrypted (AES-256). Forward the port on the PC's router, enter the public address here (or a DynDNS name), a long password (12 characters or more), and in SET › Economy mode: "Economy" or "High economy" sound, 15 or 8 frames/s.	Prijemnik je ColibrinanoLink (1.42 ili noviji) na PC-u stanice.\n\n• Na PC-u: Opcije > Izbor udaljeni poslužitelj / klijent: uključite poslužitelj, port (7830), lozinku, audio izlaz „prema uređaju” za mikrofon. Prozor prikazuje IP adresu PC-a.\n• Ovdje: COLIBRI › Povezivanje s ColibrinanoLinkom: IP adresa, port, lozinka, Poveži.\n\n• Frekvencija: dodir = tipkovnica (kHz). Traka za ugađanje: povucite za ugađanje. Spektar: dodir ili povlačenje = ugađanje, štipanje ili + / − = zumiranje.\n• Način rada: dodir = način rada, dugi pritisak = širina. Opseg, Korak: popisi.\n• COLIBRI: povezivanje s ColibrinanoLinkom (podprozor) i postavke ColibrinanoLinka u 5 kartica (Filtri, Razine, Ekvilizator, Ključić, Uređaj), primijenjene uživo na PC-u.\n• SET: kao u PhoneSDRLinku: dekoderi (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), automatski FreeDV, štedljivi način (protok zvuka, slike/s), tamni način, zaslon, zumiranje spektra, automatski notch i smanjenje šuma (oni s PC-a), međuspremnik, limiter, kontrolno slušanje, slušalice Sony, prsten JX-11, prijevod, nedavne aplikacije, boje, jezik, ažuriranja, resursi, izvoz / uvoz, vraćanje. Dugi pritisak na SET: prijevod uključen / isključen.\n• Korak: dugi pritisak = ekvilizator (predlošci). Traka za ugađanje: držite 2 s bez pomicanja = na vrh ili dno zaslona, squelch.\n• PTT: jedan dodir = odašiljanje, drugi = prijem (preko HamRadioLinka, „Upravljaj” uključeno). Bez javljanja telefona 1 s PC se vraća na prijem.\n• REC: snima zvuk u WAV u Music/PhoneColibrinanoLink (dugi pritisak: otvori mapu). Utišaj: isključuje zvuk; dugi pritisak = mjerač vremena (isključi zvuk i zatvori aplikaciju, uključujući REC u tijeku). Brava: zaključava upravljanje (dugi pritisak: izlaz). Glasnoća: tipke telefona.\n\nPreko interneta: veza je uvijek šifrirana (AES-256). Proslijedite port na usmjerniku PC-a, ovdje unesite javnu adresu (ili DynDNS ime), dugu lozinku (12 znakova ili više), a u SET › Štedljivi način: zvuk „Štedljivo” ili „Vrlo štedljivo”, 15 ili 8 slika/s.
+No link with ColibrinanoLink	Nema veze s ColibrinanoLinkom
+Saved: %s (%.0f s)%s	Spremljeno: %s (%.0f s)%s
+ in Music/PhoneColibrinanoLink	 u Music/PhoneColibrinanoLink
+Recording: 	Snimanje: 
+ (press REC to stop)	 (pritisnite REC za zaustavljanje)
+REC failed: 	REC nije moguć: 
+Close PhoneColibrinanoLink (link and sound stopped)?	Zatvoriti PhoneColibrinanoLink (veza i zvuk zaustavljeni)?
+ — vertical	 — okomito
+ (original position)	 (izvorni položaj)
+ — horizontal	 — vodoravno
++ − buttons	Gumbi + −
+Fully left = squelch off. This is the ColibrinanoLink setting on the PC.	Skroz lijevo = squelch isključen. To je postavka ColibrinanoLinka na PC-u.
+Presets	Predlošci
+This is the ColibrinanoLink equalizer on the PC (10 bands): the setting is heard on the PC too.	To je ekvilizator ColibrinanoLinka na PC-u (10 opsega): postavka se čuje i na PC-u.
+ minutes	 minuta
+Mute the sound in:	Isključi zvuk za:
+Mute the sound and close the app in:	Isključi zvuk i zatvori aplikaciju za:
+{0} min (after the sound is muted)	{0} min (nakon isključivanja zvuka)
+The running REC stops and the app closes in:	REC u tijeku se zaustavlja i aplikacija se zatvara za:
+REC stop in (minutes)	Kraj REC-a za (minute)
+The sound will be muted and the app closed in {0} min	Zvuk će se isključiti i aplikacija zatvoriti za {0} min
+The sound will be muted in {0} min; the REC will stop and the app will close in {1} min	Zvuk će se isključiti za {0} min; REC će se zaustaviti i aplikacija zatvoriti za {1} min
+Sound muted; the app will close at the end of the REC	Zvuk isključen; aplikacija će se zatvoriti na kraju REC-a
+Recordings	Snimke
+The recordings are in Music/PhoneColibrinanoLink.	Snimke su u Music/PhoneColibrinanoLink.
+First paste the free Google key.	Najprije zalijepite besplatni Google ključ.
+Translation on (into: 	Prijevod uključen (na: 
+Translation stopped	Prijevod zaustavljen
+Adaptive 0 ms	Prilagodljivi 0 ms
+AI 20 ms	UI 20 ms
+Automatic notch (ANotch)	Automatski notch (ANotch)
+Noise reduction (NR)	Smanjenje šuma (NR)
+Automatic notch (ANotch): 	Automatski notch (ANotch): 
+Noise reduction (NR): 	Smanjenje šuma (NR): 
+Automatic notch	Automatski notch
+Noise reduction	Smanjenje šuma
+Level	Razina
+Finds steady whistles (carriers) and attenuates them automatically. This is the ColibrinanoLink automatic notch on the PC: the setting is heard on the PC too.	Pronalazi stalne zvižduke (nosioce) i automatski ih prigušuje. To je automatski notch ColibrinanoLinka na PC-u: postavka se čuje i na PC-u.
+Type (added delay)	Vrsta (dodano kašnjenje)
+Reduces the background hiss. This is the ColibrinanoLink noise reduction on the PC: the setting is heard on the PC too.	Prigušuje šum u pozadini. To je smanjenje šuma ColibrinanoLinka na PC-u: postavka se čuje i na PC-u.
+No app to choose a file	Nema aplikacije za odabir datoteke
+Checking for an update…	Traženje ažuriranja…
+Update: GitHub unreachable	Ažuriranje: GitHub nedostupan
+PhoneColibrinanoLink is up to date ({0})	PhoneColibrinanoLink je ažuran ({0})
+Up to date (version {0})	Ažurno (verzija {0})
+Update	Ažuriranje
+Version {0} is available (installed: {1}). Open the download page?	Dostupna je verzija {0} (instalirana: {1}). Otvoriti stranicu za preuzimanje?
+No link with 	Nema veze s 
+New connection attempt to 	Novi pokušaj povezivanja s 
+Connecting to 	Povezivanje s 
+this is not a ColibrinanoLink server	nije ColibrinanoLink poslužitelj
+ColibrinanoLink on the PC is too old: install version 1.42 or later	ColibrinanoLink na PC-u je prestar: instalirajte verziju 1.42 ili noviju
+Connected to {0} (ColibrinanoLink {1}, encrypted)	Povezano s {0} (ColibrinanoLink {1}, šifrirano)
+The radio did not switch to transmit: PTT released	Uređaj nije prešao na odašiljanje: PTT otpušten
+REC stopped: 	REC zaustavljen: 
+Waiting for the spectrum…	Čekanje spektra…
+No link	Nema veze
+Filters	Filtri
+Levels	Razine
+Key	Ključić
+Radio	Uređaj
+Clear voice	Jasan glas
+Less bass	Manje basa
+Warmer	Toplije
+Less treble	Manje visokih
+Radio (midrange)	Radio (srednji)
+Sony WH-1000 headset	Slušalice Sony WH-1000

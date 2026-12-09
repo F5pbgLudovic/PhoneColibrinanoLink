@@ -895,3 +895,143 @@ Show	Näita
 Translator	Tõlkija
 Equalizer	Ekvalaiser
 stop requested at {0}	peatamine taotletud kell {0}
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneColibrinanoLink in the list and allow it, then come back here.	Hiljutiste rakenduste loendiks nõuab Android luba „Kasutusandmete juurdepääs“: vajutage nuppu, valige PhoneColibrinanoLink, lubage see ja naaske siia.
+Phone measurements (reception runs on the PC).	Telefoni mõõtmised (vastuvõtt töötab arvutis).
+Wheel (JX-11 ring)	Ratas (JX-11 sõrmus)
+economy sound	säästlik heli
+very economical sound	väga säästlik heli
+frames/s	kaadrit/s
+Sound (link data rate)	Heli (ühenduse andmekiirus)
+Normal	Tavaline
+Economy	Säästlik
+Very economical	Väga säästlik
+Normal ≈ 400 kbit/s (home Wi-Fi); Economy ≈ 100 kbit/s (Internet); Very economical ≈ 50 kbit/s, 5 kHz band (weak 4G).	Tavaline ≈ 400 kbit/s (kodune Wi-Fi); Säästlik ≈ 100 kbit/s (Internet); Väga säästlik ≈ 50 kbit/s, riba 5 kHz (nõrk 4G).
+Spectrum and waterfall: frames per second	Spekter ja kaskaadkuva: kaadrit sekundis
+Fewer frames per second: less data, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected.	Vähem kaadreid sekundis: vähem andmeid, telefon kuumeneb vähem ja aku peab kauem vastu. Heli ja dekoodereid see ei mõjuta.
+JX-11 ring: one swipe = one step of the tuning bar; ring volume + key = list of modes, volume − = list of bandwidths.	JX-11 sõrmus: üks libistus = üks skaala samm; sõrmuse helitugevuse + klahv = režiimide loend, helitugevus − = ribalaiuste loend.
+Adds a buffer to the sound received from the PC: more latency, in the hope of removing small dropouts (weak Wi-Fi, 4G).	Lisab arvutist vastuvõetud helile puhvri: rohkem viivitust, lootuses kõrvaldada väikesed katkestused (nõrk Wi-Fi, 4G).
+Import: this file does not contain PhoneColibrinanoLink or PhoneSDRLink settings	Import: see fail ei sisalda PhoneColibrinanoLinki ega PhoneSDRLinki seadeid
+Full reset (all phone settings are lost)	Täielik lähtestamine (kõik telefoni seaded lähevad kaotsi)
+Full reset: all phone settings will be lost (the ColibrinanoLink connection is kept).	Täielik lähtestamine: kõik telefoni seaded lähevad kaotsi (ühendus ColibrinanoLinkiga säilib).
+The received speech (ColibrinanoLink audio) is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	Vastuvõetud kõne (ColibrinanoLinki heli) transkribeeritakse ja tõlgitakse Google Geminiga, tasuta isikliku võtmega (päevane kvoot). Vastuvõetud heli saadetakse tõlkimise ajal Google'ile. SET-i pikk vajutus käivitab või peatab tõlke. Hea tulemus tugeva ja puhta signaaliga; nõrga signaali korral tuvastus eksib.
+No application can open the folder: look in Pictures › PhoneColibrinanoLink	Ükski rakendus ei saa kausta avada: vaadake kausta Pictures › PhoneColibrinanoLink
+◀ drag: − frequency | + frequency ▶	◀ lohista: − sagedus | + sagedus ▶
+ColibrinanoLink link	ColibrinanoLinki ühendus
+Listening to ColibrinanoLink	ColibrinanoLinki kuulamine
+Translation key saved	Tõlkevõti salvestatud
+🔒 Locked: press Lock to change settings	🔒 Lukus: muutmiseks vajutage Lukk
+Band	Sagedusala
+Timer	Taimer
+🔒 Lock	🔒 Lukk
+🔓 Lock	🔓 Lukk
+TRANSMIT — tap = receive	SAATMINE — puudutus = vastuvõtt
+PTT requested… (tap = cancel)	PTT taotletud… (puudutus = tühista)
+PTT  (transmit)	PTT  (saatmine)
+Filter width — 	Filtri laius — 
+Tuning step	Häälestussamm
+No link with ColibrinanoLink: the settings will appear once connected.	Ühendus ColibrinanoLinkiga puudub: seaded ilmuvad pärast ühendamist.
+Connection to ColibrinanoLink… (	Ühendamine ColibrinanoLinkiga… (
+connected	ühendatud
+not connected	pole ühendatud
+Filter width (long press on the mode: full list)	Filtri laius (pikk vajutus režiimil: kogu loend)
+Noise blankers and notch (NR and automatic notch: SET)	Häirete summutid ja notch (NR ja automaatne notch: SET)
+Fast	Kiire
+Medium	Keskmine
+Slow	Aeglane
+AGC threshold	AGC lävi
+NB: the lower the value, the harder it cuts	NB: mida väiksem väärtus, seda tugevamalt lõikab
+NB RF: threshold	NB RF: lävi
+NB IF: threshold	NB IF: lävi
+Manual notch (notches are placed in ColibrinanoLink, AF spectrum)	Käsitsi notch (notchid paigutatakse ColibrinanoLinkis, helisageduse spekter)
+Notch width	Notchide laius
+CW pitch	CW toon
+All at 0 dB	Kõik 0 dB peale
+Key attenuator / preamp	Pulga sumbuti / eelvõimendi
+Key IQ rate (restarts reception on the PC)	Pulga IQ kiirus (taaskäivitab vastuvõtu arvutis)
+Spectrum computed by the PC	Arvuti arvutatud spekter
+Averaging	Keskmistamine
+Link with the radio (HamRadioLink, on the PC)	Ühendus raadiojaamaga (HamRadioLink, arvutis)
+HamRadioLink: connected	HamRadioLink: ühendatud
+, ColibrinanoLink controls the radio	, ColibrinanoLink juhib raadiojaama
+HamRadioLink: not connected (no transmit)	HamRadioLink: pole ühendatud (saatmine võimatu)
+Control	Juhi
+Mute on transmit	Vaigista saatmisel
+Sync (like the right-click on Sync in ColibrinanoLink)	Sync (nagu paremklõps Sync-il ColibrinanoLinkis)
+Ignore transmit	Eira saatmist
+Frequency only	Ainult sagedus
+PTT: one tap on PTT = transmit, a second = receive. Safety: with no news from the phone for 1 s, the PC returns to receive.	PTT: üks puudutus PTT-l = saatmine, teine = vastuvõtt. Turvalisus: kui telefonilt pole 1 s jooksul teateid, läheb arvuti tagasi vastuvõtule.
+On the station PC: ColibrinanoLink > Options > Remote server / Client choice (IP address shown in the window, port, password).	Jaama arvutis: ColibrinanoLink > Valikud > Kaugserveri / kliendi valik (aknas näidatud IP-aadress, port, parool).
+PC IP address (e.g. 192.168.1.20)	Arvuti IP-aadress (nt 192.168.1.20)
+Password	Parool
+The link is always encrypted (AES-256). Over the Internet: port forwarding on the PC's router, long password.	Ühendus on alati krüptitud (AES-256). Interneti kaudu: pordi suunamine arvuti ruuteris, pikk parool.
+Sound data rate and frames per second: SET › Economy mode.	Heli bitikiirus ja kaadrid sekundis: SET › Säästurežiim.
+Connection to ColibrinanoLink	Ühendamine ColibrinanoLinkiga
+Help	Abi
+The receiver is ColibrinanoLink (1.42 or later) on the station PC.\n\n• On the PC: Options > Remote server / Client choice: enable the server, port (7830), password, audio output "to the radio" for the microphone. The window shows the PC IP address.\n• Here: COLIBRI › Connection to ColibrinanoLink: IP address, port, password, Connect.\n\n• Frequency: tap = keypad (kHz). Tuning bar: drag to tune. Spectrum: touch or drag = tune, pinch or + / − = zoom.\n• Mode: tap = mode, long press = bandwidth. Band, Step: lists.\n• COLIBRI: connection to ColibrinanoLink (sub-window) and ColibrinanoLink settings in 5 tabs (Filters, Levels, Equalizer, Key, Radio), applied live on the PC.\n• SET: as in PhoneSDRLink: decoders (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV auto, economy mode (sound data rate, frames/s), dark mode, screen, spectrum zoom, automatic notch and noise reduction (those of the PC), buffer, limiter, monitoring, Sony headset, JX-11 ring, translation, recent apps, colors, language, updates, resources, export / import, reset. Long press on SET: translation on / off.\n• Step: long press = equalizer (presets). Tuning bar: hold 2 s without moving = top or bottom of the screen, squelch.\n• PTT: one tap = transmit, a second = receive (through HamRadioLink, "Control" on). With no news from the phone for 1 s, the PC returns to receive.\n• REC: records the sound as WAV in Music/PhoneColibrinanoLink (long press: open the folder). Mute: mutes the sound; long press = timer (mute the sound and close the app, including a running REC). Lock: blocks the controls (long press: quit). Volume: phone keys.\n\nOver the Internet: the link is always encrypted (AES-256). Forward the port on the PC's router, enter the public address here (or a DynDNS name), a long password (12 characters or more), and in SET › Economy mode: "Economy" or "High economy" sound, 15 or 8 frames/s.	Vastuvõtja on ColibrinanoLink (1.42 või uuem) jaama arvutis.\n\n• Arvutis: Valikud > Kaugserveri / kliendi valik: lülita server sisse, port (7830), parool, heliväljund „raadiojaama poole” mikrofonile. Aken näitab arvuti IP-aadressi.\n• Siin: COLIBRI › Ühendamine ColibrinanoLinkiga: IP-aadress, port, parool, Ühenda.\n\n• Sagedus: puudutus = klaviatuur (kHz). Häälestusriba: lohistage häälestamiseks. Spekter: puudutus või lohistamine = häälestus, näpistus või + / − = suum.\n• Režiim: puudutus = režiim, pikk vajutus = laius. Sagedusala, Samm: loendid.\n• COLIBRI: ühendamine ColibrinanoLinkiga (alamaken) ja ColibrinanoLinki seaded 5 vahekaardil (Filtrid, Tasemed, Ekvalaiser, Pulk, Raadiojaam), rakendatakse otse arvutis.\n• SET: nagu PhoneSDRLinkis: dekooderid (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), automaatne FreeDV, säästurežiim (heli bitikiirus, kaadrit/s), tume režiim, ekraan, spektri suum, automaatne notch ja mürasummutus (arvuti omad), puhver, piiraja, kontrollkuulamine, Sony kõrvaklapid, JX-11 sõrmus, tõlge, hiljutised rakendused, värvid, keel, uuendused, ressursid, eksport / import, lähtestamine. Pikk vajutus SET-il: tõlge sees / väljas.\n• Samm: pikk vajutus = ekvalaiser (eelseaded). Häälestusriba: hoidke 2 s liigutamata = ekraani üla- või alaossa, squelch.\n• PTT: üks puudutus = saatmine, teine = vastuvõtt (HamRadioLinki kaudu, „Juhi” sees). Kui telefonilt pole 1 s jooksul teateid, läheb arvuti tagasi vastuvõtule.\n• REC: salvestab heli WAV-failina kausta Music/PhoneColibrinanoLink (pikk vajutus: ava kaust). Vaigista: lülitab heli välja; pikk vajutus = taimer (lülita heli välja ja sulge rakendus, ka käimasolev REC). Lukk: lukustab juhtnupud (pikk vajutus: välju). Helitugevus: telefoni nupud.\n\nInterneti kaudu: ühendus on alati krüptitud (AES-256). Suunake port arvuti ruuteris, sisestage siia avalik aadress (või DynDNS-nimi), pikk parool (12 märki või rohkem) ja SET › Säästurežiim: heli „Säästlik” või „Väga säästlik”, 15 või 8 kaadrit/s.
+No link with ColibrinanoLink	Ühendus ColibrinanoLinkiga puudub
+Saved: %s (%.0f s)%s	Salvestatud: %s (%.0f s)%s
+ in Music/PhoneColibrinanoLink	 kausta Music/PhoneColibrinanoLink
+Recording: 	Salvestamine: 
+ (press REC to stop)	 (peatamiseks vajutage REC)
+REC failed: 	REC võimatu: 
+Close PhoneColibrinanoLink (link and sound stopped)?	Kas sulgeda PhoneColibrinanoLink (ühendus ja heli peatatakse)?
+ — vertical	 — vertikaalne
+ (original position)	 (algne asend)
+ — horizontal	 — horisontaalne
++ − buttons	Nupud + −
+Fully left = squelch off. This is the ColibrinanoLink setting on the PC.	Täiesti vasakul = squelch väljas. See on ColibrinanoLinki seade arvutis.
+Presets	Eelseaded
+This is the ColibrinanoLink equalizer on the PC (10 bands): the setting is heard on the PC too.	See on ColibrinanoLinki ekvalaiser arvutis (10 riba): seadet on kuulda ka arvutis.
+ minutes	 minutit
+Mute the sound in:	Lülita heli välja pärast:
+Mute the sound and close the app in:	Lülita heli välja ja sulge rakendus pärast:
+{0} min (after the sound is muted)	{0} min (pärast heli väljalülitamist)
+The running REC stops and the app closes in:	Käimasolev REC peatub ja rakendus sulgub pärast:
+REC stop in (minutes)	REC lõpp pärast (minutit)
+The sound will be muted and the app closed in {0} min	Heli lülitatakse välja ja rakendus suletakse {0} min pärast
+The sound will be muted in {0} min; the REC will stop and the app will close in {1} min	Heli lülitatakse välja {0} min pärast; REC peatub ja rakendus sulgub {1} min pärast
+Sound muted; the app will close at the end of the REC	Heli väljas; rakendus sulgub REC lõpus
+Recordings	Salvestised
+The recordings are in Music/PhoneColibrinanoLink.	Salvestised on kaustas Music/PhoneColibrinanoLink.
+First paste the free Google key.	Kleepige esmalt tasuta Google'i võti.
+Translation on (into: 	Tõlge sees (sihtkeel: 
+Translation stopped	Tõlge peatatud
+Adaptive 0 ms	Kohanduv 0 ms
+AI 20 ms	TI 20 ms
+Automatic notch (ANotch)	Automaatne notch (ANotch)
+Noise reduction (NR)	Mürasummutus (NR)
+Automatic notch (ANotch): 	Automaatne notch (ANotch): 
+Noise reduction (NR): 	Mürasummutus (NR): 
+Automatic notch	Automaatne notch
+Noise reduction	Mürasummutus
+Level	Tase
+Finds steady whistles (carriers) and attenuates them automatically. This is the ColibrinanoLink automatic notch on the PC: the setting is heard on the PC too.	Leiab püsivad vilinad (kandjad) ja summutab need automaatselt. See on ColibrinanoLinki automaatne notch arvutis: seadet on kuulda ka arvutis.
+Type (added delay)	Tüüp (lisatud viivitus)
+Reduces the background hiss. This is the ColibrinanoLink noise reduction on the PC: the setting is heard on the PC too.	Summutab taustakohinat. See on ColibrinanoLinki mürasummutus arvutis: seadet on kuulda ka arvutis.
+No app to choose a file	Faili valimiseks pole rakendust
+Checking for an update…	Uuenduse otsimine…
+Update: GitHub unreachable	Uuendus: GitHub pole kättesaadav
+PhoneColibrinanoLink is up to date ({0})	PhoneColibrinanoLink on ajakohane ({0})
+Up to date (version {0})	Ajakohane (versioon {0})
+Update	Uuendus
+Version {0} is available (installed: {1}). Open the download page?	Saadaval on versioon {0} (paigaldatud: {1}). Kas avada allalaadimisleht?
+No link with 	Ühendus puudub: 
+New connection attempt to 	Uus ühendamiskatse: 
+Connecting to 	Ühendamine: 
+this is not a ColibrinanoLink server	ei ole ColibrinanoLinki server
+ColibrinanoLink on the PC is too old: install version 1.42 or later	Arvuti ColibrinanoLink on liiga vana: paigaldage versioon 1.42 või uuem
+Connected to {0} (ColibrinanoLink {1}, encrypted)	Ühendatud: {0} (ColibrinanoLink {1}, krüptitud)
+The radio did not switch to transmit: PTT released	Raadiojaam ei läinud saatmisele: PTT vabastatud
+REC stopped: 	REC peatatud: 
+Waiting for the spectrum…	Spektri ootamine…
+No link	Ühendus puudub
+Filters	Filtrid
+Levels	Tasemed
+Key	Pulk
+Radio	Raadiojaam
+Clear voice	Selge hääl
+Less bass	Vähem bassi
+Warmer	Soojem
+Less treble	Vähem kõrgeid
+Radio (midrange)	Raadio (keskmised)
+Sony WH-1000 headset	Sony WH-1000 kõrvaklapid

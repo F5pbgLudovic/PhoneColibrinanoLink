@@ -1,6 +1,8 @@
 # REPRISE — PhoneColibrinanoLink (@F5PBG 2026) — lire CECI SEULEMENT
 
-**État (2026-12-09)** : **1.02 PUBLIÉE** (tag v1.02, versionCode 3, APK en release). Prochaine : **1.03 (versionCode 4)** dans `app/build.gradle` (versionName ; le titre SET le lit tout seul). Publier seulement sur demande.
+**État (2026-12-09)** : **1.03 PUBLIÉE** (tag v1.03, versionCode 4, APK en release, avec ColibrinanoLink 1.44). Prochaine : **1.04 (versionCode 5)** dans `app/build.gradle` (versionName ; le titre SET le lit tout seul). Publier seulement sur demande.
+
+**1.03 PUBLIÉE (2026-12-09)** : écran principal entièrement traduit (119 textes passés par Lang.T, 22 langues vérifiées par captures, libellés raccourcis là où ça débordait : sl, hu, bg, el, lv, fi, es) ; « Casque Sony WH-1000 » traduit ; Lang décode `\n` ; fréquence ≥ 1 GHz : `fitFreq()` réduit la taille (36 sp max, 14 sp min, marge 16 dp) quand le texte ne tient pas, vérifié 1,2965 / 2,4 / 10,368 GHz. Extras d'essai adb (rien n'est enregistré) : `--es lang xx`, `--ez nonet true`, `--es thost H --ei tport P --es tpw W`, `--el tfreq 1296500000` (affichage seul). Un serveur ColibrinanoLink de test avec source simulée ne prend pas 1,2965 GHz : utiliser tfreq.
 **Rôle** : écran déporté Android de ColibrinanoLink (PC, 1.42+ : Options > Serveur distant, port 7830, mot de passe). Protocole : `J:\claude\colibrinano\docs\protocole-distant.md` (serveur `src\remote.inc`). Liaison chiffrée AES-256-GCM (Net.java, protocole 2), son ADPCM (Adpcm.java).
 **Licence** : GPL v3 depuis 1.02 (décodeurs JS8Call / fldigi repris de PhoneSDRLink) ; 1.00-1.01 MIT. Tiers : THIRD-PARTY-NOTICES.md.
 

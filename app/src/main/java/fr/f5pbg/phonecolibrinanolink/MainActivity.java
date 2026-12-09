@@ -44,7 +44,7 @@ import java.util.Locale;
  */
 public class MainActivity extends Activity implements Net.Listener, SpecView.Host {
     final Net net = LinkService.net;
-    SharedPreferences prefs;
+    SharedPreferences prefs; boolean noNet; String tHost, tPw; int tPort; long tFreq;   // essais : --el tfreq 1296500000 (affichage seul)   // essais : --ez nonet true
     final Handler ui = new Handler(Looper.getMainLooper());
     Handler h;      // nom utilisé par les fenêtres reprises de PhoneSDRLink
     Store st;       // réglages du téléphone (1.02)
@@ -69,7 +69,11 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         h = ui;
         if (Store.I == null) Store.init(this);
         st = Store.I;
-        Lang.set(this, st.language);
+        String testLang = getIntent() != null ? getIntent().getStringExtra("lang") : null;   // essais par adb : --es lang de (langue de cette session seulement, rien n'est enregistré)
+        noNet = getIntent() != null && getIntent().getBooleanExtra("nonet", false);
+        tFreq = getIntent() != null ? getIntent().getLongExtra("tfreq", 0) : 0;
+        if (getIntent() != null && getIntent().hasExtra("thost")) { tHost = getIntent().getStringExtra("thost"); tPort = getIntent().getIntExtra("tport", 7830); tPw = getIntent().getStringExtra("tpw"); }   // essais par adb : liaison temporaire, rien n'est enregistré         // essais par adb : --ez nonet true (aucune connexion au PC)
+        Lang.set(this, testLang != null ? testLang : st.language);
         Ui.dark = st.dark;
         Ui.loadColors(st);
         applyKeepScreen(); applyAudio(); net.bufMs = st.bufMs;
@@ -82,14 +86,14 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         if (Ui.reopenSet) { Ui.reopenSet = false; ui.post(() -> DlgSettings.show(this)); }
         if (Ui.reopenColors) { Ui.reopenColors = false; ui.post(() -> DlgSettings.showColors(this)); }
         if (st.checkUpdates && b == null) ui.postDelayed(() -> checkUpdate(false), 4000);
-        maybeStartAuto();
+        if (!noNet) maybeStartAuto();
         LinkService.onStopped = () -> ui.post(this::finishAndRemoveTask);
         List<String> perm = new ArrayList<>();
         if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) perm.add(Manifest.permission.RECORD_AUDIO);
         if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) perm.add(Manifest.permission.POST_NOTIFICATIONS);
         if (!perm.isEmpty()) requestPermissions(perm.toArray(new String[0]), 1);
         applyExtras(getIntent());
-        if (!net.isRunning()) { if (prefs.getString("host", "").isEmpty()) connectDialog(); else connect(); }
+        if (!noNet && !net.isRunning()) { if (tHost == null && prefs.getString("host", "").isEmpty()) connectDialog(); else connect(); }
         ui.post(tick);
     }
 
@@ -98,7 +102,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
     /** Essais par adb : am start … -e host 127.0.0.1 --ei port 7830 -e pw xxx [--ez set true] */
     boolean applyExtras(Intent i) {
         if (i == null) return false;
-        if (i.hasExtra("trkey")) { Translator.saveKey(this, i.getStringExtra("trkey")); i.removeExtra("trkey"); Ui.toast(this, "Clé de traduction enregistrée"); }   // adb : clé Gemini reprise de SDRLink
+        if (i.hasExtra("trkey")) { Translator.saveKey(this, i.getStringExtra("trkey")); i.removeExtra("trkey"); Ui.toast(this, Lang.T("Clé de traduction enregistrée", "Translation key saved")); }   // adb : clé Gemini reprise de SDRLink
         if (i.getBooleanExtra("set", false)) { final int tab = i.getIntExtra("tab", 0); ui.postDelayed(() -> colibriDialog(tab), 2500); }
         if (i.getBooleanExtra("setp", false)) ui.postDelayed(() -> DlgSettings.show(this), 2500);   // essais : fenêtre SET
         if (i.hasExtra("decwav")) decWavTest(i.getStringExtra("decwav"));                          // essais : décodeur sur un fichier WAV
@@ -108,14 +112,14 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
     }
 
     void connect() {
-        String h = prefs.getString("host", ""); if (h.isEmpty()) return;
+        String h = tHost != null ? tHost : prefs.getString("host", ""); if (h.isEmpty()) return;
         LinkService.begin(this);
-        net.start(h, prefs.getInt("port", 7830), prefs.getString("pw", ""));
+        net.start(h, tHost != null ? tPort : prefs.getInt("port", 7830), tHost != null ? (tPw != null ? tPw : "") : prefs.getString("pw", ""));
     }
 
     @Override protected void onDestroy() { ui.removeCallbacks(tick); trStop(false); decoderStop(false); if (net.listener == this) net.listener = null; super.onDestroy(); }
 
-    boolean blocked() { if (locked) Ui.toast(this, "🔒 Verrouillé : appuyez sur Verrou pour modifier"); return locked; }
+    boolean blocked() { if (locked) Ui.toast(this, Lang.T("🔒 Verrouillé : appuyez sur Verrou pour modifier", "🔒 Locked: press Lock to change settings")); return locked; }
 
     // ------------------------------------------------------------------ interface (disposition de PhoneSDRLink)
     void build() {
@@ -130,7 +134,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         btnSet.setOnLongClickListener(v -> { if (!blocked()) trToggle(); return true; });   // appui long : traduction marche / arrêt (comme PhoneSDRLink)
         btnRec = Ui.button(this, "● REC", v -> onRec());
         btnRec.setOnLongClickListener(v -> { openRecordings(); return true; });
-        btnMute = Ui.button(this, "Muet", v -> { if (sleepFired) return; muted = !muted; applyVolume(); updateButtons(); });
+        btnMute = Ui.button(this, Lang.T("Muet", "Mute"), v -> { if (sleepFired) return; muted = !muted; applyVolume(); updateButtons(); });
         btnMute.setOnLongClickListener(v -> { onMuteLongPress(); return true; });   // minuterie : couper le son et fermer
         btnLock = Ui.button(this, "", v -> { locked = !locked; updateButtons(); });
         btnLock.setOnLongClickListener(v -> { askQuit(); return true; });
@@ -177,7 +181,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         // Ligne 3 : PTT, Bande, Pas
         LinearLayout r3 = Ui.row(this);
         btnPtt = Ui.button(this, "PTT", v -> onPtt()); btnPtt.setTypeface(Typeface.DEFAULT_BOLD);
-        btnBand = Ui.button(this, "Bande", v -> { if (!blocked()) chooseBand(); });
+        btnBand = Ui.button(this, Lang.T("Bande", "Band"), v -> { if (!blocked()) chooseBand(); });
         btnStep = Ui.button(this, "", v -> { if (!blocked()) chooseStep(); });
         btnStep.setOnLongClickListener(v -> { if (!blocked()) eqDialog(); return true; });   // appui long : égaliseur
         for (Button x : new Button[] { btnPtt, btnBand, btnStep }) { x.setTextSize(13); x.setPadding(Ui.dp(this, 4), 0, Ui.dp(this, 4), 0); }
@@ -224,36 +228,46 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         return b;
     }
 
+    /** Fréquence trop longue pour son cadre (au-delà de 1 GHz, 13 caractères) : la taille du texte est réduite juste ce qu'il faut. */
+    void fitFreq() {
+        int w = tvFreq.getWidth() - tvFreq.getPaddingLeft() - tvFreq.getPaddingRight() - Ui.dp(this, 16);
+        if (w <= 0) { tvFreq.post(this::fitFreq); return; }
+        float dm = getResources().getDisplayMetrics().scaledDensity;
+        android.graphics.Paint p = new android.graphics.Paint(tvFreq.getPaint()); p.setTextSize(36 * dm);
+        float need = p.measureText(tvFreq.getText().toString()), sp = need > w ? Math.max(14f, 36f * w / need) : 36f;
+        if (Math.abs(tvFreq.getTextSize() / dm - sp) > 0.3f) tvFreq.setTextSize(sp);
+    }
+
     final Runnable tick = new Runnable() { @Override public void run() { refresh(); ui.postDelayed(this, 150); } };
 
     void refresh() {
         boolean on = net.isConnected();
         double rx = net.get("rx", 0);
-        String f = on && rx > 0 ? formatFreq(Math.round(rx)) : "-.---.---";
-        if (!f.equals(tvFreq.getText().toString())) tvFreq.setText(f);
+        String f = tFreq > 0 ? formatFreq(tFreq) : on && rx > 0 ? formatFreq(Math.round(rx)) : "-.---.---";
+        if (!f.equals(tvFreq.getText().toString())) { tvFreq.setText(f); fitFreq(); }
         int md = (int) net.get("mode", 1);
         String mt = (on ? modeName(md) : "—") + "\n" + (on ? bwText() : "");
         if (!mt.equals(btnMode.getText().toString())) btnMode.setText(mt);
         String stn = stepName((int) net.get("step", 1000));
-        if (!(stn + "\nÉgaliseur").equals(btnStep.getText().toString())) { btnStep.setText(twoLines(stn, "Égaliseur")); tightButton(btnStep); }
+        String eqW = Lang.T("Égaliseur", "Equalizer"); if (!(stn + "\n" + eqW).equals(btnStep.getText().toString())) { btnStep.setText(twoLines(stn, eqW)); tightButton(btnStep); }
         updateButtons();
         int w = spec.lineW(); if (rx > 0 && w > 0) net.setView(rx, span, w, false);
         if (setRefresh != null) setRefresh.run();
     }
 
     void updateButtons() {
-        String mt = muted ? "🔇 Muet" : sleepAt != 0 ? "⏱ " + sleepText() : "Muet";
-        if (!(mt + "\nTimer").equals(btnMute.getText().toString())) { btnMute.setText(twoLines(mt, "Timer")); tightButton(btnMute); }
+        String mt = muted ? Lang.T("🔇 Muet", "🔇 Muted") : sleepAt != 0 ? "⏱ " + sleepText() : Lang.T("Muet", "Mute");
+        String tmW = Lang.T("Minuterie", "Timer"); if (!(mt + "\n" + tmW).equals(btnMute.getText().toString())) { btnMute.setText(twoLines(mt, tmW)); tightButton(btnMute); }
         Ui.paint(btnMute, muted, Ui.danger());
-        if (!"SET\nTraducteur".equals(btnSet.getText().toString())) { btnSet.setText(twoLines("SET", "Traducteur")); tightButton(btnSet); }
+        String trW = Lang.T("Traducteur", "Translator"); if (!("SET\n" + trW).equals(btnSet.getText().toString())) { btnSet.setText(twoLines("SET", trW)); tightButton(btnSet); }
         Ui.paint(btnSet, tr != null, trQuota ? 0xFFC86400 : Ui.on());   // vert : traduction en marche (orange : quota du jour épuisé)
-        btnLock.setText(locked ? "🔒 Verrou" : "🔓 Verrou"); Ui.paint(btnLock, locked, Ui.danger());
+        btnLock.setText(locked ? Lang.T("🔒 Verrou", "🔒 Lock") : Lang.T("🔓 Verrou", "🔓 Lock")); Ui.paint(btnLock, locked, Ui.danger());
         Ui.paint(btnRec, net.recording(), Ui.danger()); btnRec.setText(net.recording() ? "■ " + recTime() : "● REC");
         boolean on = net.isConnected();
         Ui.paint(btnCol, false, 0); btnCol.setTextColor(on ? 0xFF66E08A : 0xFFFF8A70);
         boolean tx = net.ptt;
         btnPtt.setBackground(Ui.round(tx ? Ui.danger() : 0xFF5A1A1A, 10, this)); btnPtt.setTextColor(Color.WHITE);
-        btnPtt.setText(tx ? (net.on("tx") ? "ÉMISSION — appui = réception" : "PTT demandé… (appui = annuler)") : "PTT  (émission)");
+        btnPtt.setText(tx ? (net.on("tx") ? Lang.T("ÉMISSION — appui = réception", "TRANSMIT — tap = receive") : Lang.T("PTT demandé… (appui = annuler)", "PTT requested… (tap = cancel)")) : Lang.T("PTT  (émission)", "PTT  (transmit)"));
     }
 
     String modeName(int md) { int m = md % 100; String[] alt = { "DATA-L", "DATA-U", "CW-R", "DIG", "AM", "SAM", "FM" }; return m >= 0 && m < 7 ? (md >= 100 ? alt[m] : MODE_NAMES[m]) : "?"; }
@@ -322,7 +336,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         int md = (int) net.get("mode", 1) % 100; String[] n = new String[5];
         for (int i = 0; i < 4; i++) n[i] = fpLabel(md, net.get("fp" + md + "_" + i + "_0", 0), net.get("fp" + md + "_" + i + "_1", 0));
         n[4] = "USER (" + fpLabel(md, net.get("ub" + md + "_0", 0), net.get("ub" + md + "_1", 0)) + ")";
-        Ui.choose(this, "Largeur du filtre — " + modeName(md), n, this::preset);
+        Ui.choose(this, Lang.T("Largeur du filtre — ", "Filter width — ") + modeName(md), n, this::preset);
     }
 
     void preset(int i) {
@@ -335,16 +349,17 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
 
     void chooseStep() {
         String[] n = new String[STEPS.length]; for (int i = 0; i < n.length; i++) n[i] = stepName(STEPS[i]);
-        Ui.choose(this, "Pas d'accord", n, i -> net.set("step", STEPS[i]));
+        Ui.choose(this, Lang.T("Pas d'accord", "Tuning step"), n, i -> net.set("step", STEPS[i]));
     }
 
     void chooseBand() {
         String[] n = new String[BANDS.length]; for (int i = 0; i < n.length; i++) n[i] = (String) BANDS[i][0];
-        Ui.choose(this, "Bande", n, i -> { net.set("mode", (Integer) BANDS[i][2]); net.set("rx", (Double) BANDS[i][1]); });
+        Ui.choose(this, Lang.T("Bande", "Band"), n, i -> { net.set("mode", (Integer) BANDS[i][2]); net.set("rx", (Double) BANDS[i][1]); });
     }
 
     /** COLIBRI : connexion (sous-fenêtre) et réglages de ColibrinanoLink en 5 onglets, commandés directement sur le serveur. */
     static final String[] SET_TABS = { "Filtres", "Niveaux", "Égaliseur", "Clé", "Poste" };
+    static final String[] SET_TABS_EN = { "Filters", "Levels", "Equalizer", "Key", "Radio" };
     int setTab;
     interface Get { double g(); }
     interface Put { void p(double v); }
@@ -363,14 +378,14 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         final List<Runnable> upd = new ArrayList<>();
         final Runnable[] show = new Runnable[1];
         for (int i = 0; i < SET_TABS.length; i++) {
-            final int k = i; tb[i] = Ui.button(this, SET_TABS[i], v -> { setTab = k; show[0].run(); });
+            final int k = i; tb[i] = Ui.button(this, Lang.T(SET_TABS[i], SET_TABS_EN[i]), v -> { setTab = k; show[0].run(); });
             tb[i].setTextSize(10); tb[i].setPadding(0, 0, 0, 0); tb[i].setAllCaps(false);
             tabs.addView(tb[i], Ui.lp(0, Ui.dp(this, 44), 1, this, 1));
         }
         show[0] = () -> {
             body.removeAllViews(); upd.clear();
             for (int i = 0; i < tb.length; i++) Ui.paint(tb[i], i == setTab, Ui.accent());
-            if (!net.isConnected()) { TextView t = Ui.small(this, "Pas de liaison avec ColibrinanoLink : les réglages apparaîtront une fois connecté."); t.setPadding(0, Ui.dp(this, 12), 0, Ui.dp(this, 12)); body.addView(t); }
+            if (!net.isConnected()) { TextView t = Ui.small(this, Lang.T("Pas de liaison avec ColibrinanoLink : les réglages apparaîtront une fois connecté.", "No link with ColibrinanoLink: the settings will appear once connected.")); t.setPadding(0, Ui.dp(this, 12), 0, Ui.dp(this, 12)); body.addView(t); }
             else switch (setTab) {
                 case 0: pageFilters(body, upd); break;
                 case 1: pageLevels(body, upd); break;
@@ -378,15 +393,15 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
                 case 3: pageKey(body, upd); break;
                 default: pageRig(body, upd); break;
             }
-            upd.add(() -> { conB.setText("Connexion à ColibrinanoLink… (" + (net.isConnected() ? "connecté" : "non connecté") + ")"); conB.setTextColor(net.isConnected() ? 0xFF66E08A : 0xFFFF8A70); });
+            upd.add(() -> { conB.setText(Lang.T("Connexion à ColibrinanoLink… (", "Connection to ColibrinanoLink… (") + (net.isConnected() ? Lang.T("connecté", "connected") : Lang.T("non connecté", "not connected")) + ")"); conB.setTextColor(net.isConnected() ? 0xFF66E08A : 0xFFFF8A70); });
             for (Runnable r : upd) r.run();
         };
         LinearLayout rc = Ui.row(this); rc.setGravity(Gravity.END);
         final Dialog d = Ui.window(this, "COLIBRI — ColibrinanoLink", Ui.scroll(this, col), true);
         final boolean[] wasOn = { net.isConnected() };
-        upd.add(() -> { conB.setText("Connexion à ColibrinanoLink… (" + (net.isConnected() ? "connecté" : "non connecté") + ")"); conB.setTextColor(net.isConnected() ? 0xFF66E08A : 0xFFFF8A70); });
+        upd.add(() -> { conB.setText(Lang.T("Connexion à ColibrinanoLink… (", "Connection to ColibrinanoLink… (") + (net.isConnected() ? Lang.T("connecté", "connected") : Lang.T("non connecté", "not connected")) + ")"); conB.setTextColor(net.isConnected() ? 0xFF66E08A : 0xFFFF8A70); });
         final Runnable conWatch = () -> { if (net.isConnected() != wasOn[0]) { wasOn[0] = net.isConnected(); show[0].run(); } };
-        rc.addView(Ui.button(this, "Fermer", v -> d.dismiss())); col.addView(rc);
+        rc.addView(Ui.button(this, Lang.T("Fermer", "Close"), v -> d.dismiss())); col.addView(rc);
         show[0].run();
         setRefresh = () -> { conWatch.run(); for (Runnable r : upd) r.run(); };
         d.setOnDismissListener(x -> setRefresh = null);
@@ -439,7 +454,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
 
     // ---------- Filtres ----------
     void pageFilters(LinearLayout col, List<Runnable> upd) {
-        head(col, "Largeur du filtre (appui long sur le mode : liste complète)");
+        head(col, Lang.T("Largeur du filtre (appui long sur le mode : liste complète)", "Filter width (long press on the mode: full list)"));
         LinearLayout rw = Ui.row(this);
         for (int i = 0; i < 5; i++) {
             final int k = i; final Button b = Ui.button(this, "", v -> preset(k)); b.setTextSize(13); b.setPadding(0, 0, 0, 0);
@@ -452,12 +467,12 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
                 Ui.paint(b, on, Ui.on()); });
         }
         col.addView(rw);
-        head(col, "Antiparasites et notch (NR et notch automatique : SET)");
+        head(col, Lang.T("Antiparasites et notch (NR et notch automatique : SET)", "Noise blankers and notch (NR and automatic notch: SET)"));
         String[][] tg = { { "NB RF", "nbRf" }, { "NB IF", "nbIf" }, { "Notch", "notch" }, { "AFC", "afc" } };
         LinearLayout rt = null;
         for (int i = 0; i < tg.length; i++) { if (i % 2 == 0) { rt = Ui.row(this); col.addView(rt); } toggle(rt, upd, tg[i][0], tg[i][1]); }
         head(col, "AGC");
-        LinearLayout ra = Ui.row(this); String[] an = { "Arrêt", "Rapide", "Moyen", "Lent", "Auto" };
+        LinearLayout ra = Ui.row(this); String[] an = { Lang.T("Arrêt", "Off"), Lang.T("Rapide", "Fast"), Lang.T("Moyen", "Medium"), Lang.T("Lent", "Slow"), "Auto" };
         for (int i = 0; i < 5; i++) {
             final int k = i; final Button b = Ui.button(this, an[i], v -> { if (k == 4) net.set("agcAuto", net.on("agcAuto") ? 0 : 1); else { net.set("agcAuto", 0); net.set("agc", k); } });
             b.setTextSize(12); b.setPadding(0, 0, 0, 0);
@@ -465,58 +480,58 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
             upd.add(() -> Ui.paint(b, k == 4 ? net.on("agcAuto") : !net.on("agcAuto") && (int) net.get("agc", 2) == k, Ui.on()));
         }
         col.addView(ra);
-        slider(col, upd, "Seuil de l'AGC", -130, -20, 1, () -> net.on("agcAuto") ? net.get("agcAutoDb", -100) : net.get("agcThr", -100), v -> { net.set("agcAuto", 0); net.set("agcThr", v); }, v -> dec(v, 0) + " dB");
-        slider(col, upd, "Squelch", -141, -20, 1, () -> { double v = net.get("sq", -200); return v < -140 ? -141 : v; }, v -> net.set("sq", v <= -140.5 ? -200 : v), v -> v <= -140.5 ? "coupé" : dec(v, 0) + " dB");
+        slider(col, upd, Lang.T("Seuil de l'AGC", "AGC threshold"), -130, -20, 1, () -> net.on("agcAuto") ? net.get("agcAutoDb", -100) : net.get("agcThr", -100), v -> { net.set("agcAuto", 0); net.set("agcThr", v); }, v -> dec(v, 0) + " dB");
+        slider(col, upd, "Squelch", -141, -20, 1, () -> { double v = net.get("sq", -200); return v < -140 ? -141 : v; }, v -> net.set("sq", v <= -140.5 ? -200 : v), v -> v <= -140.5 ? Lang.T("coupé", "off") : dec(v, 0) + " dB");
     }
 
     // ---------- Niveaux ----------
     void pageLevels(LinearLayout col, List<Runnable> upd) {
-        head(col, "NB : plus la valeur est basse, plus il coupe fort");
-        slider(col, upd, "NB RF : seuil", 2, 20, 0.5, g("nbLvl", 6), s("nbLvl"), v -> dec(v, 1));
-        slider(col, upd, "NB IF : seuil", 2, 20, 0.5, g("nbIfLvl", 6), s("nbIfLvl"), v -> dec(v, 1));
-        head(col, "Notch manuel (les notchs se posent dans ColibrinanoLink, spectre BF)");
-        slider(col, upd, "Largeur des notchs", 10, 1000, 10, g("notchBw", 50), s("notchBw"), v -> dec(v, 0) + " Hz");
+        head(col, Lang.T("NB : plus la valeur est basse, plus il coupe fort", "NB: the lower the value, the harder it cuts"));
+        slider(col, upd, Lang.T("NB RF : seuil", "NB RF: threshold"), 2, 20, 0.5, g("nbLvl", 6), s("nbLvl"), v -> dec(v, 1));
+        slider(col, upd, Lang.T("NB IF : seuil", "NB IF: threshold"), 2, 20, 0.5, g("nbIfLvl", 6), s("nbIfLvl"), v -> dec(v, 1));
+        head(col, Lang.T("Notch manuel (les notchs se posent dans ColibrinanoLink, spectre BF)", "Manual notch (notches are placed in ColibrinanoLink, AF spectrum)"));
+        slider(col, upd, Lang.T("Largeur des notchs", "Notch width"), 10, 1000, 10, g("notchBw", 50), s("notchBw"), v -> dec(v, 0) + " Hz");
         head(col, "CW");
-        slider(col, upd, "Tonalité CW", 300, 1200, 10, g("cwPitch", 800), s("cwPitch"), v -> dec(v, 0) + " Hz");
+        slider(col, upd, Lang.T("Tonalité CW", "CW pitch"), 300, 1200, 10, g("cwPitch", 800), s("cwPitch"), v -> dec(v, 0) + " Hz");
     }
 
     // ---------- Égaliseur ----------
     static final String[] EQ_NAMES = { "31 Hz", "62 Hz", "125 Hz", "250 Hz", "500 Hz", "1 kHz", "2 kHz", "4 kHz", "8 kHz", "12 kHz" };
     void pageEq(LinearLayout col, List<Runnable> upd) {
         LinearLayout r = Ui.row(this); col.addView(r);
-        toggle(r, upd, "Égaliseur actif", "eq");
-        Button z = Ui.button(this, "Tout à 0 dB", v -> { for (int k = 0; k < 10; k++) net.set("eq" + k, 0); }); z.setTextSize(13); z.setAllCaps(false);
+        toggle(r, upd, Lang.T("Égaliseur actif", "Equalizer on"), "eq");
+        Button z = Ui.button(this, Lang.T("Tout à 0 dB", "All at 0 dB"), v -> { for (int k = 0; k < 10; k++) net.set("eq" + k, 0); }); z.setTextSize(13); z.setAllCaps(false);
         r.addView(z, Ui.lp(0, Ui.dp(this, 50), 1, this, 2));
         for (int k = 0; k < 10; k++) slider(col, upd, EQ_NAMES[k], -20, 20, 1, g("eq" + k, 0), s("eq" + k), v -> (v > 0 ? "+" : "") + dec(v, 0) + " dB");
     }
 
     // ---------- Clé et spectre ----------
     void pageKey(LinearLayout col, List<Runnable> upd) {
-        head(col, "Atténuateur / préampli de la clé");
+        head(col, Lang.T("Atténuateur / préampli de la clé", "Key attenuator / preamp"));
         LinearLayout r = Ui.row(this); col.addView(r); toggle(r, upd, "ATT Auto", "attAuto");
         slider(col, upd, "ATT", -31.5, 6, 0.5, g("att", 0), v -> { net.set("attAuto", 0); net.set("att", v); }, v -> (v > 0 ? "+" : "") + dec(v, 1) + " dB");
-        head(col, "Cadence IQ de la clé (redémarre la réception sur le PC)");
+        head(col, Lang.T("Cadence IQ de la clé (redémarre la réception sur le PC)", "Key IQ rate (restarts reception on the PC)"));
         choices(col, upd, new String[] { "96 k", "192 k", "384 k", "768 k", "1,536 M", "1,92 M", "2,56 M" }, new double[] { 1, 2, 3, 4, 5, 6, 7 }, g("rate", 4), s("rate"));
-        head(col, "Spectre calculé par le PC");
-        slider(col, upd, "Moyenne", 0, 95, 1, g("avg", 79), s("avg"), v -> dec(v, 0) + " %");
+        head(col, Lang.T("Spectre calculé par le PC", "Spectrum computed by the PC"));
+        slider(col, upd, Lang.T("Moyenne", "Averaging"), 0, 95, 1, g("avg", 79), s("avg"), v -> dec(v, 0) + " %");
         choices(col, upd, new String[] { "FFT 4096", "8192", "16384", "32768", "65536" }, new double[] { 4096, 8192, 16384, 32768, 65536 }, g("fftN", 32768), s("fftN"));
     }
 
     // ---------- Poste ----------
     void pageRig(LinearLayout col, List<Runnable> upd) {
-        head(col, "Liaison avec le poste (HamRadioLink, sur le PC)");
+        head(col, Lang.T("Liaison avec le poste (HamRadioLink, sur le PC)", "Link with the radio (HamRadioLink, on the PC)"));
         TextView st = Ui.small(this, ""); col.addView(st);
-        upd.add(() -> st.setText(net.on("hrl") ? "HamRadioLink : connecté" + (net.on("ctl") ? ", ColibrinanoLink pilote le poste" : "") : "HamRadioLink : non connecté (émission impossible)"));
+        upd.add(() -> st.setText(net.on("hrl") ? Lang.T("HamRadioLink : connecté", "HamRadioLink: connected") + (net.on("ctl") ? Lang.T(", ColibrinanoLink pilote le poste", ", ColibrinanoLink controls the radio") : "") : Lang.T("HamRadioLink : non connecté (émission impossible)", "HamRadioLink: not connected (no transmit)")));
         LinearLayout r1 = Ui.row(this); col.addView(r1);
-        btnState(r1, upd, "HamRadioLink", 55, "hrlOn"); btnState(r1, upd, "Piloter", 56, "ctl"); btnState(r1, upd, "Sync", 78, "sync");
+        btnState(r1, upd, "HamRadioLink", 55, "hrlOn"); btnState(r1, upd, Lang.T("Piloter", "Control"), 56, "ctl"); btnState(r1, upd, "Sync", 78, "sync");
         LinearLayout r2 = Ui.row(this); col.addView(r2);
         final Button vfo = Ui.button(this, "VFO A", v -> net.cmd("btn 77")); vfo.setTextSize(13); vfo.setAllCaps(false); r2.addView(vfo, Ui.lp(0, Ui.dp(this, 50), 1, this, 2));
         upd.add(() -> { vfo.setText(net.on("vfoB") ? "VFO B" : "VFO A"); Ui.paint(vfo, net.on("vfoB"), Ui.on()); });
-        toggle(r2, upd, "Mute en émission", "muteTx");
-        head(col, "Sync (comme le clic droit sur Sync dans ColibrinanoLink)");
+        toggle(r2, upd, Lang.T("Mute en émission", "Mute on transmit"), "muteTx");
+        head(col, Lang.T("Sync (comme le clic droit sur Sync dans ColibrinanoLink)", "Sync (like the right-click on Sync in ColibrinanoLink)"));
         LinearLayout r3 = Ui.row(this); col.addView(r3);
-        toggle(r3, upd, "Ignorer l'émission", "syncNoTx"); toggle(r3, upd, "Fréquence seule", "syncNoMode");
-        TextView n = Ui.small(this, "PTT : un appui sur PTT = émission, un second = réception. Sécurité : sans nouvelles du téléphone pendant 1 s, le PC repasse en réception.");
+        toggle(r3, upd, Lang.T("Ignorer l'émission", "Ignore transmit"), "syncNoTx"); toggle(r3, upd, Lang.T("Fréquence seule", "Frequency only"), "syncNoMode");
+        TextView n = Ui.small(this, Lang.T("PTT : un appui sur PTT = émission, un second = réception. Sécurité : sans nouvelles du téléphone pendant 1 s, le PC repasse en réception.", "PTT: one tap on PTT = transmit, a second = receive. Safety: with no news from the phone for 1 s, the PC returns to receive."));
         n.setPadding(0, Ui.dp(this, 10), 0, 0); col.addView(n);
     }
 
@@ -534,7 +549,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         final TextView shown = new TextView(this); shown.setTextSize(34); shown.setTypeface(Typeface.MONOSPACE, Typeface.BOLD); shown.setTextColor(Ui.accent()); shown.setGravity(Gravity.END);
         final TextView preview = Ui.small(this, ""); preview.setGravity(Gravity.END);
         col.addView(shown); col.addView(preview);
-        final Dialog d = Ui.window(this, "Fréquence (kHz) :", Ui.scroll(this, col), false);
+        final Dialog d = Ui.window(this, Lang.T("Fréquence (kHz) :", "Frequency (kHz):"), Ui.scroll(this, col), false);
         final Runnable refresh = () -> { shown.setText(txt.length() == 0 ? "0" : txt.toString()); long hz = parseKHz(txt.toString()); preview.setText(hz > 0 ? "= " + formatFreq(hz) + " Hz" : ""); };
         refresh.run();
         String[][] keys = { { "7", "8", "9" }, { "4", "5", "6" }, { "1", "2", "3" }, { ".", "0", "⌫" } };
@@ -552,8 +567,8 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
             col.addView(r);
         }
         LinearLayout r = Ui.row(this); r.setGravity(Gravity.END);
-        r.addView(Ui.button(this, "Annuler", v -> d.dismiss()));
-        r.addView(Ui.button(this, "OK", v -> { long hz = parseKHz(txt.toString()); if (hz <= 0) { Ui.toast(this, "Fréquence invalide : tapez une valeur en kHz, par ex. 7074 ou 14074.5"); return; } d.dismiss(); net.set("rx", hz); }));
+        r.addView(Ui.button(this, Lang.T("Annuler", "Cancel"), v -> d.dismiss()));
+        r.addView(Ui.button(this, "OK", v -> { long hz = parseKHz(txt.toString()); if (hz <= 0) { Ui.toast(this, Lang.T("Fréquence invalide : tapez une valeur en kHz, par ex. 7074 ou 14074.5", "Invalid frequency: type a value in kHz, e.g. 7074 or 14074.5")); return; } d.dismiss(); net.set("rx", hz); }));
         col.addView(r);
         d.show();
     }
@@ -563,19 +578,19 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
 
     void connectDialog() {
         LinearLayout col = Ui.column(this);
-        col.addView(Ui.small(this, "Sur le PC de la station : ColibrinanoLink > Options > Serveur distant (adresse IP affichée dans la fenêtre, port, mot de passe)."));
-        final EditText h = Ui.edit(this, prefs.getString("host", ""), "Adresse IP du PC (ex. 192.168.1.20)", InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_URI);
+        col.addView(Ui.small(this, Lang.T("Sur le PC de la station : ColibrinanoLink > Options > Serveur distant (adresse IP affichée dans la fenêtre, port, mot de passe).", "On the station PC: ColibrinanoLink > Options > Remote server / Client choice (IP address shown in the window, port, password).")));
+        final EditText h = Ui.edit(this, prefs.getString("host", ""), Lang.T("Adresse IP du PC (ex. 192.168.1.20)", "PC IP address (e.g. 192.168.1.20)"), InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_URI);
         final EditText p = Ui.edit(this, String.valueOf(prefs.getInt("port", 7830)), "Port", InputType.TYPE_CLASS_NUMBER);
-        final EditText w = Ui.edit(this, prefs.getString("pw", ""), "Mot de passe", InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
-        col.addView(Ui.label(this, "Adresse")); col.addView(h); col.addView(Ui.label(this, "Port")); col.addView(p); col.addView(Ui.label(this, "Mot de passe")); col.addView(w);
-        col.addView(Ui.small(this, "La liaison est toujours chiffrée (AES-256). Par Internet : redirection du port sur la box du PC, mot de passe long."));
-        col.addView(Ui.small(this, "Débit du son et images par seconde : SET › Mode économie."));
+        final EditText w = Ui.edit(this, prefs.getString("pw", ""), Lang.T("Mot de passe", "Password"), InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
+        col.addView(Ui.label(this, Lang.T("Adresse", "Address"))); col.addView(h); col.addView(Ui.label(this, "Port")); col.addView(p); col.addView(Ui.label(this, Lang.T("Mot de passe", "Password"))); col.addView(w);
+        col.addView(Ui.small(this, Lang.T("La liaison est toujours chiffrée (AES-256). Par Internet : redirection du port sur la box du PC, mot de passe long.", "The link is always encrypted (AES-256). Over the Internet: port forwarding on the PC's router, long password.")));
+        col.addView(Ui.small(this, Lang.T("Débit du son et images par seconde : SET › Mode économie.", "Sound data rate and frames per second: SET › Economy mode.")));
         TextView st = Ui.small(this, tvStatus.getText().toString()); st.setPadding(0, Ui.dp(this, 8), 0, 0); col.addView(st);
-        final Dialog d = Ui.window(this, "Connexion à ColibrinanoLink", Ui.scroll(this, col), false);
+        final Dialog d = Ui.window(this, Lang.T("Connexion à ColibrinanoLink", "Connection to ColibrinanoLink"), Ui.scroll(this, col), false);
         LinearLayout r = Ui.row(this); r.setGravity(Gravity.END);
-        r.addView(Ui.button(this, "Aide", v -> showHelp()));
-        r.addView(Ui.button(this, "Annuler", v -> d.dismiss()));
-        r.addView(Ui.button(this, "Connecter", v -> {
+        r.addView(Ui.button(this, Lang.T("Aide", "Help"), v -> showHelp()));
+        r.addView(Ui.button(this, Lang.T("Annuler", "Cancel"), v -> d.dismiss()));
+        r.addView(Ui.button(this, Lang.T("Connecter", "Connect"), v -> {
             int port = 7830; try { port = Integer.parseInt(p.getText().toString().trim()); } catch (NumberFormatException e) { }
             prefs.edit().putString("host", h.getText().toString().trim()).putInt("port", port).putString("pw", w.getText().toString()).apply();
             d.dismiss(); connect(); }));
@@ -584,24 +599,15 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
     }
 
     void showHelp() {
-        Ui.message(this, "Aide — PhoneColibrinanoLink " + version(),
-            "Le récepteur, c'est ColibrinanoLink (1.42 ou suivante) sur le PC de la station.\n\n"
-            + "• Sur le PC : Options > Serveur distant : activer, port (7830), mot de passe, sortie audio « vers le poste » pour le micro. La fenêtre affiche l'adresse IP du PC.\n"
-            + "• Ici : COLIBRI › Connexion à ColibrinanoLink : adresse IP, port, mot de passe, Connecter.\n\n"
-            + "• Fréquence : appui = clavier (kHz). Réglette : glisser pour accorder. Spectre : toucher ou glisser = accord, pincer ou + / − = zoom.\n"
-            + "• Mode : appui = mode, appui long = largeur. Bande, Pas : listes.\n"
-            + "• COLIBRI : connexion à ColibrinanoLink (sous-fenêtre) et réglages de ColibrinanoLink en 5 onglets (Filtres, Niveaux, Égaliseur, Clé, Poste), appliqués en direct sur le PC.\n"
-            + "• SET : comme dans PhoneSDRLink : décodeurs (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV auto, mode économie (débit du son, images/s), mode sombre, écran, zoom du spectre, notch automatique et réducteur de bruit (ceux du PC), mémoire tampon, limiteur, écoute de contrôle, casque Sony, bague JX-11, traduction, applications récentes, couleurs, langue, mises à jour, ressources, export / import, réinitialisation. Appui long sur SET : traduction marche / arrêt.\n"
-            + "• Pas : appui long = égaliseur (préréglages). Réglette : appui de 2 s sans bouger = en haut ou en bas de l'écran, squelch.\n"
-            + "• PTT : un appui = émission, un second = réception (par HamRadioLink, « Piloter » actif). Sans nouvelles du téléphone pendant 1 s, le PC repasse en réception.\n"
-            + "• REC : enregistre le son en WAV dans Musique/PhoneColibrinanoLink (appui long : ouvrir le dossier). Muet : coupe le son ; appui long = minuterie (couper le son et fermer l'application, REC en cours compris). Verrou : bloque les commandes (appui long : quitter). Volume : touches du téléphone.\n\n"
-            + "Par Internet : la liaison est toujours chiffrée (AES-256). Rediriger le port sur la box du PC, saisir ici l'adresse publique (ou un nom DynDNS), mot de passe long (12 caractères ou plus), et dans SET › Mode économie : son « Économe » ou « Très économe », 15 ou 8 images/s.");
+        Ui.message(this, Lang.T("Aide", "Help") + " — PhoneColibrinanoLink " + version(),
+            Lang.T("Le récepteur, c'est ColibrinanoLink (1.42 ou suivante) sur le PC de la station.\n\n• Sur le PC : Options > Choix Serveur distant / Client : activer le serveur, port (7830), mot de passe, sortie audio « vers le poste » pour le micro. La fenêtre affiche l'adresse IP du PC.\n• Ici : COLIBRI › Connexion à ColibrinanoLink : adresse IP, port, mot de passe, Connecter.\n\n• Fréquence : appui = clavier (kHz). Réglette : glisser pour accorder. Spectre : toucher ou glisser = accord, pincer ou + / − = zoom.\n• Mode : appui = mode, appui long = largeur. Bande, Pas : listes.\n• COLIBRI : connexion à ColibrinanoLink (sous-fenêtre) et réglages de ColibrinanoLink en 5 onglets (Filtres, Niveaux, Égaliseur, Clé, Poste), appliqués en direct sur le PC.\n• SET : comme dans PhoneSDRLink : décodeurs (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV auto, mode économie (débit du son, images/s), mode sombre, écran, zoom du spectre, notch automatique et réducteur de bruit (ceux du PC), mémoire tampon, limiteur, écoute de contrôle, casque Sony, bague JX-11, traduction, applications récentes, couleurs, langue, mises à jour, ressources, export / import, réinitialisation. Appui long sur SET : traduction marche / arrêt.\n• Pas : appui long = égaliseur (préréglages). Réglette : appui de 2 s sans bouger = en haut ou en bas de l'écran, squelch.\n• PTT : un appui = émission, un second = réception (par HamRadioLink, « Piloter » actif). Sans nouvelles du téléphone pendant 1 s, le PC repasse en réception.\n• REC : enregistre le son en WAV dans Musique/PhoneColibrinanoLink (appui long : ouvrir le dossier). Muet : coupe le son ; appui long = minuterie (couper le son et fermer l'application, REC en cours compris). Verrou : bloque les commandes (appui long : quitter). Volume : touches du téléphone.\n\nPar Internet : la liaison est toujours chiffrée (AES-256). Rediriger le port sur la box du PC, saisir ici l'adresse publique (ou un nom DynDNS), mot de passe long (12 caractères ou plus), et dans SET › Mode économie : son « Économe » ou « Très économe », 15 ou 8 images/s.",
+            "The receiver is ColibrinanoLink (1.42 or later) on the station PC.\n\n• On the PC: Options > Remote server / Client choice: enable the server, port (7830), password, audio output \"to the radio\" for the microphone. The window shows the PC IP address.\n• Here: COLIBRI › Connection to ColibrinanoLink: IP address, port, password, Connect.\n\n• Frequency: tap = keypad (kHz). Tuning bar: drag to tune. Spectrum: touch or drag = tune, pinch or + / − = zoom.\n• Mode: tap = mode, long press = bandwidth. Band, Step: lists.\n• COLIBRI: connection to ColibrinanoLink (sub-window) and ColibrinanoLink settings in 5 tabs (Filters, Levels, Equalizer, Key, Radio), applied live on the PC.\n• SET: as in PhoneSDRLink: decoders (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV auto, economy mode (sound data rate, frames/s), dark mode, screen, spectrum zoom, automatic notch and noise reduction (those of the PC), buffer, limiter, monitoring, Sony headset, JX-11 ring, translation, recent apps, colors, language, updates, resources, export / import, reset. Long press on SET: translation on / off.\n• Step: long press = equalizer (presets). Tuning bar: hold 2 s without moving = top or bottom of the screen, squelch.\n• PTT: one tap = transmit, a second = receive (through HamRadioLink, \"Control\" on). With no news from the phone for 1 s, the PC returns to receive.\n• REC: records the sound as WAV in Music/PhoneColibrinanoLink (long press: open the folder). Mute: mutes the sound; long press = timer (mute the sound and close the app, including a running REC). Lock: blocks the controls (long press: quit). Volume: phone keys.\n\nOver the Internet: the link is always encrypted (AES-256). Forward the port on the PC's router, enter the public address here (or a DynDNS name), a long password (12 characters or more), and in SET › Economy mode: \"Economy\" or \"High economy\" sound, 15 or 8 frames/s."));;
     }
 
     // ------------------------------------------------------------------ PTT, REC, quitter
     void onPtt() {   // un appui = émission, un second = retour en réception (demande de F5PBG)
         if (net.ptt) { net.pttOff(); updateButtons(); return; }
-        if (!net.isConnected()) { Ui.toast(this, "Pas de liaison avec ColibrinanoLink"); return; }
+        if (!net.isConnected()) { Ui.toast(this, Lang.T("Pas de liaison avec ColibrinanoLink", "No link with ColibrinanoLink")); return; }
         if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) { requestPermissions(new String[] { Manifest.permission.RECORD_AUDIO }, 2); return; }
         net.pttOn(); updateButtons();
     }
@@ -611,15 +617,15 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
     void onRec() {
         if (net.recording()) {
             double s = net.recStop(); File f = net.recFile; String pub = publishRec(f);
-            Ui.toast(this, String.format(Locale.FRANCE, "Enregistré : %s (%.0f s)%s", f != null ? f.getName() : "", s, pub != null ? " dans Musique/PhoneColibrinanoLink" : ""));
+            Ui.toast(this, String.format(Locale.FRANCE, Lang.T("Enregistré : %s (%.0f s)%s", "Saved: %s (%.0f s)%s"), f != null ? f.getName() : "", s, pub != null ? Lang.T(" dans Musique/PhoneColibrinanoLink", " in Music/PhoneColibrinanoLink") : ""));
             updateButtons(); return; }
-        if (!net.isConnected()) { Ui.toast(this, "Pas de liaison avec ColibrinanoLink"); return; }
+        if (!net.isConnected()) { Ui.toast(this, Lang.T("Pas de liaison avec ColibrinanoLink", "No link with ColibrinanoLink")); return; }
         File f = new File(recDir(), "ColibrinanoLink-" + new SimpleDateFormat("yyyyMMdd-HHmmss", Locale.ROOT).format(new Date()) + "-" + kHz(net.get("rx", 0)) + "kHz.wav");
-        try { net.recStart(f); recStart = System.currentTimeMillis(); ui.postDelayed(recTick, 1000); status("Enregistrement : " + f.getName() + " (appuyez sur REC pour arrêter)"); } catch (Exception e) { Ui.toast(this, "REC impossible : " + e.getMessage()); }
+        try { net.recStart(f); recStart = System.currentTimeMillis(); ui.postDelayed(recTick, 1000); status(Lang.T("Enregistrement : ", "Recording: ") + f.getName() + Lang.T(" (appuyez sur REC pour arrêter)", " (press REC to stop)")); } catch (Exception e) { Ui.toast(this, Lang.T("REC impossible : ", "REC failed: ") + e.getMessage()); }
         updateButtons();
     }
 
-    void askQuit() { Ui.confirm(this, "Quitter", "Fermer PhoneColibrinanoLink (liaison et son arrêtés) ?", "Quitter", "Annuler", this::quit); }
+    void askQuit() { Ui.confirm(this, Lang.T("Quitter", "Quit"), Lang.T("Fermer PhoneColibrinanoLink (liaison et son arrêtés) ?", "Close PhoneColibrinanoLink (link and sound stopped)?"), Lang.T("Quitter", "Quit"), Lang.T("Annuler", "Cancel"), this::quit); }
 
     void quit() {
         net.pttOff(); if (net.recording()) { net.recStop(); publishRec(net.recFile); }
@@ -690,10 +696,10 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
 
     void chooseZoomSide() {
         if (blocked()) return;
-        String[] c = { "Bas à droite", "Bas à gauche", "Haut à droite", "Haut à gauche" };
+        String[] c = { Lang.T("Bas à droite", "Bottom right"), Lang.T("Bas à gauche", "Bottom left"), Lang.T("Haut à droite", "Top right"), Lang.T("Haut à gauche", "Top left") };
         String[] items = new String[8];
-        for (int i = 0; i < 4; i++) { items[i] = c[i] + " — vertical" + (i == 1 ? " (position d'origine)" : ""); items[4 + i] = c[i] + " — horizontal"; }
-        Ui.choose(this, "Boutons + −", items, i -> { st.zoomPos = i; st.zoomLeft = (i & 3) == 1 || (i & 3) == 3; st.save(); placeZoom(); });
+        for (int i = 0; i < 4; i++) { items[i] = c[i] + Lang.T(" — vertical", " — vertical") + (i == 1 ? Lang.T(" (position d'origine)", " (original position)") : ""); items[4 + i] = c[i] + Lang.T(" — horizontal", " — horizontal"); }
+        Ui.choose(this, Lang.T("Boutons + −", "+ − buttons"), items, i -> { st.zoomPos = i; st.zoomLeft = (i & 3) == 1 || (i & 3) == 3; st.save(); placeZoom(); });
     }
 
     void placeBar() {
@@ -707,7 +713,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
 
     void chooseBarPlace() {
         if (blocked()) return;
-        Ui.choose(this, "Barre de réglage", new String[] { "Haut de l'écran", "Bas de l'écran", "Squelch…" }, i -> {
+        Ui.choose(this, Lang.T("Barre de réglage", "Tuning bar"), new String[] { Lang.T("Haut de l'écran", "Top of the screen"), Lang.T("Bas de l'écran", "Bottom of the screen"), "Squelch…" }, i -> {
             if (i == 2) { squelchDialog(); return; }
             st.barBottom = i == 1; st.save(); placeBar();
         });
@@ -715,10 +721,10 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
 
     /** Squelch de ColibrinanoLink (comme le squelch FM de PhoneSDRLink, ouvert depuis la réglette). */
     void squelchDialog() {
-        if (!net.isConnected()) { Ui.toast(this, "Pas de liaison avec ColibrinanoLink"); return; }
+        if (!net.isConnected()) { Ui.toast(this, Lang.T("Pas de liaison avec ColibrinanoLink", "No link with ColibrinanoLink")); return; }
         LinearLayout col = Ui.column(this); final List<Runnable> upd = new ArrayList<>();
-        slider(col, upd, "Squelch", -141, -20, 1, () -> { double v = net.get("sq", -200); return v < -140 ? -141 : v; }, v -> net.set("sq", v <= -140.5 ? -200 : v), v -> v <= -140.5 ? "coupé" : dec(v, 0) + " dB");
-        col.addView(Ui.small(this, "Tout à gauche = squelch coupé. Le réglage est celui de ColibrinanoLink sur le PC."));
+        slider(col, upd, "Squelch", -141, -20, 1, () -> { double v = net.get("sq", -200); return v < -140 ? -141 : v; }, v -> net.set("sq", v <= -140.5 ? -200 : v), v -> v <= -140.5 ? Lang.T("coupé", "off") : dec(v, 0) + " dB");
+        col.addView(Ui.small(this, Lang.T("Tout à gauche = squelch coupé. Le réglage est celui de ColibrinanoLink sur le PC.", "Fully left = squelch off. This is the ColibrinanoLink setting on the PC.")));
         final Dialog d = Ui.window(this, "Squelch", Ui.scroll(this, col), false);
         for (Runnable r : upd) r.run();
         final Runnable prev = setRefresh; setRefresh = () -> { for (Runnable r : upd) r.run(); };
@@ -728,6 +734,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
 
     // ---------- égaliseur (appui long sur le pas), celui de ColibrinanoLink : préréglages de PhoneSDRLink ----------
     static final String[] EQ_PRESET_NAMES = { "Plat", "Voix claire", "Moins de graves", "Plus chaud", "Moins d'aigus", "Radio (médium)" };
+    static final String[] EQ_PRESET_EN = { "Flat", "Clear voice", "Less bass", "Warmer", "Less treble", "Radio (midrange)" };
     static final double[][] EQ_PRESETS = {
         { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
         { -6, -5, -3, -1, 0, 1, 3, 4, 2, 0 },
@@ -737,22 +744,22 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         { -12, -9, -5, -1, 2, 4, 4, 2, -2, -8 } };
 
     void eqDialog() {
-        if (!net.isConnected()) { Ui.toast(this, "Pas de liaison avec ColibrinanoLink"); return; }
+        if (!net.isConnected()) { Ui.toast(this, Lang.T("Pas de liaison avec ColibrinanoLink", "No link with ColibrinanoLink")); return; }
         LinearLayout col = Ui.column(this); final List<Runnable> upd = new ArrayList<>();
         LinearLayout r = Ui.row(this); col.addView(r);
-        toggle(r, upd, "Égaliseur actif", "eq");
-        head(col, "Préréglages");
+        toggle(r, upd, Lang.T("Égaliseur actif", "Equalizer on"), "eq");
+        head(col, Lang.T("Préréglages", "Presets"));
         LinearLayout pr = null;
         for (int i = 0; i < EQ_PRESETS.length; i++) {
             if (i % 3 == 0) { pr = Ui.row(this); col.addView(pr); }
-            final int k = i; Button b = Ui.button(this, EQ_PRESET_NAMES[i], v -> { net.set("eq", 1); for (int j = 0; j < 10; j++) net.set("eq" + j, EQ_PRESETS[k][j]); });
+            final int k = i; Button b = Ui.button(this, Lang.T(EQ_PRESET_NAMES[i], EQ_PRESET_EN[i]), v -> { net.set("eq", 1); for (int j = 0; j < 10; j++) net.set("eq" + j, EQ_PRESETS[k][j]); });
             b.setTextSize(12); b.setPadding(0, 0, 0, 0); b.setAllCaps(false);
             pr.addView(b, Ui.lp(0, Ui.dp(this, 46), 1, this, 2));
         }
         for (int k = 0; k < 10; k++) slider(col, upd, EQ_NAMES[k], -20, 20, 1, g("eq" + k, 0), s("eq" + k), v -> (v > 0 ? "+" : "") + dec(v, 0) + " dB");
-        col.addView(Ui.small(this, "C'est l'égaliseur de ColibrinanoLink sur le PC (10 bandes) : le réglage s'entend aussi sur le PC."));
-        final Dialog d = Ui.window(this, "Égaliseur", Ui.scroll(this, col), true);
-        LinearLayout rc = Ui.row(this); rc.setGravity(Gravity.END); rc.addView(Ui.button(this, "Fermer", v -> d.dismiss())); col.addView(rc);
+        col.addView(Ui.small(this, Lang.T("C'est l'égaliseur de ColibrinanoLink sur le PC (10 bandes) : le réglage s'entend aussi sur le PC.", "This is the ColibrinanoLink equalizer on the PC (10 bands): the setting is heard on the PC too.")));
+        final Dialog d = Ui.window(this, Lang.T("Égaliseur", "Equalizer"), Ui.scroll(this, col), true);
+        LinearLayout rc = Ui.row(this); rc.setGravity(Gravity.END); rc.addView(Ui.button(this, Lang.T("Fermer", "Close"), v -> d.dismiss())); col.addView(rc);
         for (Runnable x : upd) x.run();
         final Runnable prev = setRefresh; setRefresh = () -> { for (Runnable x : upd) x.run(); };
         d.setOnDismissListener(x -> setRefresh = prev);
@@ -771,16 +778,16 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         if (blocked()) return;
         List<String> items = new ArrayList<>();
         final boolean armed = sleepAt != 0 || recStopAt != 0;
-        if (armed) items.add("Annuler la minuterie");
-        for (int m : new int[] { 15, 30, 45, 60 }) items.add(m + " minutes");
-        items.add("Autre durée (en minutes)…");
+        if (armed) items.add(Lang.T("Annuler la minuterie", "Cancel the timer"));
+        for (int m : new int[] { 15, 30, 45, 60 }) items.add(m + Lang.T(" minutes", " minutes"));
+        items.add(Lang.T("Autre durée (en minutes)…", "Other duration (minutes)…"));
         final int off = armed ? 1 : 0;
-        Ui.choose(this, net.recording() ? "Couper le son dans :" : "Couper le son et fermer l'application dans :", items.toArray(new String[0]), i -> {
+        Ui.choose(this, net.recording() ? Lang.T("Couper le son dans :", "Mute the sound in:") : Lang.T("Couper le son et fermer l'application dans :", "Mute the sound and close the app in:"), items.toArray(new String[0]), i -> {
             if (armed && i == 0) { sleepCancel(); return; }
             int k = i - off;
             if (k < 4) sleepAsk(new int[] { 15, 30, 45, 60 }[k]);
-            else Ui.input(this, "Durée en minutes", "min", "", t -> { int m = 0; try { m = Integer.parseInt(t.trim()); } catch (NumberFormatException e) { }
-                if (m < 1 || m > 1440) { Ui.toast(this, "Durée invalide (1 à 1440 minutes)."); return; } sleepAsk(m); });
+            else Ui.input(this, Lang.T("Durée en minutes", "Duration in minutes"), "min", "", t -> { int m = 0; try { m = Integer.parseInt(t.trim()); } catch (NumberFormatException e) { }
+                if (m < 1 || m > 1440) { Ui.toast(this, Lang.T("Durée invalide (1 à 1440 minutes).", "Invalid duration (1 to 1440 minutes).")); return; } sleepAsk(m); });
         });
     }
 
@@ -788,13 +795,13 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         if (!net.recording()) { sleepSet(m, 0); return; }
         final int[] rec = { m, m + 15, m + 30, m + 60 };
         String[] items = new String[5];
-        items[0] = "En même temps que le son (" + rec[0] + " min)";
-        for (int i = 1; i < 4; i++) items[i] = rec[i] + " min (après la coupure du son)";
-        items[4] = "Autre durée (en minutes)…";
-        Ui.choose(this, "Le REC en cours s'arrête et l'application se ferme dans :", items, i -> {
+        items[0] = Lang.F("En même temps que le son ({0} min)", "At the same time as the sound ({0} min)", rec[0]);
+        for (int i = 1; i < 4; i++) items[i] = Lang.F("{0} min (après la coupure du son)", "{0} min (after the sound is muted)", rec[i]);
+        items[4] = Lang.T("Autre durée (en minutes)…", "Other duration (minutes)…");
+        Ui.choose(this, Lang.T("Le REC en cours s'arrête et l'application se ferme dans :", "The running REC stops and the app closes in:"), items, i -> {
             if (i < 4) { sleepSet(m, rec[i]); return; }
-            Ui.input(this, "Arrêt du REC dans (minutes)", "min", "", t -> { int r = 0; try { r = Integer.parseInt(t.trim()); } catch (NumberFormatException e) { }
-                if (r < 1 || r > 1440) { Ui.toast(this, "Durée invalide (1 à 1440 minutes)."); return; } sleepSet(m, r); });
+            Ui.input(this, Lang.T("Arrêt du REC dans (minutes)", "REC stop in (minutes)"), "min", "", t -> { int r = 0; try { r = Integer.parseInt(t.trim()); } catch (NumberFormatException e) { }
+                if (r < 1 || r > 1440) { Ui.toast(this, Lang.T("Durée invalide (1 à 1440 minutes).", "Invalid duration (1 to 1440 minutes).")); return; } sleepSet(m, r); });
         });
     }
 
@@ -802,8 +809,8 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         sleepCancel();
         long now = System.currentTimeMillis();
         sleepAt = now + m * 60000L; ui.postDelayed(sleepRun, m * 60000L); ui.postDelayed(sleepTick, 1000);
-        String s = "Le son sera coupé et l'application fermée dans " + m + " min";
-        if (recMin > 0) { recStopAt = now + recMin * 60000L; ui.postDelayed(recStopRun, recMin * 60000L); s = "Le son sera coupé dans " + m + " min ; le REC s'arrêtera et l'application se fermera dans " + recMin + " min"; }
+        String s = Lang.F("Le son sera coupé et l'application fermée dans {0} min", "The sound will be muted and the app closed in {0} min", m);
+        if (recMin > 0) { recStopAt = now + recMin * 60000L; ui.postDelayed(recStopRun, recMin * 60000L); s = Lang.F("Le son sera coupé dans {0} min ; le REC s'arrêtera et l'application se fermera dans {1} min", "The sound will be muted in {0} min; the REC will stop and the app will close in {1} min", m, recMin); }
         status(s); updateButtons();
     }
 
@@ -811,14 +818,14 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         boolean was = sleepAt != 0 || recStopAt != 0;
         ui.removeCallbacks(sleepRun); ui.removeCallbacks(recStopRun); ui.removeCallbacks(sleepTick);
         sleepAt = 0; recStopAt = 0; sleepFired = false;
-        if (was) status("Minuterie annulée");
+        if (was) status(Lang.T("Minuterie annulée", "Timer cancelled"));
         updateButtons();
     }
 
     void sleepFire() {   // le son est coupé ; l'application se ferme tout de suite, ou à la fin du REC
         sleepFired = true; sleepAt = 0; muted = true; applyVolume(); updateButtons();
         if (!net.recording()) { quit(); return; }
-        if (recStopAt > System.currentTimeMillis()) { status("Son coupé ; l'application se fermera à la fin du REC"); return; }
+        if (recStopAt > System.currentTimeMillis()) { status(Lang.T("Son coupé ; l'application se fermera à la fin du REC", "Sound muted; the app will close at the end of the REC")); return; }
         recStopTimer();
     }
 
@@ -860,7 +867,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
             startActivity(i); return;
         } catch (Exception e) { }
         try { Intent i = new Intent(Intent.ACTION_VIEW); i.setDataAndType(android.provider.MediaStore.Audio.Media.EXTERNAL_CONTENT_URI, "vnd.android.cursor.dir/audio"); startActivity(i); }
-        catch (Exception e) { Ui.message(this, "Enregistrements", "Les enregistrements sont dans Musique/PhoneColibrinanoLink."); }
+        catch (Exception e) { Ui.message(this, Lang.T("Enregistrements", "Recordings"), Lang.T("Les enregistrements sont dans Musique/PhoneColibrinanoLink.", "The recordings are in Music/PhoneColibrinanoLink.")); }
     }
 
     // ---------- traduction de la parole (appui long sur SET), comme PhoneSDRLink ----------
@@ -894,7 +901,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
     void trApply(boolean on) {
         if (!on) { if (tr != null) trStop(true); return; }
         String key = Translator.loadKey(this);
-        if (key.isEmpty()) { Ui.toast(this, "Collez d'abord la clé Google gratuite."); DlgTranslate.show(this); return; }
+        if (key.isEmpty()) { Ui.toast(this, Lang.T("Collez d'abord la clé Google gratuite.", "First paste the free Google key.")); DlgTranslate.show(this); return; }
         if (tr != null) trStop(false);
         trStart(key);
     }
@@ -920,7 +927,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         };
         DiagLog.add("Traduction : en marche (vers " + Translator.englishName(trTarget()) + ")");
         trBox.setVisibility(View.VISIBLE); trShowState();
-        status("Traduction en marche (vers : " + Lang.NAMES[Math.max(0, Translator.indexOf(trTarget()))] + ")");
+        status(Lang.T("Traduction en marche (vers : ", "Translation on (into: ") + Lang.NAMES[Math.max(0, Translator.indexOf(trTarget()))] + ")");
         updateButtons();
     }
 
@@ -929,7 +936,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         tr = null; net.tap = null; t.stop(); trSpeaking = false;
         if (trBox != null) trBox.setVisibility(View.GONE);
         applyVolume();
-        if (message) status("Traduction arrêtée");
+        if (message) status(Lang.T("Traduction arrêtée", "Translation stopped"));
         updateButtons();
     }
 
@@ -937,7 +944,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
 
     void trShowState() {
         if (trState == null) return;
-        String s = trProblem != null ? trProblem : trBusy ? "traduction…" : "à l'écoute…";
+        String s = trProblem != null ? trProblem : trBusy ? Lang.T("traduction…", "translating…") : Lang.T("à l'écoute…", "listening…");
         trState.setText("🌐 " + s); trState.setTextColor(trProblem != null || trQuota ? 0xFFFFB74D : 0xFFB0BEC5);
     }
 
@@ -987,34 +994,35 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
 
     // ---------- notch automatique et réducteur de bruit de ColibrinanoLink (SET ; déplacés de COLIBRI) ----------
     static final String[] NR_TYPES = { "Adaptatif 0 ms", "IA 20 ms", "Wiener 21 ms", "MMSE 21 ms" };
+    static String[] nrTypes() { return new String[] { Lang.T("Adaptatif 0 ms", "Adaptive 0 ms"), Lang.T("IA 20 ms", "AI 20 ms"), "Wiener 21 ms", "MMSE 21 ms" }; }
     static final String[] DNF_TYPES = { "Auto", "SDRLink", "NLMS", "Spectral 43 ms" };
 
     String serverFilterLabel(boolean dnf) {
-        if (!net.isConnected()) return (dnf ? "Notch automatique (ANotch)" : "Réducteur de bruit (NR)") + " : —";
-        if (dnf) return "Notch automatique (ANotch) : " + (net.on("anotch") ? DNF_TYPES[Math.max(0, Math.min(3, (int) net.get("dnfType", 0)))] + " " + (int) net.get("dnfLvl", 5) : "OFF");
+        if (!net.isConnected()) return (dnf ? Lang.T("Notch automatique (ANotch)", "Automatic notch (ANotch)") : Lang.T("Réducteur de bruit (NR)", "Noise reduction (NR)")) + " : —";
+        if (dnf) return Lang.T("Notch automatique (ANotch) : ", "Automatic notch (ANotch): ") + (net.on("anotch") ? DNF_TYPES[Math.max(0, Math.min(3, (int) net.get("dnfType", 0)))] + " " + (int) net.get("dnfLvl", 5) : "OFF");
         int t = (int) net.get("nrType", 0); int lv = t == 0 ? 1 + (int) Math.round(net.get("nrAmt", 0.5) * 9) : (int) net.get("nrLvl", 5);
-        return "Réducteur de bruit (NR) : " + (net.on("nr") ? NR_TYPES[Math.max(0, Math.min(3, t))] + " " + lv : "OFF");
+        return Lang.T("Réducteur de bruit (NR) : ", "Noise reduction (NR): ") + (net.on("nr") ? nrTypes()[Math.max(0, Math.min(3, t))] + " " + lv : "OFF");
     }
 
     void serverFilterDialog(final boolean dnf) {
-        if (!net.isConnected()) { Ui.toast(this, "Pas de liaison avec ColibrinanoLink"); return; }
+        if (!net.isConnected()) { Ui.toast(this, Lang.T("Pas de liaison avec ColibrinanoLink", "No link with ColibrinanoLink")); return; }
         LinearLayout col = Ui.column(this); final List<Runnable> upd = new ArrayList<>();
         LinearLayout r = Ui.row(this); col.addView(r);
-        toggle(r, upd, dnf ? "Notch automatique" : "Réducteur de bruit", dnf ? "anotch" : "nr");
+        toggle(r, upd, dnf ? Lang.T("Notch automatique", "Automatic notch") : Lang.T("Réducteur de bruit", "Noise reduction"), dnf ? "anotch" : "nr");
         if (dnf) {
             head(col, "Type");
             choices(col, upd, DNF_TYPES, new double[] { 0, 1, 2, 3 }, g("dnfType", 0), s("dnfType"));
-            slider(col, upd, "Niveau", 1, 10, 1, g("dnfLvl", 5), s("dnfLvl"), v -> dec(v, 0) + " / 10");
-            col.addView(Ui.small(this, "Repère les sifflements fixes (porteuses) et les atténue automatiquement. C'est le notch automatique de ColibrinanoLink sur le PC : le réglage s'entend aussi sur le PC."));
+            slider(col, upd, Lang.T("Niveau", "Level"), 1, 10, 1, g("dnfLvl", 5), s("dnfLvl"), v -> dec(v, 0) + " / 10");
+            col.addView(Ui.small(this, Lang.T("Repère les sifflements fixes (porteuses) et les atténue automatiquement. C'est le notch automatique de ColibrinanoLink sur le PC : le réglage s'entend aussi sur le PC.", "Finds steady whistles (carriers) and attenuates them automatically. This is the ColibrinanoLink automatic notch on the PC: the setting is heard on the PC too.")));
         } else {
-            head(col, "Type (délai ajouté)");
-            choices(col, upd, NR_TYPES, new double[] { 0, 1, 2, 3 }, g("nrType", 0), s("nrType"));
-            slider(col, upd, "Niveau", 1, 10, 1,
+            head(col, Lang.T("Type (délai ajouté)", "Type (added delay)"));
+            choices(col, upd, nrTypes(), new double[] { 0, 1, 2, 3 }, g("nrType", 0), s("nrType"));
+            slider(col, upd, Lang.T("Niveau", "Level"), 1, 10, 1,
                 () -> net.get("nrType", 0) == 0 ? 1 + Math.round(net.get("nrAmt", 0.5) * 9) : net.get("nrLvl", 5),
                 v -> { if (net.get("nrType", 0) == 0) net.set("nrAmt", (v - 1) / 9.0); else net.set("nrLvl", v); }, v -> dec(v, 0) + " / 10");
-            col.addView(Ui.small(this, "Atténue le souffle de fond. C'est le réducteur de bruit de ColibrinanoLink sur le PC : le réglage s'entend aussi sur le PC."));
+            col.addView(Ui.small(this, Lang.T("Atténue le souffle de fond. C'est le réducteur de bruit de ColibrinanoLink sur le PC : le réglage s'entend aussi sur le PC.", "Reduces the background hiss. This is the ColibrinanoLink noise reduction on the PC: the setting is heard on the PC too.")));
         }
-        final Dialog d = Ui.window(this, dnf ? "Notch automatique" : "Réducteur de bruit", Ui.scroll(this, col), false);
+        final Dialog d = Ui.window(this, dnf ? Lang.T("Notch automatique", "Automatic notch") : Lang.T("Réducteur de bruit", "Noise reduction"), Ui.scroll(this, col), false);
         for (Runnable x : upd) x.run();
         final Runnable prev = setRefresh; setRefresh = () -> { for (Runnable x : upd) x.run(); if (prev != null) prev.run(); };
         d.setOnDismissListener(x -> setRefresh = prev);
@@ -1031,7 +1039,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         i.addCategory(Intent.CATEGORY_OPENABLE);
         i.setType(create ? "text/plain" : "*/*");
         if (name != null) i.putExtra(Intent.EXTRA_TITLE, name);
-        try { startActivityForResult(i, 77); } catch (Exception e) { Ui.toast(this, "Aucune application pour choisir un fichier"); }
+        try { startActivityForResult(i, 77); } catch (Exception e) { Ui.toast(this, Lang.T("Aucune application pour choisir un fichier", "No app to choose a file")); }
     }
 
     @Override protected void onActivityResult(int req, int res, Intent data) {
@@ -1087,7 +1095,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
 
     // ---------- mises à jour (GitHub) ----------
     void checkUpdate(final boolean manual) {
-        if (manual) status("Recherche d'une mise à jour…");
+        if (manual) status(Lang.T("Recherche d'une mise à jour…", "Checking for an update…"));
         new Thread(() -> {
             String tag = null;
             try {
@@ -1099,10 +1107,10 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
             final String t = tag;
             ui.post(() -> {
                 if (isFinishing()) return;
-                if (t == null) { if (manual) status("Mise à jour : GitHub injoignable"); return; }
+                if (t == null) { if (manual) status(Lang.T("Mise à jour : GitHub injoignable", "Update: GitHub unreachable")); return; }
                 String last = t.startsWith("v") ? t.substring(1) : t;
-                if (verVal(last) <= verVal(version())) { if (manual) { status("PhoneColibrinanoLink est à jour (" + version() + ")"); Ui.toast(this, "À jour (version " + version() + ")"); } return; }
-                Ui.confirm(this, "Mise à jour", "La version " + last + " est disponible (installée : " + version() + "). Ouvrir la page de téléchargement ?", "Ouvrir", "Plus tard",
+                if (verVal(last) <= verVal(version())) { if (manual) { status(Lang.F("PhoneColibrinanoLink est à jour ({0})", "PhoneColibrinanoLink is up to date ({0})", version())); Ui.toast(this, Lang.F("À jour (version {0})", "Up to date (version {0})", version())); } return; }
+                Ui.confirm(this, Lang.T("Mise à jour", "Update"), Lang.F("La version {0} est disponible (installée : {1}). Ouvrir la page de téléchargement ?", "Version {0} is available (installed: {1}). Open the download page?", last, version()), Lang.T("Ouvrir", "Open"), Lang.T("Plus tard", "Later"),
                     () -> { try { startActivity(new Intent(Intent.ACTION_VIEW, android.net.Uri.parse("https://github.com/F5pbgLudovic/PhoneColibrinanoLink/releases/latest"))); } catch (Exception e) { } });
             });
         }).start();

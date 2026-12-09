@@ -895,3 +895,143 @@ Show	Mostra
 Translator	Traduttore
 Equalizer	Equalizzatore
 stop requested at {0}	arresto richiesto alle {0}
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneColibrinanoLink in the list and allow it, then come back here.	Per elencare le app recenti Android richiede il permesso «Accesso ai dati di utilizzo»: prema il pulsante, scelga PhoneColibrinanoLink, lo consenta e torni qui.
+Phone measurements (reception runs on the PC).	Misure del telefono (la ricezione gira sul PC).
+Wheel (JX-11 ring)	Rotella (anello JX-11)
+economy sound	audio economico
+very economical sound	audio molto economico
+frames/s	immagini/s
+Sound (link data rate)	Audio (velocità del collegamento)
+Normal	Normale
+Economy	Economico
+Very economical	Molto economico
+Normal ≈ 400 kbit/s (home Wi-Fi); Economy ≈ 100 kbit/s (Internet); Very economical ≈ 50 kbit/s, 5 kHz band (weak 4G).	Normale ≈ 400 kbit/s (Wi-Fi di casa); Economico ≈ 100 kbit/s (Internet); Molto economico ≈ 50 kbit/s, banda 5 kHz (4G debole).
+Spectrum and waterfall: frames per second	Spettro e cascata: immagini al secondo
+Fewer frames per second: less data, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected.	Meno immagini al secondo: meno dati, il telefono si scalda meno e la batteria dura di più. Audio e decodificatori non sono toccati.
+JX-11 ring: one swipe = one step of the tuning bar; ring volume + key = list of modes, volume − = list of bandwidths.	Anello JX-11: uno scorrimento = un passo della scala; tasto volume + dell'anello = elenco dei modi, volume − = elenco delle larghezze di banda.
+Adds a buffer to the sound received from the PC: more latency, in the hope of removing small dropouts (weak Wi-Fi, 4G).	Aggiunge un buffer all'audio ricevuto dal PC: più latenza, nella speranza di eliminare piccole interruzioni (Wi-Fi debole, 4G).
+Import: this file does not contain PhoneColibrinanoLink or PhoneSDRLink settings	Importa: questo file non contiene impostazioni di PhoneColibrinanoLink o PhoneSDRLink
+Full reset (all phone settings are lost)	Ripristino totale (tutte le impostazioni del telefono vanno perse)
+Full reset: all phone settings will be lost (the ColibrinanoLink connection is kept).	Ripristino totale: tutte le impostazioni del telefono andranno perse (la connessione a ColibrinanoLink viene mantenuta).
+The received speech (ColibrinanoLink audio) is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	Il parlato ricevuto (audio di ColibrinanoLink) viene trascritto e tradotto da Google Gemini, gratis con una chiave personale (quota giornaliera). L'audio ricevuto viene inviato a Google durante la traduzione. Una pressione lunga su SET avvia o ferma la traduzione. Buon risultato con un segnale forte e pulito; con un segnale debole il riconoscimento sbaglia.
+No application can open the folder: look in Pictures › PhoneColibrinanoLink	Nessuna applicazione può aprire la cartella: cerca in Pictures › PhoneColibrinanoLink
+◀ drag: − frequency | + frequency ▶	◀ trascina: − frequenza | + frequenza ▶
+ColibrinanoLink link	Collegamento ColibrinanoLink
+Listening to ColibrinanoLink	Ascolto di ColibrinanoLink in corso
+Translation key saved	Chiave di traduzione salvata
+🔒 Locked: press Lock to change settings	🔒 Bloccato: premere Blocco per modificare
+Band	Banda
+Timer	Timer
+🔒 Lock	🔒 Blocco
+🔓 Lock	🔓 Blocco
+TRANSMIT — tap = receive	TRASMISSIONE — tocco = ricezione
+PTT requested… (tap = cancel)	PTT richiesto… (tocco = annulla)
+PTT  (transmit)	PTT  (trasmissione)
+Filter width — 	Larghezza del filtro — 
+Tuning step	Passo di sintonia
+No link with ColibrinanoLink: the settings will appear once connected.	Nessun collegamento con ColibrinanoLink: le impostazioni appariranno una volta connessi.
+Connection to ColibrinanoLink… (	Connessione a ColibrinanoLink… (
+connected	connesso
+not connected	non connesso
+Filter width (long press on the mode: full list)	Larghezza del filtro (pressione lunga sul modo: elenco completo)
+Noise blankers and notch (NR and automatic notch: SET)	Soppressori di disturbi e notch (NR e notch automatico: SET)
+Fast	Veloce
+Medium	Medio
+Slow	Lento
+AGC threshold	Soglia AGC
+NB: the lower the value, the harder it cuts	NB: più basso è il valore, più forte taglia
+NB RF: threshold	NB RF: soglia
+NB IF: threshold	NB IF: soglia
+Manual notch (notches are placed in ColibrinanoLink, AF spectrum)	Notch manuale (i notch si posizionano in ColibrinanoLink, spettro BF)
+Notch width	Larghezza dei notch
+CW pitch	Tono CW
+All at 0 dB	Tutto a 0 dB
+Key attenuator / preamp	Attenuatore / preamplificatore della chiavetta
+Key IQ rate (restarts reception on the PC)	Frequenza IQ della chiavetta (riavvia la ricezione sul PC)
+Spectrum computed by the PC	Spettro calcolato dal PC
+Averaging	Media
+Link with the radio (HamRadioLink, on the PC)	Collegamento con il ricetrasmettitore (HamRadioLink, sul PC)
+HamRadioLink: connected	HamRadioLink: connesso
+, ColibrinanoLink controls the radio	, ColibrinanoLink controlla il ricetrasmettitore
+HamRadioLink: not connected (no transmit)	HamRadioLink: non connesso (trasmissione impossibile)
+Control	Controlla
+Mute on transmit	Muto in trasmissione
+Sync (like the right-click on Sync in ColibrinanoLink)	Sync (come il clic destro su Sync in ColibrinanoLink)
+Ignore transmit	Ignora la trasmissione
+Frequency only	Solo frequenza
+PTT: one tap on PTT = transmit, a second = receive. Safety: with no news from the phone for 1 s, the PC returns to receive.	PTT: un tocco su PTT = trasmissione, un secondo = ricezione. Sicurezza: senza notizie dal telefono per 1 s, il PC torna in ricezione.
+On the station PC: ColibrinanoLink > Options > Remote server / Client choice (IP address shown in the window, port, password).	Sul PC della stazione: ColibrinanoLink > Opzioni > Scelta server remoto / client (indirizzo IP mostrato nella finestra, porta, password).
+PC IP address (e.g. 192.168.1.20)	Indirizzo IP del PC (es. 192.168.1.20)
+Password	Password
+The link is always encrypted (AES-256). Over the Internet: port forwarding on the PC's router, long password.	Il collegamento è sempre cifrato (AES-256). Via Internet: inoltro della porta sul router del PC, password lunga.
+Sound data rate and frames per second: SET › Economy mode.	Velocità del suono e immagini al secondo: SET › Modalità risparmio.
+Connection to ColibrinanoLink	Connessione a ColibrinanoLink
+Help	Aiuto
+The receiver is ColibrinanoLink (1.42 or later) on the station PC.\n\n• On the PC: Options > Remote server / Client choice: enable the server, port (7830), password, audio output "to the radio" for the microphone. The window shows the PC IP address.\n• Here: COLIBRI › Connection to ColibrinanoLink: IP address, port, password, Connect.\n\n• Frequency: tap = keypad (kHz). Tuning bar: drag to tune. Spectrum: touch or drag = tune, pinch or + / − = zoom.\n• Mode: tap = mode, long press = bandwidth. Band, Step: lists.\n• COLIBRI: connection to ColibrinanoLink (sub-window) and ColibrinanoLink settings in 5 tabs (Filters, Levels, Equalizer, Key, Radio), applied live on the PC.\n• SET: as in PhoneSDRLink: decoders (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV auto, economy mode (sound data rate, frames/s), dark mode, screen, spectrum zoom, automatic notch and noise reduction (those of the PC), buffer, limiter, monitoring, Sony headset, JX-11 ring, translation, recent apps, colors, language, updates, resources, export / import, reset. Long press on SET: translation on / off.\n• Step: long press = equalizer (presets). Tuning bar: hold 2 s without moving = top or bottom of the screen, squelch.\n• PTT: one tap = transmit, a second = receive (through HamRadioLink, "Control" on). With no news from the phone for 1 s, the PC returns to receive.\n• REC: records the sound as WAV in Music/PhoneColibrinanoLink (long press: open the folder). Mute: mutes the sound; long press = timer (mute the sound and close the app, including a running REC). Lock: blocks the controls (long press: quit). Volume: phone keys.\n\nOver the Internet: the link is always encrypted (AES-256). Forward the port on the PC's router, enter the public address here (or a DynDNS name), a long password (12 characters or more), and in SET › Economy mode: "Economy" or "High economy" sound, 15 or 8 frames/s.	Il ricevitore è ColibrinanoLink (1.42 o successiva) sul PC della stazione.\n\n• Sul PC: Opzioni > Scelta server remoto / client: attivare il server, porta (7830), password, uscita audio «verso il ricetrasmettitore» per il microfono. La finestra mostra l'indirizzo IP del PC.\n• Qui: COLIBRI › Connessione a ColibrinanoLink: indirizzo IP, porta, password, Connetti.\n\n• Frequenza: tocco = tastiera (kHz). Barra di sintonia: trascinare per sintonizzare. Spettro: toccare o trascinare = sintonia, pizzicare o + / − = zoom.\n• Modo: tocco = modo, pressione lunga = larghezza. Banda, Passo: elenchi.\n• COLIBRI: connessione a ColibrinanoLink (sottofinestra) e impostazioni di ColibrinanoLink in 5 schede (Filtri, Livelli, Equalizzatore, Chiavetta, Ricetrasmettitore), applicate in diretta sul PC.\n• SET: come in PhoneSDRLink: decodificatori (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV automatico, modalità risparmio (velocità del suono, immagini/s), modalità scura, schermo, zoom dello spettro, notch automatico e riduttore di rumore (quelli del PC), buffer, limitatore, ascolto di controllo, cuffie Sony, anello JX-11, traduzione, app recenti, colori, lingua, aggiornamenti, risorse, esporta / importa, ripristino. Pressione lunga su SET: traduzione sì / no.\n• Passo: pressione lunga = equalizzatore (preimpostazioni). Barra di sintonia: tenere 2 s senza muovere = in alto o in basso sullo schermo, squelch.\n• PTT: un tocco = trasmissione, un secondo = ricezione (tramite HamRadioLink, «Controlla» attivo). Senza notizie dal telefono per 1 s, il PC torna in ricezione.\n• REC: registra il suono in WAV in Music/PhoneColibrinanoLink (pressione lunga: aprire la cartella). Muto: toglie il suono; pressione lunga = timer (togliere il suono e chiudere l'app, compresa una REC in corso). Blocco: blocca i comandi (pressione lunga: uscire). Volume: tasti del telefono.\n\nVia Internet: il collegamento è sempre cifrato (AES-256). Inoltrare la porta sul router del PC, inserire qui l'indirizzo pubblico (o un nome DynDNS), una password lunga (12 caratteri o più), e in SET › Modalità risparmio: suono «Economico» o «Molto economico», 15 o 8 immagini/s.
+No link with ColibrinanoLink	Nessun collegamento con ColibrinanoLink
+Saved: %s (%.0f s)%s	Salvato: %s (%.0f s)%s
+ in Music/PhoneColibrinanoLink	 in Music/PhoneColibrinanoLink
+Recording: 	Registrazione: 
+ (press REC to stop)	 (premere REC per fermare)
+REC failed: 	REC impossibile: 
+Close PhoneColibrinanoLink (link and sound stopped)?	Chiudere PhoneColibrinanoLink (collegamento e suono fermati)?
+ — vertical	 — verticale
+ (original position)	 (posizione originale)
+ — horizontal	 — orizzontale
++ − buttons	Pulsanti + −
+Fully left = squelch off. This is the ColibrinanoLink setting on the PC.	Tutto a sinistra = squelch disattivato. È l'impostazione di ColibrinanoLink sul PC.
+Presets	Preimpostazioni
+This is the ColibrinanoLink equalizer on the PC (10 bands): the setting is heard on the PC too.	È l'equalizzatore di ColibrinanoLink sul PC (10 bande): l'impostazione si sente anche sul PC.
+ minutes	 minuti
+Mute the sound in:	Togliere il suono tra:
+Mute the sound and close the app in:	Togliere il suono e chiudere l'app tra:
+{0} min (after the sound is muted)	{0} min (dopo lo spegnimento del suono)
+The running REC stops and the app closes in:	La REC in corso si ferma e l'app si chiude tra:
+REC stop in (minutes)	Fine della REC tra (minuti)
+The sound will be muted and the app closed in {0} min	Il suono sarà tolto e l'app chiusa tra {0} min
+The sound will be muted in {0} min; the REC will stop and the app will close in {1} min	Il suono sarà tolto tra {0} min; la REC si fermerà e l'app si chiuderà tra {1} min
+Sound muted; the app will close at the end of the REC	Suono tolto; l'app si chiuderà alla fine della REC
+Recordings	Registrazioni
+The recordings are in Music/PhoneColibrinanoLink.	Le registrazioni sono in Music/PhoneColibrinanoLink.
+First paste the free Google key.	Incollare prima la chiave Google gratuita.
+Translation on (into: 	Traduzione attiva (verso: 
+Translation stopped	Traduzione fermata
+Adaptive 0 ms	Adattivo 0 ms
+AI 20 ms	IA 20 ms
+Automatic notch (ANotch)	Notch automatico (ANotch)
+Noise reduction (NR)	Riduttore di rumore (NR)
+Automatic notch (ANotch): 	Notch automatico (ANotch): 
+Noise reduction (NR): 	Riduttore di rumore (NR): 
+Automatic notch	Notch automatico
+Noise reduction	Riduttore di rumore
+Level	Livello
+Finds steady whistles (carriers) and attenuates them automatically. This is the ColibrinanoLink automatic notch on the PC: the setting is heard on the PC too.	Individua i fischi fissi (portanti) e li attenua automaticamente. È il notch automatico di ColibrinanoLink sul PC: l'impostazione si sente anche sul PC.
+Type (added delay)	Tipo (ritardo aggiunto)
+Reduces the background hiss. This is the ColibrinanoLink noise reduction on the PC: the setting is heard on the PC too.	Attenua il soffio di fondo. È il riduttore di rumore di ColibrinanoLink sul PC: l'impostazione si sente anche sul PC.
+No app to choose a file	Nessuna app per scegliere un file
+Checking for an update…	Ricerca di un aggiornamento…
+Update: GitHub unreachable	Aggiornamento: GitHub non raggiungibile
+PhoneColibrinanoLink is up to date ({0})	PhoneColibrinanoLink è aggiornato ({0})
+Up to date (version {0})	Aggiornato (versione {0})
+Update	Aggiornamento
+Version {0} is available (installed: {1}). Open the download page?	La versione {0} è disponibile (installata: {1}). Aprire la pagina di download?
+No link with 	Nessun collegamento con 
+New connection attempt to 	Nuovo tentativo di connessione a 
+Connecting to 	Connessione a 
+this is not a ColibrinanoLink server	non è un server ColibrinanoLink
+ColibrinanoLink on the PC is too old: install version 1.42 or later	ColibrinanoLink del PC troppo vecchio: installare la versione 1.42 o successiva
+Connected to {0} (ColibrinanoLink {1}, encrypted)	Connesso a {0} (ColibrinanoLink {1}, cifrato)
+The radio did not switch to transmit: PTT released	Il ricetrasmettitore non è passato in trasmissione: PTT rilasciato
+REC stopped: 	REC fermata: 
+Waiting for the spectrum…	In attesa dello spettro…
+No link	Nessun collegamento
+Filters	Filtri
+Levels	Livelli
+Key	Chiavetta
+Radio	Radio
+Clear voice	Voce chiara
+Less bass	Meno bassi
+Warmer	Più caldo
+Less treble	Meno acuti
+Radio (midrange)	Radio (medi)
+Sony WH-1000 headset	Cuffie Sony WH-1000

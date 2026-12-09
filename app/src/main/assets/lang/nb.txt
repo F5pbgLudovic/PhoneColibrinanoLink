@@ -895,3 +895,143 @@ Show	Vis
 Translator	Oversetter
 Equalizer	Equalizer
 stop requested at {0}	stopp forespurt kl. {0}
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneColibrinanoLink in the list and allow it, then come back here.	For å vise nylige apper krever Android tillatelsen «Tilgang til bruksdata»: trykk på knappen, velg PhoneColibrinanoLink, tillat den og gå tilbake hit.
+Phone measurements (reception runs on the PC).	Telefonens målinger (mottaket kjører på PC-en).
+Wheel (JX-11 ring)	Hjul (JX-11-ring)
+economy sound	sparsom lyd
+very economical sound	svært sparsom lyd
+frames/s	bilder/s
+Sound (link data rate)	Lyd (forbindelsens datahastighet)
+Normal	Normal
+Economy	Sparsom
+Very economical	Svært sparsom
+Normal ≈ 400 kbit/s (home Wi-Fi); Economy ≈ 100 kbit/s (Internet); Very economical ≈ 50 kbit/s, 5 kHz band (weak 4G).	Normal ≈ 400 kbit/s (Wi-Fi hjemme); Sparsom ≈ 100 kbit/s (Internett); Svært sparsom ≈ 50 kbit/s, bånd 5 kHz (svak 4G).
+Spectrum and waterfall: frames per second	Spektrum og fossefall: bilder per sekund
+Fewer frames per second: less data, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected.	Færre bilder per sekund: mindre data, telefonen blir mindre varm og batteriet varer lenger. Lyd og dekodere påvirkes ikke.
+JX-11 ring: one swipe = one step of the tuning bar; ring volume + key = list of modes, volume − = list of bandwidths.	JX-11-ring: ett sveip = ett trinn på skalaen; ringens volum +-tast = liste over moduser, volum − = liste over båndbredder.
+Adds a buffer to the sound received from the PC: more latency, in the hope of removing small dropouts (weak Wi-Fi, 4G).	Legger til en buffer i lyden som mottas fra PC-en: mer forsinkelse, i håp om å fjerne små utfall (svak Wi-Fi, 4G).
+Import: this file does not contain PhoneColibrinanoLink or PhoneSDRLink settings	Import: denne filen inneholder ingen innstillinger fra PhoneColibrinanoLink eller PhoneSDRLink
+Full reset (all phone settings are lost)	Full tilbakestilling (alle innstillingene på telefonen går tapt)
+Full reset: all phone settings will be lost (the ColibrinanoLink connection is kept).	Full tilbakestilling: alle innstillingene på telefonen går tapt (forbindelsen til ColibrinanoLink beholdes).
+The received speech (ColibrinanoLink audio) is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	Den mottatte talen (lyd fra ColibrinanoLink) transkriberes og oversettes av Google Gemini, gratis med en personlig nøkkel (daglig kvote). Den mottatte lyden sendes til Google under oversettelsen. Et langt trykk på SET starter eller stopper oversettelsen. Godt resultat med et sterkt og rent signal; med et svakt signal tar gjenkjenningen feil.
+No application can open the folder: look in Pictures › PhoneColibrinanoLink	Ingen app kan åpne mappen: se i Pictures › PhoneColibrinanoLink
+◀ drag: − frequency | + frequency ▶	◀ dra: − frekvens | + frekvens ▶
+ColibrinanoLink link	ColibrinanoLink-forbindelse
+Listening to ColibrinanoLink	Lytter til ColibrinanoLink
+Translation key saved	Oversettelsesnøkkel lagret
+🔒 Locked: press Lock to change settings	🔒 Låst: trykk på Lås for å endre
+Band	Bånd
+Timer	Tidtaker
+🔒 Lock	🔒 Lås
+🔓 Lock	🔓 Lås
+TRANSMIT — tap = receive	SENDING — trykk = mottak
+PTT requested… (tap = cancel)	PTT forespurt… (trykk = avbryt)
+PTT  (transmit)	PTT  (sending)
+Filter width — 	Filterbredde — 
+Tuning step	Avstemmingstrinn
+No link with ColibrinanoLink: the settings will appear once connected.	Ingen forbindelse til ColibrinanoLink: innstillingene vises når forbindelsen er oppe.
+Connection to ColibrinanoLink… (	Kobler til ColibrinanoLink… (
+connected	tilkoblet
+not connected	ikke tilkoblet
+Filter width (long press on the mode: full list)	Filterbredde (langt trykk på modus: hele listen)
+Noise blankers and notch (NR and automatic notch: SET)	Støydempere og notch (NR og automatisk notch: SET)
+Fast	Rask
+Medium	Middels
+Slow	Langsom
+AGC threshold	AGC-terskel
+NB: the lower the value, the harder it cuts	NB: jo lavere verdi, jo hardere demping
+NB RF: threshold	NB RF: terskel
+NB IF: threshold	NB IF: terskel
+Manual notch (notches are placed in ColibrinanoLink, AF spectrum)	Manuell notch (notch plasseres i ColibrinanoLink, LF-spektrum)
+Notch width	Notchbredde
+CW pitch	CW-tone
+All at 0 dB	Alt på 0 dB
+Key attenuator / preamp	Demper / forforsterker i donglen
+Key IQ rate (restarts reception on the PC)	IQ-rate for donglen (starter mottaket på nytt på PC-en)
+Spectrum computed by the PC	Spektrum beregnet av PC-en
+Averaging	Gjennomsnitt
+Link with the radio (HamRadioLink, on the PC)	Forbindelse til radioen (HamRadioLink, på PC-en)
+HamRadioLink: connected	HamRadioLink: tilkoblet
+, ColibrinanoLink controls the radio	, ColibrinanoLink styrer radioen
+HamRadioLink: not connected (no transmit)	HamRadioLink: ikke tilkoblet (ingen sending)
+Control	Styr
+Mute on transmit	Lyd av ved sending
+Sync (like the right-click on Sync in ColibrinanoLink)	Sync (som høyreklikk på Sync i ColibrinanoLink)
+Ignore transmit	Ignorer sending
+Frequency only	Bare frekvens
+PTT: one tap on PTT = transmit, a second = receive. Safety: with no news from the phone for 1 s, the PC returns to receive.	PTT: ett trykk på PTT = sending, et andre = mottak. Sikkerhet: uten nytt fra telefonen i 1 s går PC-en tilbake til mottak.
+On the station PC: ColibrinanoLink > Options > Remote server / Client choice (IP address shown in the window, port, password).	På stasjons-PC-en: ColibrinanoLink > Alternativer > Valg fjernserver / klient (IP-adresse vist i vinduet, port, passord).
+PC IP address (e.g. 192.168.1.20)	PC-ens IP-adresse (f.eks. 192.168.1.20)
+Password	Passord
+The link is always encrypted (AES-256). Over the Internet: port forwarding on the PC's router, long password.	Forbindelsen er alltid kryptert (AES-256). Via Internett: portvideresending i PC-ens ruter, langt passord.
+Sound data rate and frames per second: SET › Economy mode.	Lydens datahastighet og bilder per sekund: SET › Sparemodus.
+Connection to ColibrinanoLink	Tilkobling til ColibrinanoLink
+Help	Hjelp
+The receiver is ColibrinanoLink (1.42 or later) on the station PC.\n\n• On the PC: Options > Remote server / Client choice: enable the server, port (7830), password, audio output "to the radio" for the microphone. The window shows the PC IP address.\n• Here: COLIBRI › Connection to ColibrinanoLink: IP address, port, password, Connect.\n\n• Frequency: tap = keypad (kHz). Tuning bar: drag to tune. Spectrum: touch or drag = tune, pinch or + / − = zoom.\n• Mode: tap = mode, long press = bandwidth. Band, Step: lists.\n• COLIBRI: connection to ColibrinanoLink (sub-window) and ColibrinanoLink settings in 5 tabs (Filters, Levels, Equalizer, Key, Radio), applied live on the PC.\n• SET: as in PhoneSDRLink: decoders (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV auto, economy mode (sound data rate, frames/s), dark mode, screen, spectrum zoom, automatic notch and noise reduction (those of the PC), buffer, limiter, monitoring, Sony headset, JX-11 ring, translation, recent apps, colors, language, updates, resources, export / import, reset. Long press on SET: translation on / off.\n• Step: long press = equalizer (presets). Tuning bar: hold 2 s without moving = top or bottom of the screen, squelch.\n• PTT: one tap = transmit, a second = receive (through HamRadioLink, "Control" on). With no news from the phone for 1 s, the PC returns to receive.\n• REC: records the sound as WAV in Music/PhoneColibrinanoLink (long press: open the folder). Mute: mutes the sound; long press = timer (mute the sound and close the app, including a running REC). Lock: blocks the controls (long press: quit). Volume: phone keys.\n\nOver the Internet: the link is always encrypted (AES-256). Forward the port on the PC's router, enter the public address here (or a DynDNS name), a long password (12 characters or more), and in SET › Economy mode: "Economy" or "High economy" sound, 15 or 8 frames/s.	Mottakeren er ColibrinanoLink (1.42 eller nyere) på stasjons-PC-en.\n\n• På PC-en: Alternativer > Valg fjernserver / klient: aktiver serveren, port (7830), passord, lydutgang «til radioen» for mikrofonen. Vinduet viser PC-ens IP-adresse.\n• Her: COLIBRI › Tilkobling til ColibrinanoLink: IP-adresse, port, passord, Koble til.\n\n• Frekvens: trykk = tastatur (kHz). Avstemmingslinje: dra for å stemme av. Spektrum: trykk eller dra = avstemming, knip eller + / − = zoom.\n• Modus: trykk = modus, langt trykk = bredde. Bånd, Trinn: lister.\n• COLIBRI: tilkobling til ColibrinanoLink (undervindu) og innstillinger for ColibrinanoLink i 5 faner (Filtre, Nivåer, Equalizer, Dongle, Radio), brukt direkte på PC-en.\n• SET: som i PhoneSDRLink: dekodere (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), automatisk FreeDV, sparemodus (lydens datahastighet, bilder/s), mørk modus, skjerm, spektrumzoom, automatisk notch og støyreduksjon (PC-ens), buffer, begrenser, medhør, Sony-hodetelefoner, JX-11-ring, oversettelse, nylige apper, farger, språk, oppdateringer, ressurser, eksport / import, tilbakestilling. Langt trykk på SET: oversettelse på / av.\n• Trinn: langt trykk = equalizer (forhåndsinnstillinger). Avstemmingslinje: hold 2 s uten å bevege = øverst eller nederst på skjermen, squelch.\n• PTT: ett trykk = sending, et andre = mottak (via HamRadioLink, «Styr» på). Uten nytt fra telefonen i 1 s går PC-en tilbake til mottak.\n• REC: tar opp lyden som WAV i Music/PhoneColibrinanoLink (langt trykk: åpne mappen). Lyd av: slår av lyden; langt trykk = tidtaker (slå av lyden og lukk appen, også et pågående REC). Lås: låser betjeningen (langt trykk: avslutt). Volum: telefonens knapper.\n\nVia Internett: forbindelsen er alltid kryptert (AES-256). Videresend porten i PC-ens ruter, skriv inn den offentlige adressen her (eller et DynDNS-navn), et langt passord (12 tegn eller flere), og i SET › Sparemodus: lyd «Sparsom» eller «Svært sparsom», 15 eller 8 bilder/s.
+No link with ColibrinanoLink	Ingen forbindelse til ColibrinanoLink
+Saved: %s (%.0f s)%s	Lagret: %s (%.0f s)%s
+ in Music/PhoneColibrinanoLink	 i Music/PhoneColibrinanoLink
+Recording: 	Opptak: 
+ (press REC to stop)	 (trykk på REC for å stoppe)
+REC failed: 	REC umulig: 
+Close PhoneColibrinanoLink (link and sound stopped)?	Lukke PhoneColibrinanoLink (forbindelse og lyd stoppes)?
+ — vertical	 — loddrett
+ (original position)	 (opprinnelig posisjon)
+ — horizontal	 — vannrett
++ − buttons	Knapper + −
+Fully left = squelch off. This is the ColibrinanoLink setting on the PC.	Helt til venstre = squelch av. Det er innstillingen i ColibrinanoLink på PC-en.
+Presets	Forhåndsinnstillinger
+This is the ColibrinanoLink equalizer on the PC (10 bands): the setting is heard on the PC too.	Det er equalizeren i ColibrinanoLink på PC-en (10 bånd): innstillingen høres også på PC-en.
+ minutes	 minutter
+Mute the sound in:	Slå av lyden om:
+Mute the sound and close the app in:	Slå av lyden og lukk appen om:
+{0} min (after the sound is muted)	{0} min (etter at lyden er slått av)
+The running REC stops and the app closes in:	Pågående REC stopper og appen lukkes om:
+REC stop in (minutes)	Slutt på REC om (minutter)
+The sound will be muted and the app closed in {0} min	Lyden slås av og appen lukkes om {0} min
+The sound will be muted in {0} min; the REC will stop and the app will close in {1} min	Lyden slås av om {0} min; REC stopper og appen lukkes om {1} min
+Sound muted; the app will close at the end of the REC	Lyd av; appen lukkes når REC er ferdig
+Recordings	Opptak
+The recordings are in Music/PhoneColibrinanoLink.	Opptakene ligger i Music/PhoneColibrinanoLink.
+First paste the free Google key.	Lim først inn den gratis Google-nøkkelen.
+Translation on (into: 	Oversettelse på (til: 
+Translation stopped	Oversettelse stoppet
+Adaptive 0 ms	Adaptiv 0 ms
+AI 20 ms	KI 20 ms
+Automatic notch (ANotch)	Automatisk notch (ANotch)
+Noise reduction (NR)	Støyreduksjon (NR)
+Automatic notch (ANotch): 	Automatisk notch (ANotch): 
+Noise reduction (NR): 	Støyreduksjon (NR): 
+Automatic notch	Automatisk notch
+Noise reduction	Støyreduksjon
+Level	Nivå
+Finds steady whistles (carriers) and attenuates them automatically. This is the ColibrinanoLink automatic notch on the PC: the setting is heard on the PC too.	Finner faste plystretoner (bærebølger) og demper dem automatisk. Det er den automatiske notchen i ColibrinanoLink på PC-en: innstillingen høres også på PC-en.
+Type (added delay)	Type (lagt til forsinkelse)
+Reduces the background hiss. This is the ColibrinanoLink noise reduction on the PC: the setting is heard on the PC too.	Demper bakgrunnssusen. Det er støyreduksjonen i ColibrinanoLink på PC-en: innstillingen høres også på PC-en.
+No app to choose a file	Ingen app for å velge en fil
+Checking for an update…	Ser etter oppdatering…
+Update: GitHub unreachable	Oppdatering: GitHub kan ikke nås
+PhoneColibrinanoLink is up to date ({0})	PhoneColibrinanoLink er oppdatert ({0})
+Up to date (version {0})	Oppdatert (versjon {0})
+Update	Oppdatering
+Version {0} is available (installed: {1}). Open the download page?	Versjon {0} er tilgjengelig (installert: {1}). Åpne nedlastingssiden?
+No link with 	Ingen forbindelse til 
+New connection attempt to 	Nytt tilkoblingsforsøk til 
+Connecting to 	Kobler til 
+this is not a ColibrinanoLink server	er ikke en ColibrinanoLink-server
+ColibrinanoLink on the PC is too old: install version 1.42 or later	ColibrinanoLink på PC-en er for gammel: installer versjon 1.42 eller nyere
+Connected to {0} (ColibrinanoLink {1}, encrypted)	Tilkoblet {0} (ColibrinanoLink {1}, kryptert)
+The radio did not switch to transmit: PTT released	Radioen gikk ikke over på sending: PTT sluppet
+REC stopped: 	REC stoppet: 
+Waiting for the spectrum…	Venter på spektrum…
+No link	Ingen forbindelse
+Filters	Filtre
+Levels	Nivåer
+Key	Dongle
+Radio	Radio
+Clear voice	Klar stemme
+Less bass	Mindre bass
+Warmer	Varmere
+Less treble	Mindre diskant
+Radio (midrange)	Radio (mellomtone)
+Sony WH-1000 headset	Sony WH-1000-hodetelefoner

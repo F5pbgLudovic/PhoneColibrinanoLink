@@ -895,3 +895,143 @@ Show	Arată
 Translator	Traducător
 Equalizer	Egalizor
 stop requested at {0}	oprire solicitată la {0}
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneColibrinanoLink in the list and allow it, then come back here.	Pentru lista aplicațiilor recente, Android cere permisiunea „Acces la datele de utilizare”: apăsați butonul, alegeți PhoneColibrinanoLink, permiteți-l și reveniți aici.
+Phone measurements (reception runs on the PC).	Măsurători ale telefonului (recepția rulează pe PC).
+Wheel (JX-11 ring)	Rotiță (inel JX-11)
+economy sound	sunet economic
+very economical sound	sunet foarte economic
+frames/s	cadre/s
+Sound (link data rate)	Sunet (debitul legăturii)
+Normal	Normal
+Economy	Economic
+Very economical	Foarte economic
+Normal ≈ 400 kbit/s (home Wi-Fi); Economy ≈ 100 kbit/s (Internet); Very economical ≈ 50 kbit/s, 5 kHz band (weak 4G).	Normal ≈ 400 kbit/s (Wi-Fi de acasă); Economic ≈ 100 kbit/s (Internet); Foarte economic ≈ 50 kbit/s, bandă de 5 kHz (4G slab).
+Spectrum and waterfall: frames per second	Spectru și cascadă: cadre pe secundă
+Fewer frames per second: less data, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected.	Mai puține cadre pe secundă: mai puține date, telefonul se încălzește mai puțin, iar bateria durează mai mult. Sunetul și decodoarele nu sunt afectate.
+JX-11 ring: one swipe = one step of the tuning bar; ring volume + key = list of modes, volume − = list of bandwidths.	Inel JX-11: o glisare = un pas al riglei; tasta volum + a inelului = lista modurilor, volum − = lista lățimilor de bandă.
+Adds a buffer to the sound received from the PC: more latency, in the hope of removing small dropouts (weak Wi-Fi, 4G).	Adaugă un buffer la sunetul primit de la PC: latență mai mare, în speranța eliminării micilor întreruperi (Wi-Fi slab, 4G).
+Import: this file does not contain PhoneColibrinanoLink or PhoneSDRLink settings	Import: acest fișier nu conține setări PhoneColibrinanoLink sau PhoneSDRLink
+Full reset (all phone settings are lost)	Resetare totală (toate setările telefonului se pierd)
+Full reset: all phone settings will be lost (the ColibrinanoLink connection is kept).	Resetare totală: toate setările telefonului se vor pierde (conexiunea la ColibrinanoLink este păstrată).
+The received speech (ColibrinanoLink audio) is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	Vorbirea recepționată (sunetul din ColibrinanoLink) este transcrisă și tradusă de Google Gemini, gratuit cu o cheie personală (cotă zilnică). Sunetul recepționat este trimis la Google în timpul traducerii. O apăsare lungă pe SET pornește sau oprește traducerea. Rezultat bun cu un semnal puternic și curat; cu un semnal slab, recunoașterea greșește.
+No application can open the folder: look in Pictures › PhoneColibrinanoLink	Nicio aplicație nu poate deschide dosarul: căutați în Pictures › PhoneColibrinanoLink
+◀ drag: − frequency | + frequency ▶	◀ glisați: − frecvență | + frecvență ▶
+ColibrinanoLink link	Legătură ColibrinanoLink
+Listening to ColibrinanoLink	Ascultare ColibrinanoLink
+Translation key saved	Cheie de traducere salvată
+🔒 Locked: press Lock to change settings	🔒 Blocat: apăsați Blocare pentru a modifica
+Band	Bandă
+Timer	Temporizator
+🔒 Lock	🔒 Blocare
+🔓 Lock	🔓 Blocare
+TRANSMIT — tap = receive	EMISIE — atingere = recepție
+PTT requested… (tap = cancel)	PTT cerut… (atingere = anulare)
+PTT  (transmit)	PTT  (emisie)
+Filter width — 	Lățime filtru — 
+Tuning step	Pas de acord
+No link with ColibrinanoLink: the settings will appear once connected.	Nicio legătură cu ColibrinanoLink: setările vor apărea după conectare.
+Connection to ColibrinanoLink… (	Conectare la ColibrinanoLink… (
+connected	conectat
+not connected	neconectat
+Filter width (long press on the mode: full list)	Lățime filtru (apăsare lungă pe mod: lista completă)
+Noise blankers and notch (NR and automatic notch: SET)	Supresoare de paraziți și notch (NR și notch automat: SET)
+Fast	Rapid
+Medium	Mediu
+Slow	Lent
+AGC threshold	Prag AGC
+NB: the lower the value, the harder it cuts	NB: cu cât valoarea e mai mică, cu atât taie mai tare
+NB RF: threshold	NB RF: prag
+NB IF: threshold	NB IF: prag
+Manual notch (notches are placed in ColibrinanoLink, AF spectrum)	Notch manual (notch-urile se plasează în ColibrinanoLink, spectru AF)
+Notch width	Lățimea notch-urilor
+CW pitch	Ton CW
+All at 0 dB	Totul la 0 dB
+Key attenuator / preamp	Atenuator / preamplificator al stickului
+Key IQ rate (restarts reception on the PC)	Rata IQ a stickului (repornește recepția pe PC)
+Spectrum computed by the PC	Spectru calculat de PC
+Averaging	Mediere
+Link with the radio (HamRadioLink, on the PC)	Legătură cu stația (HamRadioLink, pe PC)
+HamRadioLink: connected	HamRadioLink: conectat
+, ColibrinanoLink controls the radio	, ColibrinanoLink comandă stația
+HamRadioLink: not connected (no transmit)	HamRadioLink: neconectat (emisie imposibilă)
+Control	Comandă
+Mute on transmit	Mut la emisie
+Sync (like the right-click on Sync in ColibrinanoLink)	Sync (ca un clic dreapta pe Sync în ColibrinanoLink)
+Ignore transmit	Ignoră emisia
+Frequency only	Doar frecvența
+PTT: one tap on PTT = transmit, a second = receive. Safety: with no news from the phone for 1 s, the PC returns to receive.	PTT: o atingere pe PTT = emisie, a doua = recepție. Siguranță: fără vești de la telefon timp de 1 s, PC-ul revine la recepție.
+On the station PC: ColibrinanoLink > Options > Remote server / Client choice (IP address shown in the window, port, password).	Pe PC-ul stației: ColibrinanoLink > Opțiuni > Alegere server la distanță / client (adresa IP afișată în fereastră, port, parolă).
+PC IP address (e.g. 192.168.1.20)	Adresa IP a PC-ului (ex. 192.168.1.20)
+Password	Parolă
+The link is always encrypted (AES-256). Over the Internet: port forwarding on the PC's router, long password.	Legătura este mereu criptată (AES-256). Prin Internet: redirecționarea portului pe routerul PC-ului, parolă lungă.
+Sound data rate and frames per second: SET › Economy mode.	Debitul sunetului și imagini pe secundă: SET › Mod economic.
+Connection to ColibrinanoLink	Conectare la ColibrinanoLink
+Help	Ajutor
+The receiver is ColibrinanoLink (1.42 or later) on the station PC.\n\n• On the PC: Options > Remote server / Client choice: enable the server, port (7830), password, audio output "to the radio" for the microphone. The window shows the PC IP address.\n• Here: COLIBRI › Connection to ColibrinanoLink: IP address, port, password, Connect.\n\n• Frequency: tap = keypad (kHz). Tuning bar: drag to tune. Spectrum: touch or drag = tune, pinch or + / − = zoom.\n• Mode: tap = mode, long press = bandwidth. Band, Step: lists.\n• COLIBRI: connection to ColibrinanoLink (sub-window) and ColibrinanoLink settings in 5 tabs (Filters, Levels, Equalizer, Key, Radio), applied live on the PC.\n• SET: as in PhoneSDRLink: decoders (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV auto, economy mode (sound data rate, frames/s), dark mode, screen, spectrum zoom, automatic notch and noise reduction (those of the PC), buffer, limiter, monitoring, Sony headset, JX-11 ring, translation, recent apps, colors, language, updates, resources, export / import, reset. Long press on SET: translation on / off.\n• Step: long press = equalizer (presets). Tuning bar: hold 2 s without moving = top or bottom of the screen, squelch.\n• PTT: one tap = transmit, a second = receive (through HamRadioLink, "Control" on). With no news from the phone for 1 s, the PC returns to receive.\n• REC: records the sound as WAV in Music/PhoneColibrinanoLink (long press: open the folder). Mute: mutes the sound; long press = timer (mute the sound and close the app, including a running REC). Lock: blocks the controls (long press: quit). Volume: phone keys.\n\nOver the Internet: the link is always encrypted (AES-256). Forward the port on the PC's router, enter the public address here (or a DynDNS name), a long password (12 characters or more), and in SET › Economy mode: "Economy" or "High economy" sound, 15 or 8 frames/s.	Receptorul este ColibrinanoLink (1.42 sau mai nou) pe PC-ul stației.\n\n• Pe PC: Opțiuni > Alegere server la distanță / client: activați serverul, port (7830), parolă, ieșire audio „spre stație” pentru microfon. Fereastra afișează adresa IP a PC-ului.\n• Aici: COLIBRI › Conectare la ColibrinanoLink: adresă IP, port, parolă, Conectare.\n\n• Frecvență: atingere = tastatură (kHz). Bară de acord: glisați pentru acord. Spectru: atingere sau glisare = acord, ciupire sau + / − = zoom.\n• Mod: atingere = mod, apăsare lungă = lățime. Bandă, Pas: liste.\n• COLIBRI: conectare la ColibrinanoLink (subfereastră) și setările ColibrinanoLink în 5 file (Filtre, Niveluri, Egalizor, Stick, Stație), aplicate direct pe PC.\n• SET: ca în PhoneSDRLink: decodoare (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV automat, mod economic (debitul sunetului, imagini/s), mod întunecat, ecran, zoom spectru, notch automat și reducere de zgomot (cele de pe PC), buffer, limitator, ascultare de control, căști Sony, inel JX-11, traducere, aplicații recente, culori, limbă, actualizări, resurse, export / import, resetare. Apăsare lungă pe SET: traducere pornită / oprită.\n• Pas: apăsare lungă = egalizor (presetări). Bară de acord: țineți 2 s fără mișcare = sus sau jos pe ecran, squelch.\n• PTT: o atingere = emisie, a doua = recepție (prin HamRadioLink, „Comandă” activ). Fără vești de la telefon timp de 1 s, PC-ul revine la recepție.\n• REC: înregistrează sunetul în WAV în Music/PhoneColibrinanoLink (apăsare lungă: deschide dosarul). Mut: oprește sunetul; apăsare lungă = temporizator (oprire sunet și închidere aplicație, inclusiv un REC în curs). Blocare: blochează comenzile (apăsare lungă: ieșire). Volum: tastele telefonului.\n\nPrin Internet: legătura este mereu criptată (AES-256). Redirecționați portul pe routerul PC-ului, introduceți aici adresa publică (sau un nume DynDNS), o parolă lungă (12 caractere sau mai mult), iar în SET › Mod economic: sunet „Economic” sau „Foarte economic”, 15 sau 8 imagini/s.
+No link with ColibrinanoLink	Nicio legătură cu ColibrinanoLink
+Saved: %s (%.0f s)%s	Salvat: %s (%.0f s)%s
+ in Music/PhoneColibrinanoLink	 în Music/PhoneColibrinanoLink
+Recording: 	Înregistrare: 
+ (press REC to stop)	 (apăsați REC pentru oprire)
+REC failed: 	REC imposibil: 
+Close PhoneColibrinanoLink (link and sound stopped)?	Închideți PhoneColibrinanoLink (legătura și sunetul oprite)?
+ — vertical	 — vertical
+ (original position)	 (poziția inițială)
+ — horizontal	 — orizontal
++ − buttons	Butoane + −
+Fully left = squelch off. This is the ColibrinanoLink setting on the PC.	Complet la stânga = squelch oprit. Este setarea ColibrinanoLink de pe PC.
+Presets	Presetări
+This is the ColibrinanoLink equalizer on the PC (10 bands): the setting is heard on the PC too.	Este egalizorul ColibrinanoLink de pe PC (10 benzi): setarea se aude și pe PC.
+ minutes	 minute
+Mute the sound in:	Oprește sunetul peste:
+Mute the sound and close the app in:	Oprește sunetul și închide aplicația peste:
+{0} min (after the sound is muted)	{0} min (după oprirea sunetului)
+The running REC stops and the app closes in:	REC-ul în curs se oprește și aplicația se închide peste:
+REC stop in (minutes)	Sfârșitul REC peste (minute)
+The sound will be muted and the app closed in {0} min	Sunetul va fi oprit și aplicația închisă peste {0} min
+The sound will be muted in {0} min; the REC will stop and the app will close in {1} min	Sunetul va fi oprit peste {0} min; REC-ul se va opri și aplicația se va închide peste {1} min
+Sound muted; the app will close at the end of the REC	Sunet oprit; aplicația se va închide la sfârșitul REC
+Recordings	Înregistrări
+The recordings are in Music/PhoneColibrinanoLink.	Înregistrările sunt în Music/PhoneColibrinanoLink.
+First paste the free Google key.	Lipiți mai întâi cheia Google gratuită.
+Translation on (into: 	Traducere pornită (spre: 
+Translation stopped	Traducere oprită
+Adaptive 0 ms	Adaptiv 0 ms
+AI 20 ms	IA 20 ms
+Automatic notch (ANotch)	Notch automat (ANotch)
+Noise reduction (NR)	Reducere de zgomot (NR)
+Automatic notch (ANotch): 	Notch automat (ANotch): 
+Noise reduction (NR): 	Reducere de zgomot (NR): 
+Automatic notch	Notch automat
+Noise reduction	Reducere de zgomot
+Level	Nivel
+Finds steady whistles (carriers) and attenuates them automatically. This is the ColibrinanoLink automatic notch on the PC: the setting is heard on the PC too.	Detectează fluierăturile fixe (purtătoare) și le atenuează automat. Este notch-ul automat al ColibrinanoLink de pe PC: setarea se aude și pe PC.
+Type (added delay)	Tip (întârziere adăugată)
+Reduces the background hiss. This is the ColibrinanoLink noise reduction on the PC: the setting is heard on the PC too.	Atenuează zgomotul de fond. Este reducerea de zgomot a ColibrinanoLink de pe PC: setarea se aude și pe PC.
+No app to choose a file	Nicio aplicație pentru alegerea unui fișier
+Checking for an update…	Căutare actualizare…
+Update: GitHub unreachable	Actualizare: GitHub inaccesibil
+PhoneColibrinanoLink is up to date ({0})	PhoneColibrinanoLink este la zi ({0})
+Up to date (version {0})	La zi (versiunea {0})
+Update	Actualizare
+Version {0} is available (installed: {1}). Open the download page?	Versiunea {0} este disponibilă (instalată: {1}). Deschideți pagina de descărcare?
+No link with 	Nicio legătură cu 
+New connection attempt to 	Nouă încercare de conectare la 
+Connecting to 	Conectare la 
+this is not a ColibrinanoLink server	nu este un server ColibrinanoLink
+ColibrinanoLink on the PC is too old: install version 1.42 or later	ColibrinanoLink de pe PC este prea vechi: instalați versiunea 1.42 sau mai nouă
+Connected to {0} (ColibrinanoLink {1}, encrypted)	Conectat la {0} (ColibrinanoLink {1}, criptat)
+The radio did not switch to transmit: PTT released	Stația nu a trecut pe emisie: PTT eliberat
+REC stopped: 	REC oprit: 
+Waiting for the spectrum…	Se așteaptă spectrul…
+No link	Nicio legătură
+Filters	Filtre
+Levels	Niveluri
+Key	Stick
+Radio	Stație
+Clear voice	Voce clară
+Less bass	Mai puține joase
+Warmer	Mai cald
+Less treble	Mai puține înalte
+Radio (midrange)	Radio (medii)
+Sony WH-1000 headset	Căști Sony WH-1000

@@ -466,7 +466,7 @@ Sort by:	Подреди по:
 🔒 Locked: press Lock to change	🔒 Заключено: натиснете Заключване за промяна
 Mute	Заглуши
 INIT: restarting the WebSDR	INIT: WebSDR се рестартира
-Lock	Заключване
+Lock	Заключи
 This page cannot be displayed in this app	Тази страница не може да се покаже в това приложение
 Keep the screen on	Без изключване на екрана
 Spectrum zoom (1 kHz per mm)	Увеличение на спектъра (1 kHz на mm)
@@ -895,3 +895,143 @@ Show	Покажи
 Translator	Преводач
 Equalizer	Еквалайзер
 stop requested at {0}	спиране заявено в {0}
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneColibrinanoLink in the list and allow it, then come back here.	За списъка със скорошни приложения Android изисква разрешение „Достъп до данни за използване“: натиснете бутона, изберете PhoneColibrinanoLink и го разрешете, после се върнете тук.
+Phone measurements (reception runs on the PC).	Измервания на телефона (приемането работи на компютъра).
+Wheel (JX-11 ring)	Колелце (пръстен JX-11)
+economy sound	икономичен звук
+very economical sound	много икономичен звук
+frames/s	кадъра/с
+Sound (link data rate)	Звук (скорост на връзката)
+Normal	Нормален
+Economy	Икономичен
+Very economical	Много икономичен
+Normal ≈ 400 kbit/s (home Wi-Fi); Economy ≈ 100 kbit/s (Internet); Very economical ≈ 50 kbit/s, 5 kHz band (weak 4G).	Нормален ≈ 400 kbit/s (домашен Wi-Fi); Икономичен ≈ 100 kbit/s (интернет); Много икономичен ≈ 50 kbit/s, лента 5 kHz (слаб 4G).
+Spectrum and waterfall: frames per second	Спектър и водопад: кадъра в секунда
+Fewer frames per second: less data, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected.	По-малко кадри в секунда: по-малко данни, телефонът се загрява по-малко и батерията издържа по-дълго. Звукът и декодерите не се засягат.
+JX-11 ring: one swipe = one step of the tuning bar; ring volume + key = list of modes, volume − = list of bandwidths.	Пръстен JX-11: едно плъзгане = една стъпка на скалата; бутон сила на звука + на пръстена = списък с режими, сила на звука − = списък с ширини на лентата.
+Adds a buffer to the sound received from the PC: more latency, in the hope of removing small dropouts (weak Wi-Fi, 4G).	Добавя буфер към звука, получен от компютъра: повече закъснение, с надеждата да се премахнат кратките прекъсвания (слаб Wi-Fi, 4G).
+Import: this file does not contain PhoneColibrinanoLink or PhoneSDRLink settings	Импортиране: този файл не съдържа настройки на PhoneColibrinanoLink или PhoneSDRLink
+Full reset (all phone settings are lost)	Пълно нулиране (всички настройки на телефона се губят)
+Full reset: all phone settings will be lost (the ColibrinanoLink connection is kept).	Пълно нулиране: всички настройки на телефона ще бъдат загубени (връзката с ColibrinanoLink се запазва).
+The received speech (ColibrinanoLink audio) is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	Приетата реч (звукът от ColibrinanoLink) се транскрибира и превежда от Google Gemini, безплатно с личен ключ (дневна квота). Приетият звук се изпраща на Google по време на превода. Дълго натискане на SET стартира или спира превода. Добър резултат при силен и чист сигнал; при слаб сигнал разпознаването греши.
+No application can open the folder: look in Pictures › PhoneColibrinanoLink	Никое приложение не може да отвори папката: потърсете в Pictures › PhoneColibrinanoLink
+◀ drag: − frequency | + frequency ▶	◀ плъзгане: − честота | + честота ▶
+ColibrinanoLink link	Връзка ColibrinanoLink
+Listening to ColibrinanoLink	Слушане на ColibrinanoLink
+Translation key saved	Ключът за превод е запазен
+🔒 Locked: press Lock to change settings	🔒 Заключено: натиснете Заключване, за да промените
+Band	Обхват
+Timer	Таймер
+🔒 Lock	🔒 Заключи
+🔓 Lock	🔓 Заключи
+TRANSMIT — tap = receive	ПРЕДАВАНЕ — докосване = приемане
+PTT requested… (tap = cancel)	Заявен PTT… (докосване = отказ)
+PTT  (transmit)	PTT  (предаване)
+Filter width — 	Ширина на филтъра — 
+Tuning step	Стъпка на настройка
+No link with ColibrinanoLink: the settings will appear once connected.	Няма връзка с ColibrinanoLink: настройките ще се появят след свързване.
+Connection to ColibrinanoLink… (	Свързване с ColibrinanoLink… (
+connected	свързан
+not connected	не е свързан
+Filter width (long press on the mode: full list)	Ширина на филтъра (продължително натискане на режима: пълен списък)
+Noise blankers and notch (NR and automatic notch: SET)	Подтискачи на смущения и notch (NR и автоматичен notch: SET)
+Fast	Бързо
+Medium	Средно
+Slow	Бавно
+AGC threshold	Праг на AGC
+NB: the lower the value, the harder it cuts	NB: колкото по-ниска стойност, толкова по-силно реже
+NB RF: threshold	NB RF: праг
+NB IF: threshold	NB IF: праг
+Manual notch (notches are placed in ColibrinanoLink, AF spectrum)	Ръчен notch (notch се поставят в ColibrinanoLink, НЧ спектър)
+Notch width	Ширина на notch
+CW pitch	CW тон
+All at 0 dB	Всичко на 0 dB
+Key attenuator / preamp	Атенюатор / предусилвател на донгъла
+Key IQ rate (restarts reception on the PC)	IQ скорост на донгъла (рестартира приемането на компютъра)
+Spectrum computed by the PC	Спектър, изчислен от компютъра
+Averaging	Усредняване
+Link with the radio (HamRadioLink, on the PC)	Връзка с радиостанцията (HamRadioLink, на компютъра)
+HamRadioLink: connected	HamRadioLink: свързан
+, ColibrinanoLink controls the radio	, ColibrinanoLink управлява радиостанцията
+HamRadioLink: not connected (no transmit)	HamRadioLink: не е свързан (без предаване)
+Control	Управление
+Mute on transmit	Заглушаване при предаване
+Sync (like the right-click on Sync in ColibrinanoLink)	Sync (като десен клик върху Sync в ColibrinanoLink)
+Ignore transmit	Пренебрегване на предаването
+Frequency only	Само честота
+PTT: one tap on PTT = transmit, a second = receive. Safety: with no news from the phone for 1 s, the PC returns to receive.	PTT: едно докосване на PTT = предаване, второ = приемане. Безопасност: без вест от телефона за 1 s компютърът се връща на приемане.
+On the station PC: ColibrinanoLink > Options > Remote server / Client choice (IP address shown in the window, port, password).	На компютъра на станцията: ColibrinanoLink > Опции > Избор отдалечен сървър / клиент (IP адрес, показан в прозореца, порт, парола).
+PC IP address (e.g. 192.168.1.20)	IP адрес на компютъра (напр. 192.168.1.20)
+Password	Парола
+The link is always encrypted (AES-256). Over the Internet: port forwarding on the PC's router, long password.	Връзката винаги е криптирана (AES-256). През интернет: пренасочване на порта в рутера на компютъра, дълга парола.
+Sound data rate and frames per second: SET › Economy mode.	Скорост на звука и кадри в секунда: SET › Икономичен режим.
+Connection to ColibrinanoLink	Свързване с ColibrinanoLink
+Help	Помощ
+The receiver is ColibrinanoLink (1.42 or later) on the station PC.\n\n• On the PC: Options > Remote server / Client choice: enable the server, port (7830), password, audio output "to the radio" for the microphone. The window shows the PC IP address.\n• Here: COLIBRI › Connection to ColibrinanoLink: IP address, port, password, Connect.\n\n• Frequency: tap = keypad (kHz). Tuning bar: drag to tune. Spectrum: touch or drag = tune, pinch or + / − = zoom.\n• Mode: tap = mode, long press = bandwidth. Band, Step: lists.\n• COLIBRI: connection to ColibrinanoLink (sub-window) and ColibrinanoLink settings in 5 tabs (Filters, Levels, Equalizer, Key, Radio), applied live on the PC.\n• SET: as in PhoneSDRLink: decoders (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV auto, economy mode (sound data rate, frames/s), dark mode, screen, spectrum zoom, automatic notch and noise reduction (those of the PC), buffer, limiter, monitoring, Sony headset, JX-11 ring, translation, recent apps, colors, language, updates, resources, export / import, reset. Long press on SET: translation on / off.\n• Step: long press = equalizer (presets). Tuning bar: hold 2 s without moving = top or bottom of the screen, squelch.\n• PTT: one tap = transmit, a second = receive (through HamRadioLink, "Control" on). With no news from the phone for 1 s, the PC returns to receive.\n• REC: records the sound as WAV in Music/PhoneColibrinanoLink (long press: open the folder). Mute: mutes the sound; long press = timer (mute the sound and close the app, including a running REC). Lock: blocks the controls (long press: quit). Volume: phone keys.\n\nOver the Internet: the link is always encrypted (AES-256). Forward the port on the PC's router, enter the public address here (or a DynDNS name), a long password (12 characters or more), and in SET › Economy mode: "Economy" or "High economy" sound, 15 or 8 frames/s.	Приемникът е ColibrinanoLink (1.42 или по-нова) на компютъра на станцията.\n\n• На компютъра: Опции > Избор отдалечен сървър / клиент: включете сървъра, порт (7830), парола, аудиоизход „към радиостанцията“ за микрофона. Прозорецът показва IP адреса на компютъра.\n• Тук: COLIBRI › Свързване с ColibrinanoLink: IP адрес, порт, парола, Свързване.\n\n• Честота: докосване = клавиатура (kHz). Лента за настройка: плъзнете, за да настроите. Спектър: докосване или плъзгане = настройка, щипване или + / − = мащаб.\n• Режим: докосване = режим, продължително натискане = ширина. Обхват, Стъпка: списъци.\n• COLIBRI: свързване с ColibrinanoLink (подпрозорец) и настройки на ColibrinanoLink в 5 раздела (Филтри, Нива, Еквалайзер, Донгъл, Радиостанция), прилагани на живо на компютъра.\n• SET: както в PhoneSDRLink: декодери (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), автоматичен FreeDV, икономичен режим (скорост на звука, кадри/s), тъмен режим, екран, мащаб на спектъра, автоматичен notch и шумоподтискане (тези на компютъра), буфер, ограничител, контролно слушане, слушалки Sony, пръстен JX-11, превод, скорошни приложения, цветове, език, актуализации, ресурси, експорт / импорт, нулиране. Продължително натискане на SET: превод вкл. / изкл.\n• Стъпка: продължително натискане = еквалайзер (предварителни настройки). Лента за настройка: задръжте 2 s без движение = горе или долу на екрана, squelch.\n• PTT: едно докосване = предаване, второ = приемане (чрез HamRadioLink, „Управление“ включено). Без вест от телефона за 1 s компютърът се връща на приемане.\n• REC: записва звука в WAV в Music/PhoneColibrinanoLink (продължително натискане: отваряне на папката). Заглуши: спира звука; продължително натискане = таймер (спиране на звука и затваряне на приложението, включително текущ REC). Заключване: заключва управлението (продължително натискане: изход). Сила на звука: бутоните на телефона.\n\nПрез интернет: връзката винаги е криптирана (AES-256). Пренасочете порта в рутера на компютъра, въведете тук публичния адрес (или DynDNS име), дълга парола (12 знака или повече), а в SET › Икономичен режим: звук „Икономичен“ или „Много икономичен“, 15 или 8 кадъра/s.
+No link with ColibrinanoLink	Няма връзка с ColibrinanoLink
+Saved: %s (%.0f s)%s	Запазено: %s (%.0f s)%s
+ in Music/PhoneColibrinanoLink	 в Music/PhoneColibrinanoLink
+Recording: 	Запис: 
+ (press REC to stop)	 (натиснете REC за спиране)
+REC failed: 	REC невъзможен: 
+Close PhoneColibrinanoLink (link and sound stopped)?	Затваряне на PhoneColibrinanoLink (връзката и звукът спират)?
+ — vertical	 — вертикално
+ (original position)	 (начална позиция)
+ — horizontal	 — хоризонтално
++ − buttons	Бутони + −
+Fully left = squelch off. This is the ColibrinanoLink setting on the PC.	Докрай вляво = squelch изключен. Това е настройката на ColibrinanoLink на компютъра.
+Presets	Предварителни настройки
+This is the ColibrinanoLink equalizer on the PC (10 bands): the setting is heard on the PC too.	Това е еквалайзерът на ColibrinanoLink на компютъра (10 ленти): настройката се чува и на компютъра.
+ minutes	 минути
+Mute the sound in:	Спиране на звука след:
+Mute the sound and close the app in:	Спиране на звука и затваряне на приложението след:
+{0} min (after the sound is muted)	{0} мин (след спиране на звука)
+The running REC stops and the app closes in:	Текущият REC спира и приложението се затваря след:
+REC stop in (minutes)	Край на REC след (минути)
+The sound will be muted and the app closed in {0} min	Звукът ще спре и приложението ще се затвори след {0} мин
+The sound will be muted in {0} min; the REC will stop and the app will close in {1} min	Звукът ще спре след {0} мин; REC ще спре и приложението ще се затвори след {1} мин
+Sound muted; the app will close at the end of the REC	Звукът е спрян; приложението ще се затвори в края на REC
+Recordings	Записи
+The recordings are in Music/PhoneColibrinanoLink.	Записите са в Music/PhoneColibrinanoLink.
+First paste the free Google key.	Първо поставете безплатния ключ на Google.
+Translation on (into: 	Преводът е включен (към: 
+Translation stopped	Преводът е спрян
+Adaptive 0 ms	Адаптивен 0 ms
+AI 20 ms	ИИ 20 ms
+Automatic notch (ANotch)	Автоматичен notch (ANotch)
+Noise reduction (NR)	Шумоподтискане (NR)
+Automatic notch (ANotch): 	Автоматичен notch (ANotch): 
+Noise reduction (NR): 	Шумоподтискане (NR): 
+Automatic notch	Автоматичен notch
+Noise reduction	Шумоподтискане
+Level	Ниво
+Finds steady whistles (carriers) and attenuates them automatically. This is the ColibrinanoLink automatic notch on the PC: the setting is heard on the PC too.	Открива постоянните свиркания (носещи) и ги отслабва автоматично. Това е автоматичният notch на ColibrinanoLink на компютъра: настройката се чува и на компютъра.
+Type (added delay)	Тип (добавено закъснение)
+Reduces the background hiss. This is the ColibrinanoLink noise reduction on the PC: the setting is heard on the PC too.	Отслабва фоновия шум. Това е шумоподтискането на ColibrinanoLink на компютъра: настройката се чува и на компютъра.
+No app to choose a file	Няма приложение за избор на файл
+Checking for an update…	Търсене на актуализация…
+Update: GitHub unreachable	Актуализация: GitHub е недостъпен
+PhoneColibrinanoLink is up to date ({0})	PhoneColibrinanoLink е актуален ({0})
+Up to date (version {0})	Актуален (версия {0})
+Update	Актуализация
+Version {0} is available (installed: {1}). Open the download page?	Налична е версия {0} (инсталирана: {1}). Отваряне на страницата за изтегляне?
+No link with 	Няма връзка с 
+New connection attempt to 	Нов опит за свързване с 
+Connecting to 	Свързване с 
+this is not a ColibrinanoLink server	не е сървър на ColibrinanoLink
+ColibrinanoLink on the PC is too old: install version 1.42 or later	ColibrinanoLink на компютъра е твърде стар: инсталирайте версия 1.42 или по-нова
+Connected to {0} (ColibrinanoLink {1}, encrypted)	Свързан с {0} (ColibrinanoLink {1}, криптирано)
+The radio did not switch to transmit: PTT released	Радиостанцията не премина на предаване: PTT освободен
+REC stopped: 	REC спрян: 
+Waiting for the spectrum…	Изчакване на спектъра…
+No link	Няма връзка
+Filters	Филтри
+Levels	Нива
+Key	Донгъл
+Radio	Радио
+Clear voice	Ясен глас
+Less bass	По-малко баси
+Warmer	По-топло
+Less treble	По-малко високи
+Radio (midrange)	Радио (средни)
+Sony WH-1000 headset	Слушалки Sony WH-1000

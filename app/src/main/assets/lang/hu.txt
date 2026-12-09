@@ -893,5 +893,145 @@ Stop requested: {0}	Leállítás kérve: {0}
 Hide	Elrejt
 Show	Mutat
 Translator	Fordító
-Equalizer	Hangszínszabályzó
+Equalizer	Hangszín
 stop requested at {0}	leállítás kérve ekkor: {0}
+To list the recent apps, Android requires the "Usage access" permission: press the button, pick PhoneColibrinanoLink in the list and allow it, then come back here.	A legutóbbi alkalmazások listájához az Android a „Használati adatok elérése” engedélyt kéri: nyomja meg a gombot, válassza a PhoneColibrinanoLinket, engedélyezze, majd térjen vissza.
+Phone measurements (reception runs on the PC).	A telefon mérései (a vétel a PC-n fut).
+Wheel (JX-11 ring)	Görgő (JX-11 gyűrű)
+economy sound	takarékos hang
+very economical sound	nagyon takarékos hang
+frames/s	kép/s
+Sound (link data rate)	Hang (a kapcsolat adatsebessége)
+Normal	Normál
+Economy	Takarékos
+Very economical	Nagyon takarékos
+Normal ≈ 400 kbit/s (home Wi-Fi); Economy ≈ 100 kbit/s (Internet); Very economical ≈ 50 kbit/s, 5 kHz band (weak 4G).	Normál ≈ 400 kbit/s (otthoni Wi-Fi); Takarékos ≈ 100 kbit/s (internet); Nagyon takarékos ≈ 50 kbit/s, 5 kHz-es sáv (gyenge 4G).
+Spectrum and waterfall: frames per second	Spektrum és vízesés: képkocka másodpercenként
+Fewer frames per second: less data, the phone runs cooler and the battery lasts longer. Sound and decoders are not affected.	Kevesebb képkocka másodpercenként: kevesebb adat, a telefon kevésbé melegszik, az akkumulátor tovább bírja. A hangot és a dekódereket nem érinti.
+JX-11 ring: one swipe = one step of the tuning bar; ring volume + key = list of modes, volume − = list of bandwidths.	JX-11 gyűrű: egy húzás = egy lépés a skálán; a gyűrű hangerő + gombja = üzemmódok listája, hangerő − = sávszélességek listája.
+Adds a buffer to the sound received from the PC: more latency, in the hope of removing small dropouts (weak Wi-Fi, 4G).	Puffert ad a PC-ről érkező hanghoz: nagyobb késleltetés, abban a reményben, hogy eltűnnek a rövid kimaradások (gyenge Wi-Fi, 4G).
+Import: this file does not contain PhoneColibrinanoLink or PhoneSDRLink settings	Importálás: ez a fájl nem tartalmaz PhoneColibrinanoLink vagy PhoneSDRLink beállításokat
+Full reset (all phone settings are lost)	Teljes visszaállítás (a telefon minden beállítása elvész)
+Full reset: all phone settings will be lost (the ColibrinanoLink connection is kept).	Teljes visszaállítás: a telefon minden beállítása elvész (a ColibrinanoLink-kapcsolat megmarad).
+The received speech (ColibrinanoLink audio) is transcribed and translated by Google Gemini, free with a personal key (daily quota). The received audio is sent to Google while translating. A long press on SET starts or stops the translation. Good results on a strong, clean signal; on a weak signal, recognition makes mistakes.	A vett beszédet (a ColibrinanoLink hangját) a Google Gemini átírja és lefordítja, ingyen, személyes kulccsal (napi keret). A vett hang a fordítás alatt a Google-hoz kerül. A SET gomb hosszú megnyomása elindítja vagy leállítja a fordítást. Erős, tiszta jelnél jó az eredmény; gyenge jelnél a felismerés téved.
+No application can open the folder: look in Pictures › PhoneColibrinanoLink	Egyetlen alkalmazás sem tudja megnyitni a mappát: nézze meg itt: Pictures › PhoneColibrinanoLink
+◀ drag: − frequency | + frequency ▶	◀ húzás: − frekvencia | + frekvencia ▶
+ColibrinanoLink link	ColibrinanoLink-kapcsolat
+Listening to ColibrinanoLink	ColibrinanoLink hallgatása
+Translation key saved	Fordítási kulcs mentve
+🔒 Locked: press Lock to change settings	🔒 Zárolva: a módosításhoz nyomja meg a Zár gombot
+Band	Sáv
+Timer	Időzítő
+🔒 Lock	🔒 Zár
+🔓 Lock	🔓 Zár
+TRANSMIT — tap = receive	ADÁS — koppintás = vétel
+PTT requested… (tap = cancel)	PTT kérve… (koppintás = mégse)
+PTT  (transmit)	PTT  (adás)
+Filter width — 	Szűrőszélesség — 
+Tuning step	Hangolási lépés
+No link with ColibrinanoLink: the settings will appear once connected.	Nincs kapcsolat a ColibrinanoLinkkel: a beállítások a csatlakozás után jelennek meg.
+Connection to ColibrinanoLink… (	Csatlakozás a ColibrinanoLinkhez… (
+connected	csatlakoztatva
+not connected	nincs csatlakoztatva
+Filter width (long press on the mode: full list)	Szűrőszélesség (hosszú nyomás az üzemmódon: teljes lista)
+Noise blankers and notch (NR and automatic notch: SET)	Zavarszűrők és notch (NR és automatikus notch: SET)
+Fast	Gyors
+Medium	Közepes
+Slow	Lassú
+AGC threshold	AGC-küszöb
+NB: the lower the value, the harder it cuts	NB: minél kisebb az érték, annál erősebben vág
+NB RF: threshold	NB RF: küszöb
+NB IF: threshold	NB IF: küszöb
+Manual notch (notches are placed in ColibrinanoLink, AF spectrum)	Kézi notch (a notch-ok a ColibrinanoLinkben helyezhetők el, hangfrekvenciás spektrum)
+Notch width	Notch-szélesség
+CW pitch	CW-hangmagasság
+All at 0 dB	Minden 0 dB-re
+Key attenuator / preamp	A stick csillapítója / előerősítője
+Key IQ rate (restarts reception on the PC)	A stick IQ-sebessége (újraindítja a vételt a PC-n)
+Spectrum computed by the PC	A PC által számolt spektrum
+Averaging	Átlagolás
+Link with the radio (HamRadioLink, on the PC)	Kapcsolat a rádióval (HamRadioLink, a PC-n)
+HamRadioLink: connected	HamRadioLink: csatlakoztatva
+, ColibrinanoLink controls the radio	, a ColibrinanoLink vezérli a rádiót
+HamRadioLink: not connected (no transmit)	HamRadioLink: nincs csatlakoztatva (adás nem lehetséges)
+Control	Vezérlés
+Mute on transmit	Némítás adáskor
+Sync (like the right-click on Sync in ColibrinanoLink)	Sync (mint a jobb kattintás a Sync-re a ColibrinanoLinkben)
+Ignore transmit	Adás figyelmen kívül hagyása
+Frequency only	Csak frekvencia
+PTT: one tap on PTT = transmit, a second = receive. Safety: with no news from the phone for 1 s, the PC returns to receive.	PTT: egy koppintás a PTT-re = adás, a második = vétel. Biztonság: ha a telefon 1 s-ig nem jelentkezik, a PC visszaáll vételre.
+On the station PC: ColibrinanoLink > Options > Remote server / Client choice (IP address shown in the window, port, password).	Az állomás PC-jén: ColibrinanoLink > Beállítások > Távoli szerver / kliens választása (az ablakban látható IP-cím, port, jelszó).
+PC IP address (e.g. 192.168.1.20)	A PC IP-címe (pl. 192.168.1.20)
+Password	Jelszó
+The link is always encrypted (AES-256). Over the Internet: port forwarding on the PC's router, long password.	A kapcsolat mindig titkosított (AES-256). Interneten át: porttovábbítás a PC routerén, hosszú jelszó.
+Sound data rate and frames per second: SET › Economy mode.	A hang adatsebessége és képkocka másodpercenként: SET › Takarékos mód.
+Connection to ColibrinanoLink	Csatlakozás a ColibrinanoLinkhez
+Help	Súgó
+The receiver is ColibrinanoLink (1.42 or later) on the station PC.\n\n• On the PC: Options > Remote server / Client choice: enable the server, port (7830), password, audio output "to the radio" for the microphone. The window shows the PC IP address.\n• Here: COLIBRI › Connection to ColibrinanoLink: IP address, port, password, Connect.\n\n• Frequency: tap = keypad (kHz). Tuning bar: drag to tune. Spectrum: touch or drag = tune, pinch or + / − = zoom.\n• Mode: tap = mode, long press = bandwidth. Band, Step: lists.\n• COLIBRI: connection to ColibrinanoLink (sub-window) and ColibrinanoLink settings in 5 tabs (Filters, Levels, Equalizer, Key, Radio), applied live on the PC.\n• SET: as in PhoneSDRLink: decoders (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), FreeDV auto, economy mode (sound data rate, frames/s), dark mode, screen, spectrum zoom, automatic notch and noise reduction (those of the PC), buffer, limiter, monitoring, Sony headset, JX-11 ring, translation, recent apps, colors, language, updates, resources, export / import, reset. Long press on SET: translation on / off.\n• Step: long press = equalizer (presets). Tuning bar: hold 2 s without moving = top or bottom of the screen, squelch.\n• PTT: one tap = transmit, a second = receive (through HamRadioLink, "Control" on). With no news from the phone for 1 s, the PC returns to receive.\n• REC: records the sound as WAV in Music/PhoneColibrinanoLink (long press: open the folder). Mute: mutes the sound; long press = timer (mute the sound and close the app, including a running REC). Lock: blocks the controls (long press: quit). Volume: phone keys.\n\nOver the Internet: the link is always encrypted (AES-256). Forward the port on the PC's router, enter the public address here (or a DynDNS name), a long password (12 characters or more), and in SET › Economy mode: "Economy" or "High economy" sound, 15 or 8 frames/s.	A vevő a ColibrinanoLink (1.42 vagy újabb) az állomás PC-jén.\n\n• A PC-n: Beállítások > Távoli szerver / kliens választása: a szerver bekapcsolása, port (7830), jelszó, „a rádió felé” hangkimenet a mikrofonhoz. Az ablak mutatja a PC IP-címét.\n• Itt: COLIBRI › Csatlakozás a ColibrinanoLinkhez: IP-cím, port, jelszó, Csatlakozás.\n\n• Frekvencia: koppintás = billentyűzet (kHz). Hangolósáv: húzással hangol. Spektrum: érintés vagy húzás = hangolás, csippentés vagy + / − = nagyítás.\n• Üzemmód: koppintás = üzemmód, hosszú nyomás = szélesség. Sáv, Lépés: listák.\n• COLIBRI: csatlakozás a ColibrinanoLinkhez (alablak) és a ColibrinanoLink beállításai 5 fülön (Szűrők, Szintek, Hangszínszabályzó, Stick, Rádió), élőben alkalmazva a PC-n.\n• SET: mint a PhoneSDRLinkben: dekóderek (FT8, FT4, WSPR, JT9, JS8, CW, RTTY, PSK31, SSTV, Olivia, Hell, WEFAX, FreeDV), automatikus FreeDV, takarékos mód (a hang adatsebessége, kép/s), sötét mód, képernyő, spektrumnagyítás, automatikus notch és zajcsökkentés (a PC-é), puffer, korlátozó, ellenőrző hallgatás, Sony fejhallgató, JX-11 gyűrű, fordítás, legutóbbi alkalmazások, színek, nyelv, frissítések, források, exportálás / importálás, visszaállítás. Hosszú nyomás a SET-en: fordítás be / ki.\n• Lépés: hosszú nyomás = hangszínszabályzó (előbeállítások). Hangolósáv: 2 s mozdulatlan tartás = a képernyő tetejére vagy aljára, squelch.\n• PTT: egy koppintás = adás, a második = vétel (a HamRadioLinken át, „Vezérlés” bekapcsolva). Ha a telefon 1 s-ig nem jelentkezik, a PC visszaáll vételre.\n• REC: WAV-ba rögzíti a hangot a Music/PhoneColibrinanoLink mappába (hosszú nyomás: a mappa megnyitása). Némítás: kikapcsolja a hangot; hosszú nyomás = időzítő (hang kikapcsolása és az alkalmazás bezárása, a folyamatban lévő REC-kel együtt). Zár: zárolja a kezelőszerveket (hosszú nyomás: kilépés). Hangerő: a telefon gombjai.\n\nInterneten át: a kapcsolat mindig titkosított (AES-256). Továbbítsa a portot a PC routerén, írja be ide a nyilvános címet (vagy egy DynDNS-nevet), egy hosszú jelszót (legalább 12 karakter), és a SET › Takarékos mód menüben: hang „Takarékos” vagy „Nagyon takarékos”, 15 vagy 8 kép/s.
+No link with ColibrinanoLink	Nincs kapcsolat a ColibrinanoLinkkel
+Saved: %s (%.0f s)%s	Mentve: %s (%.0f s)%s
+ in Music/PhoneColibrinanoLink	 a Music/PhoneColibrinanoLink mappába
+Recording: 	Felvétel: 
+ (press REC to stop)	 (a leállításhoz nyomja meg a REC-et)
+REC failed: 	REC nem lehetséges: 
+Close PhoneColibrinanoLink (link and sound stopped)?	Bezárja a PhoneColibrinanoLinket (a kapcsolat és a hang leáll)?
+ — vertical	 — függőleges
+ (original position)	 (eredeti helyzet)
+ — horizontal	 — vízszintes
++ − buttons	+ − gombok
+Fully left = squelch off. This is the ColibrinanoLink setting on the PC.	Teljesen balra = squelch ki. Ez a ColibrinanoLink beállítása a PC-n.
+Presets	Előbeállítások
+This is the ColibrinanoLink equalizer on the PC (10 bands): the setting is heard on the PC too.	Ez a ColibrinanoLink hangszínszabályzója a PC-n (10 sáv): a beállítás a PC-n is hallható.
+ minutes	 perc
+Mute the sound in:	Hang kikapcsolása ennyi idő múlva:
+Mute the sound and close the app in:	Hang kikapcsolása és az alkalmazás bezárása ennyi idő múlva:
+{0} min (after the sound is muted)	{0} perc (a hang kikapcsolása után)
+The running REC stops and the app closes in:	A folyamatban lévő REC leáll és az alkalmazás bezárul ennyi idő múlva:
+REC stop in (minutes)	REC vége ennyi idő múlva (perc)
+The sound will be muted and the app closed in {0} min	A hang kikapcsol és az alkalmazás bezárul {0} perc múlva
+The sound will be muted in {0} min; the REC will stop and the app will close in {1} min	A hang {0} perc múlva kikapcsol; a REC leáll és az alkalmazás bezárul {1} perc múlva
+Sound muted; the app will close at the end of the REC	Hang kikapcsolva; az alkalmazás a REC végén bezárul
+Recordings	Felvételek
+The recordings are in Music/PhoneColibrinanoLink.	A felvételek a Music/PhoneColibrinanoLink mappában vannak.
+First paste the free Google key.	Először illessze be az ingyenes Google-kulcsot.
+Translation on (into: 	Fordítás bekapcsolva (célnyelv: 
+Translation stopped	Fordítás leállítva
+Adaptive 0 ms	Adaptív 0 ms
+AI 20 ms	MI 20 ms
+Automatic notch (ANotch)	Automatikus notch (ANotch)
+Noise reduction (NR)	Zajcsökkentés (NR)
+Automatic notch (ANotch): 	Automatikus notch (ANotch): 
+Noise reduction (NR): 	Zajcsökkentés (NR): 
+Automatic notch	Automatikus notch
+Noise reduction	Zajcsökkentés
+Level	Szint
+Finds steady whistles (carriers) and attenuates them automatically. This is the ColibrinanoLink automatic notch on the PC: the setting is heard on the PC too.	Megkeresi az állandó sípolásokat (vivőket), és automatikusan csillapítja őket. Ez a ColibrinanoLink automatikus notch-a a PC-n: a beállítás a PC-n is hallható.
+Type (added delay)	Típus (hozzáadott késleltetés)
+Reduces the background hiss. This is the ColibrinanoLink noise reduction on the PC: the setting is heard on the PC too.	Csillapítja a háttérzúgást. Ez a ColibrinanoLink zajcsökkentése a PC-n: a beállítás a PC-n is hallható.
+No app to choose a file	Nincs alkalmazás fájl kiválasztásához
+Checking for an update…	Frissítés keresése…
+Update: GitHub unreachable	Frissítés: a GitHub nem érhető el
+PhoneColibrinanoLink is up to date ({0})	A PhoneColibrinanoLink naprakész ({0})
+Up to date (version {0})	Naprakész ({0} verzió)
+Update	Frissítés
+Version {0} is available (installed: {1}). Open the download page?	Elérhető a(z) {0} verzió (telepítve: {1}). Megnyitja a letöltési oldalt?
+No link with 	Nincs kapcsolat: 
+New connection attempt to 	Új csatlakozási kísérlet: 
+Connecting to 	Csatlakozás: 
+this is not a ColibrinanoLink server	nem ColibrinanoLink-szerver
+ColibrinanoLink on the PC is too old: install version 1.42 or later	A PC-n lévő ColibrinanoLink túl régi: telepítse az 1.42-es vagy újabb verziót
+Connected to {0} (ColibrinanoLink {1}, encrypted)	Csatlakozva: {0} (ColibrinanoLink {1}, titkosítva)
+The radio did not switch to transmit: PTT released	A rádió nem kapcsolt adásra: PTT elengedve
+REC stopped: 	REC leállítva: 
+Waiting for the spectrum…	Várakozás a spektrumra…
+No link	Nincs kapcsolat
+Filters	Szűrők
+Levels	Szintek
+Key	Stick
+Radio	Rádió
+Clear voice	Tiszta hang
+Less bass	Kevesebb mély
+Warmer	Melegebb
+Less treble	Kevesebb magas
+Radio (midrange)	Rádió (közép)
+Sony WH-1000 headset	Sony WH-1000 fejhallgató
