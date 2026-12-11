@@ -128,8 +128,8 @@ final class DlgPerf {
             s.append(system(c));
             MainActivity m = c instanceof MainActivity ? (MainActivity) c : null;
             if (m != null) {
-                s.append("Liaison  ").append(m.net.isConnected() ? "ColibrinanoLink " + Math.round(m.net.get("rx", 0)) + " Hz" : "-").append("\n");
-                s.append("Son      ").append(m.net.audioMode == 0 ? "Normal" : m.net.audioMode == 1 ? "Econome" : "Tres econome").append("   Images/s ").append(m.net.fps == 0 ? "toutes" : String.valueOf(m.net.fps)).append("\n");
+                s.append("ColibrinanoLink  ").append(m.net.isConnected() ? Math.round(m.net.get("rx", 0)) + " Hz" : "-").append("\n");
+                s.append(DlgSettings.ecoLabel(m)).append("\n");   // texte déjà traduit (mode économie, images/s)
             }
             File[] fds = new File("/proc/self/fd").listFiles();
             if (fds != null) s.append("Files    ").append(fds.length).append(" open\n");

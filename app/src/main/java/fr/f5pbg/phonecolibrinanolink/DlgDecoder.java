@@ -625,10 +625,8 @@ final class DlgDecoder {
         tolC.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
             public void onCheckedChanged(CompoundButton b, boolean on) { st.faxTol = on ? tolS.getSelectedItemPosition() + 1 : 0; st.save(); a.applyFaxSettings(); }
         });
-        LinearLayout tr = Ui.row(a);
-        tr.addView(tolC, Ui.lp(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1.15f, a, 2));
-        tr.addView(tolS, Ui.lp(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1.45f, a, 2));
-        box.addView(tr);
+        box.addView(tolC);   // case sur toute la largeur, liste dessous : plus aucun mot coupé dans les langues longues
+        box.addView(tolS);
         final CheckBox toneC = Ui.check(a, Lang.T("Départ sur la tonalité de 300 Hz", "Trigger on the 300 Hz start tone"), st.faxTone);
         toneC.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
             public void onCheckedChanged(CompoundButton b, boolean on) { st.faxTone = on; st.save(); a.applyFaxSettings(); }
@@ -639,10 +637,8 @@ final class DlgDecoder {
         alC.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
             public void onCheckedChanged(CompoundButton b, boolean on) { st.faxAlign = on ? alS.getSelectedItemPosition() + 1 : 0; st.save(); a.applyFaxSettings(); }
         });
-        LinearLayout ar = Ui.row(a);
-        ar.addView(alC, Ui.lp(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1.15f, a, 2));
-        ar.addView(alS, Ui.lp(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1.45f, a, 2));
-        box.addView(ar);
+        box.addView(alC);
+        box.addView(alS);
         LinearLayout l2 = Ui.row(a);
         l2.addView(Ui.button(a, Lang.T("Démarrer l'image maintenant", "Start the picture now"), new View.OnClickListener() { public void onClick(View v) { a.faxCmd(1); } }), Ui.lp(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1, a, 2));
         l2.addView(Ui.button(a, Lang.T("Terminer l'image", "End the picture"), new View.OnClickListener() { public void onClick(View v) { a.faxCmd(2); } }), Ui.lp(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1, a, 2));

@@ -1035,3 +1035,4 @@ Warmer	Más cálido
 Less treble	Menos agudos
 Radio (midrange)	Radio (medios)
 Sony WH-1000 headset	Auriculares Sony WH-1000
+Type	Tipo

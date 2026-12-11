@@ -1035,3 +1035,4 @@ Warmer	Teplejší
 Less treble	Méně výšek
 Radio (midrange)	Rádio (středy)
 Sony WH-1000 headset	Sluchátka Sony WH-1000
+Type	Typ

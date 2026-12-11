@@ -99,12 +99,34 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
 
     @Override protected void onNewIntent(Intent i) { super.onNewIntent(i); setIntent(i); if (applyExtras(i)) connect(); }
 
+    /** Essais par adb : --es dlg NOM ouvre une fenêtre sans rien appuyer (captures de traduction). */
+    void testDialog(String n) {
+        if (n == null) return;
+        Button dummy = new Button(this);
+        try {
+            if (n.equals("mode")) chooseMode(); else if (n.equals("width")) chooseBandwidth(); else if (n.equals("step")) chooseStep();
+            else if (n.equals("band")) chooseBand(); else if (n.equals("keypad")) keypad(); else if (n.equals("zoomside")) chooseZoomSide();
+            else if (n.equals("barplace")) chooseBarPlace(); else if (n.equals("squelch")) squelchDialog(); else if (n.equals("eq")) eqDialog();
+            else if (n.equals("timer")) onMuteLongPress(); else if (n.equals("connect")) connectDialog(); else if (n.equals("quit")) askQuit();
+            else if (n.equals("eco")) DlgSettings.showEco(this, dummy); else if (n.equals("freedv")) DlgSettings.showFreedv(this, dummy);
+            else if (n.equals("buffer")) DlgSettings.showBuffer(this, dummy); else if (n.equals("limiter")) DlgSettings.showLimiter(this, dummy);
+            else if (n.equals("sony")) DlgSettings.showSony(this); else if (n.equals("ring")) DlgSettings.showRing(this);
+            else if (n.equals("colors")) DlgSettings.showColors(this); else if (n.equals("apps")) DlgApps.show(this);
+            else if (n.equals("perf")) DlgPerf.show(this); else if (n.equals("translate")) DlgTranslate.show(this);
+            else if (n.equals("decoder")) DlgDecoder.show(this); else if (n.equals("dnf")) serverFilterDialog(true); else if (n.equals("nr")) serverFilterDialog(false);
+            else if (n.equals("import")) DlgSettings.importSettings(this); else if (n.equals("reset")) DlgSettings.reset(this);
+            else if (n.equals("pick")) DlgSettings.pick(this, null, 0);
+            else if (n.startsWith("decset")) DlgDecoder.settings(this, Integer.parseInt(n.substring(6)));
+        } catch (Throwable t) { DiagLog.add("testDialog " + n + " : " + t); }
+    }
+
     /** Essais par adb : am start … -e host 127.0.0.1 --ei port 7830 -e pw xxx [--ez set true] */
     boolean applyExtras(Intent i) {
         if (i == null) return false;
         if (i.hasExtra("trkey")) { Translator.saveKey(this, i.getStringExtra("trkey")); i.removeExtra("trkey"); Ui.toast(this, Lang.T("Clé de traduction enregistrée", "Translation key saved")); }   // adb : clé Gemini reprise de SDRLink
         if (i.getBooleanExtra("set", false)) { final int tab = i.getIntExtra("tab", 0); ui.postDelayed(() -> colibriDialog(tab), 2500); }
         if (i.getBooleanExtra("setp", false)) ui.postDelayed(() -> DlgSettings.show(this), 2500);   // essais : fenêtre SET
+        if (i.hasExtra("dlg")) { final String dn = i.getStringExtra("dlg"); ui.postDelayed(() -> testDialog(dn), 2500); }   // essais : ouvre une fenêtre précise (rien n'est enregistré)
         if (i.hasExtra("decwav")) decWavTest(i.getStringExtra("decwav"));                          // essais : décodeur sur un fichier WAV
         if (!i.hasExtra("host")) return false;
         prefs.edit().putString("host", i.getStringExtra("host")).putInt("port", i.getIntExtra("port", 7830)).putString("pw", i.hasExtra("pw") ? i.getStringExtra("pw") : prefs.getString("pw", "")).apply();
@@ -328,7 +350,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
 
     // ------------------------------------------------------------------ fenêtres
     void chooseMode() {
-        Ui.choose(this, "Mode", MODE_NAMES, i -> net.set("mode", MODE_ORDER[i]));
+        Ui.choose(this, Lang.T("Mode", "Mode"), MODE_NAMES, i -> net.set("mode", MODE_ORDER[i]));
     }
 
     /** Largeurs : les 4 filtres rapides du mode et USER, tels que réglés dans ColibrinanoLink. */
@@ -1010,7 +1032,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         LinearLayout r = Ui.row(this); col.addView(r);
         toggle(r, upd, dnf ? Lang.T("Notch automatique", "Automatic notch") : Lang.T("Réducteur de bruit", "Noise reduction"), dnf ? "anotch" : "nr");
         if (dnf) {
-            head(col, "Type");
+            head(col, Lang.T("Type", "Type"));
             choices(col, upd, DNF_TYPES, new double[] { 0, 1, 2, 3 }, g("dnfType", 0), s("dnfType"));
             slider(col, upd, Lang.T("Niveau", "Level"), 1, 10, 1, g("dnfLvl", 5), s("dnfLvl"), v -> dec(v, 0) + " / 10");
             col.addView(Ui.small(this, Lang.T("Repère les sifflements fixes (porteuses) et les atténue automatiquement. C'est le notch automatique de ColibrinanoLink sur le PC : le réglage s'entend aussi sur le PC.", "Finds steady whistles (carriers) and attenuates them automatically. This is the ColibrinanoLink automatic notch on the PC: the setting is heard on the PC too.")));

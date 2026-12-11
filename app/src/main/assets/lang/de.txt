@@ -1035,3 +1035,4 @@ Warmer	Wärmer
 Less treble	Weniger Höhen
 Radio (midrange)	Radio (Mitten)
 Sony WH-1000 headset	Sony-Kopfhörer WH-1000
+Type	Typ

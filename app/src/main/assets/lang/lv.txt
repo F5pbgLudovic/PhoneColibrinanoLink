@@ -1035,3 +1035,4 @@ Warmer	Siltāk
 Less treble	Mazāk augsto
 Radio (midrange)	Radio (vidējie)
 Sony WH-1000 headset	Sony WH-1000 austiņas
+Type	Veids

@@ -68,6 +68,7 @@ Decoders analyse the sound received by the phone, even when muted; FT8, FT4, WSP
 
 ## Versions
 
+- **1.04** : toutes les fenêtres vérifiées dans les 22 langues sur téléphone réel ; corrigés : titre « Mode », fenêtre Ressources, réglages WEFAX, libellé « Type » du notch. / Every window checked in all 22 languages on a real phone; fixed: "Mode" title, Resources window, WEFAX settings, notch "Type" label.
 - **1.03** : écran principal traduit dans les 22 langues (libellés raccourcis là où ils débordaient) ; fréquence de 1 GHz et plus : la taille du texte se réduit pour qu'elle tienne en entier. / Main screen translated into all 22 languages (labels shortened where they overflowed); frequencies of 1 GHz and above: the text size shrinks so the whole frequency fits.
 - **1.02** : décodeurs de PhoneSDRLink, traducteur, réglages SET de PhoneSDRLink, COLIBRI = connexion (sous-fenêtre) + 5 onglets, REC copié dans Music, minuterie, égaliseur sur la touche du pas, réglette en haut ou en bas, boutons + / − déplaçables, icône de ColibrinanoLink, mots de passe masqués. Licence GPL v3. / PhoneSDRLink decoders, translator, PhoneSDRLink SET settings, COLIBRI = connection + 5 tabs, REC copied to Music, timer, equalizer on the step key, slider top or bottom, movable + / − buttons, ColibrinanoLink icon, masked passwords. GPL v3 licence.
 - **1.01** : son joué en continu, niveau automatique. / Continuous sound, automatic level.

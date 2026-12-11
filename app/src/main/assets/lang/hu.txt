@@ -1035,3 +1035,4 @@ Warmer	Melegebb
 Less treble	Kevesebb magas
 Radio (midrange)	Rádió (közép)
 Sony WH-1000 headset	Sony WH-1000 fejhallgató
+Type	Típus
