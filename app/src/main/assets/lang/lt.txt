@@ -1036,3 +1036,5 @@ Less treble	Mažiau aukštų
 Radio (midrange)	Radijas (vidutiniai)
 Sony WH-1000 headset	Ausinės Sony WH-1000
 Type	Tipas
+AGC Auto signal/noise	AGC Auto signalas/triukšmas
+Automatic sound level	Automatinis garso lygis

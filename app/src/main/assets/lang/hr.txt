@@ -1036,3 +1036,5 @@ Less treble	Manje visokih
 Radio (midrange)	Radio (srednji)
 Sony WH-1000 headset	Slušalice Sony WH-1000
 Type	Vrsta
+AGC Auto signal/noise	AGC Auto signal/šum
+Automatic sound level	Automatska glasnoća zvuka

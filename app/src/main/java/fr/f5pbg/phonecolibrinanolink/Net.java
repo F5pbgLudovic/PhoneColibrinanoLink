@@ -253,6 +253,7 @@ public class Net {
     interface Tap { void onPcm(int rate, short[] pcm, int n); }   // son reçu (après niveau auto et limiteur, avant volume)
     volatile Tap tap;      // traduction
     volatile Tap decTap;   // décodeurs (FT8, CW, RTTY, FreeDV…)
+    volatile boolean volAuto = true;   // 1.05 : niveau automatique du son (SET), actif par défaut comme avant
     volatile int bufMs;    // SET › Mémoire tampon réception : avance ajoutée au son (ms)
     volatile boolean monOn;   // SET › Écoute de contrôle : journal des niveaux toutes les 2 s (adb logcat -s PhoneColibrinanoLink)
     private long monT; private float monIn, monOut; private int monN;
@@ -298,6 +299,7 @@ public class Net {
             agcEnv = a > agcEnv ? a : agcEnv + dn * (a - agcEnv);
             float tg = Math.max(1f, Math.min(1000f, 0.2f / Math.max(agcEnv, 1e-5f)));
             agcGain += (tg > agcGain ? up : 0.05f) * (tg - agcGain);
+            if (!volAuto) { agcGain = 1f; continue; }
             float y = pcm[i] * agcGain;
             if (Math.abs(y) > 29000f) { agcGain = 29000f / Math.max(1f, Math.abs(pcm[i])); y = Math.signum(y) * 29000f; }
             pcm[i] = (short) Math.round(y);

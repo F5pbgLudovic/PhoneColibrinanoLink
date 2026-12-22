@@ -1036,3 +1036,5 @@ Less treble	Kevesebb magas
 Radio (midrange)	Rádió (közép)
 Sony WH-1000 headset	Sony WH-1000 fejhallgató
 Type	Típus
+AGC Auto signal/noise	AGC Auto jel/zaj
+Automatic sound level	Automatikus hangerő

@@ -1036,3 +1036,5 @@ Less treble	Minder hoog
 Radio (midrange)	Radio (midden)
 Sony WH-1000 headset	Sony WH-1000-koptelefoon
 Type	Type
+AGC Auto signal/noise	AGC Auto signaal/ruis
+Automatic sound level	Automatisch geluidsniveau

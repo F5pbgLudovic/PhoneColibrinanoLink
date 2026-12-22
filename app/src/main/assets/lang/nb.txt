@@ -1036,3 +1036,5 @@ Less treble	Mindre diskant
 Radio (midrange)	Radio (mellomtone)
 Sony WH-1000 headset	Sony WH-1000-hodetelefoner
 Type	Type
+AGC Auto signal/noise	AGC Auto signal/støy
+Automatic sound level	Automatisk lydnivå

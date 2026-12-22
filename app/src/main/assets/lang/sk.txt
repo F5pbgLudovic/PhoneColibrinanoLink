@@ -1036,3 +1036,5 @@ Less treble	Menej výšok
 Radio (midrange)	Rádio (stredy)
 Sony WH-1000 headset	Slúchadlá Sony WH-1000
 Type	Typ
+AGC Auto signal/noise	AGC Auto signál/šum
+Automatic sound level	Automatická hlasitosť zvuku

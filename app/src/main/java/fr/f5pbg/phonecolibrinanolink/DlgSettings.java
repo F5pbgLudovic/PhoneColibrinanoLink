@@ -70,6 +70,11 @@ final class DlgSettings {
             dnfB.setText(a.serverFilterLabel(true)); Ui.paint(dnfB, a.net.on("anotch"), Ui.on());
             dnrB.setText(a.serverFilterLabel(false)); Ui.paint(dnrB, a.net.on("nr"), Ui.on()); } };
         paintF.run();
+        final Button vaB = add(col, a, Lang.T("Volume auto du son", "Automatic sound level"), null);
+        Ui.paint(vaB, st.volAuto, Ui.on());
+        vaB.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) { st.volAuto = !st.volAuto; st.save(); a.net.volAuto = st.volAuto; Ui.paint(vaB, st.volAuto, Ui.on()); }
+        });
         final Button bufB = add(col, a, bufLabel(st), new View.OnClickListener() { public void onClick(View v) { showBuffer(a, (Button) v); } });
         Ui.paint(bufB, st.bufMs > 0, Ui.on());
         final Button limB = add(col, a, limLabel(st), new View.OnClickListener() { public void onClick(View v) { showLimiter(a, (Button) v); } });

@@ -1036,3 +1036,5 @@ Less treble	Vähem kõrgeid
 Radio (midrange)	Raadio (keskmised)
 Sony WH-1000 headset	Sony WH-1000 kõrvaklapid
 Type	Tüüp
+AGC Auto signal/noise	AGC Auto signaal/müra
+Automatic sound level	Automaatne helitugevus

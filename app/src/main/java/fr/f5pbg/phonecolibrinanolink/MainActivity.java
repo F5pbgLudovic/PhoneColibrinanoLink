@@ -61,7 +61,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
     static final Object[][] BANDS = {
         { "160 m", 1840000.0, 0 }, { "80 m", 3650000.0, 0 }, { "60 m", 5354500.0, 1 }, { "40 m", 7100000.0, 0 }, { "30 m", 10120000.0, 2 },
         { "20 m", 14200000.0, 1 }, { "17 m", 18120000.0, 1 }, { "15 m", 21200000.0, 1 }, { "12 m", 24940000.0, 1 }, { "10 m", 28500000.0, 1 },
-        { "27 MHz (CB)", 27205000.0, 4 }, { "6 m", 50150000.0, 1 }, { "2 m", 144300000.0, 1 }, { "70 cm", 432200000.0, 1 } };
+        { "11 m", 27555000.0, 1 }, { "6 m", 50150000.0, 1 }, { "2 m", 144300000.0, 1 }, { "70 cm", 432200000.0, 1 } };
 
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
@@ -76,7 +76,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         Lang.set(this, testLang != null ? testLang : st.language);
         Ui.dark = st.dark;
         Ui.loadColors(st);
-        applyKeepScreen(); applyAudio(); net.bufMs = st.bufMs;
+        applyKeepScreen(); applyAudio(); net.bufMs = st.bufMs; net.volAuto = st.volAuto;
         setVolumeControlStream(AudioManager.STREAM_MUSIC);   // volume = touches du téléphone, comme PhoneSDRLink
         span = prefs.getFloat("span", 48000f);
         net.audioMode = prefs.getInt("audio", 1); net.fps = prefs.getInt("fps", 15);   // par défaut : son compressé, 15 images/s (Wi-Fi comme 4G)
@@ -503,6 +503,7 @@ public class MainActivity extends Activity implements Net.Listener, SpecView.Hos
         }
         col.addView(ra);
         slider(col, upd, Lang.T("Seuil de l'AGC", "AGC threshold"), -130, -20, 1, () -> net.on("agcAuto") ? net.get("agcAutoDb", -100) : net.get("agcThr", -100), v -> { net.set("agcAuto", 0); net.set("agcThr", v); }, v -> dec(v, 0) + " dB");
+        slider(col, upd, Lang.T("Signal/bruit de l'AGC Auto", "AGC Auto signal/noise"), 6, 60, 1, () -> net.get("agcSnr", 20), v -> net.set("agcSnr", v), v -> dec(v, 0) + " dB");   // 1.05 : clé agcSnr de ColibrinanoLink 1.61
         slider(col, upd, "Squelch", -141, -20, 1, () -> { double v = net.get("sq", -200); return v < -140 ? -141 : v; }, v -> net.set("sq", v <= -140.5 ? -200 : v), v -> v <= -140.5 ? Lang.T("coupé", "off") : dec(v, 0) + " dB");
     }
 

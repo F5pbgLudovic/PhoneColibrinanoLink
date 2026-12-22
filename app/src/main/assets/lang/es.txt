@@ -1036,3 +1036,5 @@ Less treble	Menos agudos
 Radio (midrange)	Radio (medios)
 Sony WH-1000 headset	Auriculares Sony WH-1000
 Type	Tipo
+AGC Auto signal/noise	AGC Auto señal/ruido
+Automatic sound level	Volumen automático del sonido

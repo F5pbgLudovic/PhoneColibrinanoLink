@@ -1036,3 +1036,5 @@ Less treble	Mai puține înalte
 Radio (midrange)	Radio (medii)
 Sony WH-1000 headset	Căști Sony WH-1000
 Type	Tip
+AGC Auto signal/noise	AGC Auto semnal/zgomot
+Automatic sound level	Volum automat al sunetului

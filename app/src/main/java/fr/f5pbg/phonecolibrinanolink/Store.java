@@ -244,6 +244,7 @@ final class Store {
     boolean limOn;                    // limiteur de niveau (1.38)
     int limThr = -10, limRel = 200;   // seuil en dB (-30 à -2), retour en ms
     int fmSq;                         // squelch FM : 0 = sans, 1 à 100 = seuil
+    boolean volAuto = true;           // niveau automatique du son reçu (1.05)
     int bufMs;                        // mémoire tampon audio supplémentaire (ms), 0 = réglage d origine
     boolean zoomPosSet;
     int ringSpeed = 100;              // bague : vitesse du défilement rapide en % de la vitesse d'origine (10 à 150)
@@ -453,6 +454,7 @@ final class Store {
                 else if (k.equals("PhoneZoomLeft")) { zoomLeft = v.trim().equals("1"); if (!zoomPosSet) zoomPos = zoomLeft ? 1 : 0; }
                 else if (k.equals("PhoneZoomPos")) { zoomPos = Math.max(0, Math.min(7, toInt(v, 0))); zoomPosSet = true; }
                 else if (k.equals("PhoneViewPos")) viewPos = v.trim();
+                else if (k.equals("PhoneVolAuto")) volAuto = !v.trim().equals("0");
                 else if (k.equals("PhoneBufMs")) { bufMs = Math.max(0, Math.min(5000, toInt(v, 0))); bufMs = bufMs > 900 ? 0 : Math.round(bufMs / 100f) * 100; }   // 1.12 et avant proposaient 0,25 à 3 s : une valeur hors de la liste 0, 100 à 900 ms redevient 0 (réglage d'origine)
                 else if (k.equals("PhoneIaruRegion")) iaruRegion = Math.max(1, Math.min(3, toInt(v, 1)));
                 else if (k.equals("PhoneColFt8A")) colFt8A = hexColor(v);
@@ -695,6 +697,7 @@ final class Store {
         line(sb, "PhoneBarBottom", barBottom ? 1 : 0);
         line(sb, "PhoneZoomLeft", zoomLeft ? 1 : 0);
         line(sb, "PhoneZoomPos", zoomPos);
+        line(sb, "PhoneVolAuto", volAuto ? 1 : 0);
         line(sb, "PhoneBufMs", bufMs);
         line(sb, "PhoneViewPos", viewPos);
         line(sb, "PhoneIaruRegion", iaruRegion);

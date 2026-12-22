@@ -1036,3 +1036,5 @@ Less treble	Vähemmän diskanttia
 Radio (midrange)	Radio (keskiäänet)
 Sony WH-1000 headset	Sony WH-1000 -kuulokkeet
 Type	Tyyppi
+AGC Auto signal/noise	AGC Auto signaali/kohina
+Automatic sound level	Automaattinen äänenvoimakkuus
